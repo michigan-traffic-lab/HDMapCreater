@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-07",
+  "integration_base": "172b227138cfdbccd9c87e41e609a3ea957bf8af",
+  "modules": [
+    {
+      "name": "imagery",
+      "path": "modules/imagery",
+      "url": "https://github.com/StevenMarsGU/satellite_lanelet2.git",
+      "commit": "8392da60e62b7cc94ea4ae877ca393d52b2728bf",
+      "role": "Satellite inspection, RPC/DEM orthorectification, relative calibration and measured RGB/PAN display"
+    },
+    {
+      "name": "map-tools",
+      "path": "modules/map-tools",
+      "url": "https://github.com/StevenMarsGU/lanelet2-map-tools.git",
+      "commit": "7b147d72381a1bb34acc74d73e431e9dcdfa4b7a",
+      "role": "Lanelet2/MAP conversion, reconstruction and read-only MAP JSON audit"
+    },
+    {
+      "name": "codec",
+      "path": "modules/codec",
+      "url": "https://github.com/StevenMarsGU/PyV2XLib_ASN.git",
+      "commit": "82bbab89142bce54fa373a1e9febd9be48df834b",
+      "role": "Existing MAP dictionary/UPER codec and ASN.1 bindings; preserve upstream attribution",
+      "tested_code_base": "89a5d50e70f88745400d1fb12068ad45d0848a54",
+      "difference_from_code_base": "README.md and README.en.md only"
+    }
+  ],
+  "new_converter_environment": {
+    "platform": "Ubuntu-22.04 WSL",
+    "python": "3.10.12",
+    "lanelet2": "1.2.3",
+    "pycrate": "0.8.1",
+    "pyv2xlib": "0.1.0",
+    "lanelet2-map-tools": "0.1.0",
+    "isolated_from_previous_environment": true
+  },
+  "v13": {
+    "example_identity": {
+      "verified_files": 25,
+      "input_hashes_match": true,
+      "source_unchanged": true
+    },
+    "forward_structure_valid": true,
+    "forward_codec_equivalent": true,
+    "forward_geometry_equivalent": true,
+    "second_forward_structure_valid": true,
+    "second_forward_codec_equivalent": true,
+    "unmerged_reconstruction_hex_fixed_point": true,
+    "shared_boundary_export": "reverse/reconstructed_lanelet2_shared.osm; a separate geometry cleanup, not the byte fixed-point input",
+    "fresh_generated_field_audit_exit": 1,
+    "reviewed_candidate_field_audit_exit": 0,
+    "reviewed_candidate_codec": {
+      "dictionary_equivalent": true,
+      "differences": [],
+      "byte_identical_to_candidate": true,
+      "second_encode_byte_identical": true,
+      "encoded_bytes": 807,
+      "modified_input": false
+    },
+    "input_files_unchanged_after_run": true,
+    "scope": "Mapping-to-MAP run in an isolated converter environment. Imagery processing and manual drawing are separate stages. Warnings, raw-generation omissions and external truth remain review items. No values are automatically repaired."
+  },
+  "field_audit_counts": {
+    "fresh_audit": {
+      "checked_files": 1,
+      "skipped_files": 0,
+      "input_errors": 0,
+      "errors": 4,
+      "review_items": 13,
+      "warnings": 13,
+      "info_items": 9
+    },
+    "candidate_audit": {
+      "checked_files": 1,
+      "skipped_files": 0,
+      "input_errors": 0,
+      "errors": 0,
+      "review_items": 13,
+      "warnings": 13,
+      "info_items": 9
+    }
+  },
+  "imagery": {
+    "runtime": "existing Windows QGIS 3.44.15",
+    "new_checkout_output": true,
+    "prepared_dem_cache_reused_and_hash_checked": true,
+    "new_dem_download_or_vertical_preparation": false,
+    "orthorectification_numeric_gate": true,
+    "relative_heldout_group_balanced_rmse_m": {
+      "original": 8.65377264520615,
+      "rpc_dem": 2.4627588028031906,
+      "calibrated": 0.3086056599325141
+    },
+    "qgis": {
+      "project_reopened": true,
+      "all_layers_valid": true,
+      "layer_count": 6,
+      "version": "3.44.15-Solothurn",
+      "common_display_stretch_dn": [
+        1036.0,
+        6438.0
+      ]
+    },
+    "ortho_git": {
+      "head": "8392da60e62b7cc94ea4ae877ca393d52b2728bf",
+      "tracked_worktree_dirty": false,
+      "tracked_changes": []
+    },
+    "colour_git": {
+      "head": "8392da60e62b7cc94ea4ae877ca393d52b2728bf",
+      "tracked_worktree_dirty": false,
+      "tracked_changes": []
+    },
+    "colour_sources_unchanged": true,
+    "output_tif_sha256": {
+      "orthorectification": {
+        "orthorectified_relative.tif": "06b0b04db6697cf6f309dd6cd94b3cdf4676a1429930fe64e7f555233fb0999b",
+        "rpc_dem_orthorectified.tif": "96cf4b701608639e8bb983461d72dd302f42adce9afa9cdd882b40eccdaef9d2"
+      },
+      "colour": {
+        "rgb_orthorectified.tif": "522765c074f9076fa238401104861abb8e402785ef63244d4ffc2a35b92f514c",
+        "true_color_pansharpened.tif": "0941f6f0d73a327e66cd844a211258cb4133a38ac2ecd41517773bf911a59704"
+      }
+    },
+    "large_outputs_in_git": false
+  },
+  "public_smoke_tests": {
+    "test_count": 6,
+    "passed": true,
+    "scope": "Example hashes, references, reviewed data differences, overwrite protection and CLI help; private modules not needed"
+  },
+  "external_validation": {
+    "field_survey": false,
+    "controller_SPAT_mapping": false,
+    "VSIM_SRMAuth": false
+  },
+  "input_preservation": "Original local data and existing project workspaces unchanged; copied example files and isolated output directories only.",
+  "integration_code_commit": "9ab9cb3",
+  "clean_checkout_smoke": {
+    "from_committed_tree": true,
+    "private_modules_initialized": false,
+    "example_hashes_match": true,
+    "tests_passed": 6
+  }
+}

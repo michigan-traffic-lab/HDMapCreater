@@ -1,0 +1,26 @@
+{
+  "example_identity": {
+    "verified_files": 25,
+    "input_hashes_match": true,
+    "source_unchanged": true
+  },
+  "forward_structure_valid": true,
+  "forward_codec_equivalent": true,
+  "forward_geometry_equivalent": true,
+  "second_forward_structure_valid": true,
+  "second_forward_codec_equivalent": true,
+  "unmerged_reconstruction_hex_fixed_point": true,
+  "shared_boundary_export": "reverse/reconstructed_lanelet2_shared.osm; a separate geometry cleanup, not the byte fixed-point input",
+  "fresh_generated_field_audit_exit": 1,
+  "reviewed_candidate_field_audit_exit": 0,
+  "reviewed_candidate_codec": {
+    "dictionary_equivalent": true,
+    "differences": [],
+    "byte_identical_to_candidate": true,
+    "second_encode_byte_identical": true,
+    "encoded_bytes": 807,
+    "modified_input": false
+  },
+  "input_files_unchanged_after_run": true,
+  "scope": "Mapping-to-MAP run in an isolated converter environment. Imagery processing and manual drawing are separate stages. Warnings, raw-generation omissions and external truth remain review items. No values are automatically repaired."
+}

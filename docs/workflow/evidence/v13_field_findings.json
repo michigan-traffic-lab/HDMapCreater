@@ -1,0 +1,450 @@
+{
+  "fresh_audit": {
+    "summary": {
+      "checked_files": 1,
+      "skipped_files": 0,
+      "input_errors": 0,
+      "errors": 4,
+      "review_items": 13,
+      "warnings": 13,
+      "info_items": 9
+    },
+    "input_sha256": "634754a837bffdb1e22afc2e306daa4ed726ca3538c2b2065fdb62f0139793cf",
+    "findings": [
+      {
+        "level": "WARNING",
+        "rule": "TEST_INTERSECTION_ID",
+        "location": "intersections[0].id.id",
+        "detail": "位于 0–255 测试编号段；发布前核实路口身份及编号分配",
+        "source": "J2735_202409; local MapData/Common/MessageFrame ASN.1 release 2024",
+        "field_id": "F016",
+        "value": 1
+      },
+      {
+        "level": "WARNING",
+        "rule": "UNKNOWN_VALUE",
+        "location": "intersections[0].laneSet[0].connectsTo[0].signalGroup",
+        "detail": "标准定义为未知或不可用；语法合法但未提供可用信息",
+        "source": "J2735_202409; local MapData/Common/MessageFrame ASN.1 release 2024",
+        "field_id": "F056",
+        "value": 0,
+        "lane_id": 1
+      },
+      {
+        "level": "WARNING",
+        "rule": "UNKNOWN_VALUE",
+        "location": "intersections[0].laneSet[0].connectsTo[1].signalGroup",
+        "detail": "标准定义为未知或不可用；语法合法但未提供可用信息",
+        "source": "J2735_202409; local MapData/Common/MessageFrame ASN.1 release 2024",
+        "field_id": "F056",
+        "value": 0,
+        "lane_id": 1
+      },
+      {
+        "level": "WARNING",
+        "rule": "UNKNOWN_VALUE",
+        "location": "intersections[0].laneSet[1].connectsTo[0].signalGroup",
+        "detail": "标准定义为未知或不可用；语法合法但未提供可用信息",
+        "source": "J2735_202409; local MapData/Common/MessageFrame ASN.1 release 2024",
+        "field_id": "F056",
+        "value": 0,
+        "lane_id": 2
+      },
+      {
+        "level": "ERROR",
+        "rule": "REQUIRED_FIELD_MISSING",
+        "location": "intersections[0].laneSet[2].maneuvers",
+        "detail": "本次检查条件下必须提供；请按来源补充，不自动猜值",
+        "source": "J2735_202409; local MapData/Common/MessageFrame ASN.1 release 2024",
+        "field_id": "F049",
+        "lane_id": 3
+      },
+      {
+        "level": "WARNING",
+        "rule": "UNKNOWN_VALUE",
+        "location": "intersections[0].laneSet[3].connectsTo[0].signalGroup",
+        "detail": "标准定义为未知或不可用；语法合法但未提供可用信息",
+        "source": "J2735_202409; local MapData/Common/MessageFrame ASN.1 release 2024",
+        "field_id": "F056",
+        "value": 0,
+        "lane_id": 4
+      },
+      {
+        "level": "WARNING",
+        "rule": "UNKNOWN_VALUE",
+        "location": "intersections[0].laneSet[4].connectsTo[0].signalGroup",
+        "detail": "标准定义为未知或不可用；语法合法但未提供可用信息",
+        "source": "J2735_202409; local MapData/Common/MessageFrame ASN.1 release 2024",
+        "field_id": "F056",
+        "value": 0,
+        "lane_id": 5
+      },
+      {
+        "level": "WARNING",
+        "rule": "UNKNOWN_VALUE",
+        "location": "intersections[0].laneSet[4].connectsTo[1].signalGroup",
+        "detail": "标准定义为未知或不可用；语法合法但未提供可用信息",
+        "source": "J2735_202409; local MapData/Common/MessageFrame ASN.1 release 2024",
+        "field_id": "F056",
+        "value": 0,
+        "lane_id": 5
+      },
+      {
+        "level": "WARNING",
+        "rule": "UNKNOWN_VALUE",
+        "location": "intersections[0].laneSet[5].connectsTo[0].signalGroup",
+        "detail": "标准定义为未知或不可用；语法合法但未提供可用信息",
+        "source": "J2735_202409; local MapData/Common/MessageFrame ASN.1 release 2024",
+        "field_id": "F056",
+        "value": 0,
+        "lane_id": 6
+      },
+      {
+        "level": "WARNING",
+        "rule": "UNKNOWN_VALUE",
+        "location": "intersections[0].laneSet[5].connectsTo[1].signalGroup",
+        "detail": "标准定义为未知或不可用；语法合法但未提供可用信息",
+        "source": "J2735_202409; local MapData/Common/MessageFrame ASN.1 release 2024",
+        "field_id": "F056",
+        "value": 0,
+        "lane_id": 6
+      },
+      {
+        "level": "WARNING",
+        "rule": "UNKNOWN_VALUE",
+        "location": "intersections[0].laneSet[6].connectsTo[0].signalGroup",
+        "detail": "标准定义为未知或不可用；语法合法但未提供可用信息",
+        "source": "J2735_202409; local MapData/Common/MessageFrame ASN.1 release 2024",
+        "field_id": "F056",
+        "value": 0,
+        "lane_id": 7
+      },
+      {
+        "level": "ERROR",
+        "rule": "REQUIRED_FIELD_MISSING",
+        "location": "intersections[0].laneSet[7].maneuvers",
+        "detail": "本次检查条件下必须提供；请按来源补充，不自动猜值",
+        "source": "J2735_202409; local MapData/Common/MessageFrame ASN.1 release 2024",
+        "field_id": "F049",
+        "lane_id": 8
+      },
+      {
+        "level": "ERROR",
+        "rule": "REQUIRED_FIELD_MISSING",
+        "location": "intersections[0].laneSet[8].maneuvers",
+        "detail": "本次检查条件下必须提供；请按来源补充，不自动猜值",
+        "source": "J2735_202409; local MapData/Common/MessageFrame ASN.1 release 2024",
+        "field_id": "F049",
+        "lane_id": 9
+      },
+      {
+        "level": "ERROR",
+        "rule": "REQUIRED_FIELD_MISSING",
+        "location": "intersections[0].laneSet[16].maneuvers",
+        "detail": "本次检查条件下必须提供；请按来源补充，不自动猜值",
+        "source": "J2735_202409; local MapData/Common/MessageFrame ASN.1 release 2024",
+        "field_id": "F049",
+        "lane_id": 17
+      },
+      {
+        "level": "WARNING",
+        "rule": "SIGNAL_GROUP_MISSING",
+        "location": "intersections[0].laneSet[17].connectsTo[0].signalGroup",
+        "detail": "未提供信号组；需确认是否受控。未确认前不能按无信号处理，也不能猜组号",
+        "source": "J2735_202409; local MapData/Common/MessageFrame ASN.1 release 2024",
+        "field_id": "F056",
+        "lane_id": 18
+      },
+      {
+        "level": "WARNING",
+        "rule": "SIGNAL_GROUP_MISSING",
+        "location": "intersections[0].laneSet[17].connectsTo[1].signalGroup",
+        "detail": "未提供信号组；需确认是否受控。未确认前不能按无信号处理，也不能猜组号",
+        "source": "J2735_202409; local MapData/Common/MessageFrame ASN.1 release 2024",
+        "field_id": "F056",
+        "lane_id": 18
+      },
+      {
+        "level": "WARNING",
+        "rule": "SIGNAL_GROUP_MISSING",
+        "location": "intersections[0].laneSet[17].connectsTo[2].signalGroup",
+        "detail": "未提供信号组；需确认是否受控。未确认前不能按无信号处理，也不能猜组号",
+        "source": "J2735_202409; local MapData/Common/MessageFrame ASN.1 release 2024",
+        "field_id": "F056",
+        "lane_id": 18
+      },
+      {
+        "level": "INFO",
+        "rule": "EXTERNAL_EVIDENCE_REQUIRED",
+        "location": "文件整体",
+        "detail": "尚未核实官方路口编号、现场动作与连接完整性、信号组映射、坐标及宽度测量来源。非零值通过范围检查不表示现场正确；未运行 VSIM/SRMAuth。",
+        "source": "J2735_202409; local MapData/Common/MessageFrame ASN.1 release 2024",
+        "field_id": null
+      },
+      {
+        "level": "INFO",
+        "rule": "NO_LOCAL_SPEED",
+        "location": "文件整体",
+        "detail": "未提供节点局部限速，已有路口默认限速将沿用；默认限速也没有时无法确定有效限速，无需凭空增加局部值",
+        "source": "J2735_202409; local MapData/Common/MessageFrame ASN.1 release 2024",
+        "field_id": "F082"
+      },
+      {
+        "level": "INFO",
+        "rule": "NO_USER_RESTRICTION",
+        "location": "文件整体",
+        "detail": "已提供连接没有指定使用者类别限制，可按部署需要补充，不自动判错",
+        "source": "J2735_202409; local MapData/Common/MessageFrame ASN.1 release 2024",
+        "field_id": "F060"
+      },
+      {
+        "level": "INFO",
+        "rule": "OPTIONAL_FIELD_INFO",
+        "field_id": "F010",
+        "location": "value.restrictionList",
+        "detail": "使用者类别定义表"
+      },
+      {
+        "level": "INFO",
+        "rule": "OPTIONAL_FIELD_INFO",
+        "field_id": "F021",
+        "location": "I.refPoint.elevation",
+        "detail": "参考点高程未提供；应确认是否需要三维用途。这不能直接判定整份 MAP 非法或完全没有三维信息。"
+      },
+      {
+        "level": "INFO",
+        "rule": "OPTIONAL_FIELD_INFO",
+        "field_id": "F024",
+        "location": "I.speedLimits",
+        "detail": "限速列表未提供；确认本次交付是否需要法规限速，不推测或照搬另一处路口的数值。"
+      },
+      {
+        "level": "INFO",
+        "rule": "OPTIONAL_FIELD_INFO",
+        "field_id": "F061",
+        "location": "C.connectionID",
+        "detail": "连接索引为可选；未提供时记录缺省，并确认接收应用是否需要。"
+      },
+      {
+        "level": "INFO",
+        "rule": "OPTIONAL_FIELD_INFO",
+        "field_id": "F073",
+        "location": "N.attributes.data",
+        "detail": "节点附加数据容器；只检查已确认的局部限速分支"
+      },
+      {
+        "level": "INFO",
+        "rule": "OPTIONAL_FIELD_INFO",
+        "field_id": "F075",
+        "location": "N.attributes.dElevation",
+        "detail": "节点高程增量可选；未提供不等于所有节点缺少必填高程，平面道路可不发送高程变化。"
+      }
+    ]
+  },
+  "candidate_audit": {
+    "summary": {
+      "checked_files": 1,
+      "skipped_files": 0,
+      "input_errors": 0,
+      "errors": 0,
+      "review_items": 13,
+      "warnings": 13,
+      "info_items": 9
+    },
+    "input_sha256": "557987ca7983a58371a700ece2a9e123237e65e21209613876388365c456b027",
+    "findings": [
+      {
+        "level": "WARNING",
+        "rule": "TEST_INTERSECTION_ID",
+        "location": "intersections[0].id.id",
+        "detail": "位于 0–255 测试编号段；发布前核实路口身份及编号分配",
+        "source": "J2735_202409; local MapData/Common/MessageFrame ASN.1 release 2024",
+        "field_id": "F016",
+        "value": 1
+      },
+      {
+        "level": "WARNING",
+        "rule": "UNKNOWN_VALUE",
+        "location": "intersections[0].laneSet[0].connectsTo[0].signalGroup",
+        "detail": "标准定义为未知或不可用；语法合法但未提供可用信息",
+        "source": "J2735_202409; local MapData/Common/MessageFrame ASN.1 release 2024",
+        "field_id": "F056",
+        "value": 0,
+        "lane_id": 1
+      },
+      {
+        "level": "WARNING",
+        "rule": "UNKNOWN_VALUE",
+        "location": "intersections[0].laneSet[0].connectsTo[1].signalGroup",
+        "detail": "标准定义为未知或不可用；语法合法但未提供可用信息",
+        "source": "J2735_202409; local MapData/Common/MessageFrame ASN.1 release 2024",
+        "field_id": "F056",
+        "value": 0,
+        "lane_id": 1
+      },
+      {
+        "level": "WARNING",
+        "rule": "UNKNOWN_VALUE",
+        "location": "intersections[0].laneSet[1].connectsTo[0].signalGroup",
+        "detail": "标准定义为未知或不可用；语法合法但未提供可用信息",
+        "source": "J2735_202409; local MapData/Common/MessageFrame ASN.1 release 2024",
+        "field_id": "F056",
+        "value": 0,
+        "lane_id": 2
+      },
+      {
+        "level": "WARNING",
+        "rule": "UNKNOWN_VALUE",
+        "location": "intersections[0].laneSet[3].connectsTo[0].signalGroup",
+        "detail": "标准定义为未知或不可用；语法合法但未提供可用信息",
+        "source": "J2735_202409; local MapData/Common/MessageFrame ASN.1 release 2024",
+        "field_id": "F056",
+        "value": 0,
+        "lane_id": 4
+      },
+      {
+        "level": "WARNING",
+        "rule": "UNKNOWN_VALUE",
+        "location": "intersections[0].laneSet[4].connectsTo[0].signalGroup",
+        "detail": "标准定义为未知或不可用；语法合法但未提供可用信息",
+        "source": "J2735_202409; local MapData/Common/MessageFrame ASN.1 release 2024",
+        "field_id": "F056",
+        "value": 0,
+        "lane_id": 5
+      },
+      {
+        "level": "WARNING",
+        "rule": "UNKNOWN_VALUE",
+        "location": "intersections[0].laneSet[4].connectsTo[1].signalGroup",
+        "detail": "标准定义为未知或不可用；语法合法但未提供可用信息",
+        "source": "J2735_202409; local MapData/Common/MessageFrame ASN.1 release 2024",
+        "field_id": "F056",
+        "value": 0,
+        "lane_id": 5
+      },
+      {
+        "level": "WARNING",
+        "rule": "UNKNOWN_VALUE",
+        "location": "intersections[0].laneSet[5].connectsTo[0].signalGroup",
+        "detail": "标准定义为未知或不可用；语法合法但未提供可用信息",
+        "source": "J2735_202409; local MapData/Common/MessageFrame ASN.1 release 2024",
+        "field_id": "F056",
+        "value": 0,
+        "lane_id": 6
+      },
+      {
+        "level": "WARNING",
+        "rule": "UNKNOWN_VALUE",
+        "location": "intersections[0].laneSet[5].connectsTo[1].signalGroup",
+        "detail": "标准定义为未知或不可用；语法合法但未提供可用信息",
+        "source": "J2735_202409; local MapData/Common/MessageFrame ASN.1 release 2024",
+        "field_id": "F056",
+        "value": 0,
+        "lane_id": 6
+      },
+      {
+        "level": "WARNING",
+        "rule": "UNKNOWN_VALUE",
+        "location": "intersections[0].laneSet[6].connectsTo[0].signalGroup",
+        "detail": "标准定义为未知或不可用；语法合法但未提供可用信息",
+        "source": "J2735_202409; local MapData/Common/MessageFrame ASN.1 release 2024",
+        "field_id": "F056",
+        "value": 0,
+        "lane_id": 7
+      },
+      {
+        "level": "WARNING",
+        "rule": "SIGNAL_GROUP_MISSING",
+        "location": "intersections[0].laneSet[17].connectsTo[0].signalGroup",
+        "detail": "未提供信号组；需确认是否受控。未确认前不能按无信号处理，也不能猜组号",
+        "source": "J2735_202409; local MapData/Common/MessageFrame ASN.1 release 2024",
+        "field_id": "F056",
+        "lane_id": 18
+      },
+      {
+        "level": "WARNING",
+        "rule": "SIGNAL_GROUP_MISSING",
+        "location": "intersections[0].laneSet[17].connectsTo[1].signalGroup",
+        "detail": "未提供信号组；需确认是否受控。未确认前不能按无信号处理，也不能猜组号",
+        "source": "J2735_202409; local MapData/Common/MessageFrame ASN.1 release 2024",
+        "field_id": "F056",
+        "lane_id": 18
+      },
+      {
+        "level": "WARNING",
+        "rule": "SIGNAL_GROUP_MISSING",
+        "location": "intersections[0].laneSet[17].connectsTo[2].signalGroup",
+        "detail": "未提供信号组；需确认是否受控。未确认前不能按无信号处理，也不能猜组号",
+        "source": "J2735_202409; local MapData/Common/MessageFrame ASN.1 release 2024",
+        "field_id": "F056",
+        "lane_id": 18
+      },
+      {
+        "level": "INFO",
+        "rule": "EXTERNAL_EVIDENCE_REQUIRED",
+        "location": "文件整体",
+        "detail": "尚未核实官方路口编号、现场动作与连接完整性、信号组映射、坐标及宽度测量来源。非零值通过范围检查不表示现场正确；未运行 VSIM/SRMAuth。",
+        "source": "J2735_202409; local MapData/Common/MessageFrame ASN.1 release 2024",
+        "field_id": null
+      },
+      {
+        "level": "INFO",
+        "rule": "NO_LOCAL_SPEED",
+        "location": "文件整体",
+        "detail": "未提供节点局部限速，已有路口默认限速将沿用；默认限速也没有时无法确定有效限速，无需凭空增加局部值",
+        "source": "J2735_202409; local MapData/Common/MessageFrame ASN.1 release 2024",
+        "field_id": "F082"
+      },
+      {
+        "level": "INFO",
+        "rule": "NO_USER_RESTRICTION",
+        "location": "文件整体",
+        "detail": "已提供连接没有指定使用者类别限制，可按部署需要补充，不自动判错",
+        "source": "J2735_202409; local MapData/Common/MessageFrame ASN.1 release 2024",
+        "field_id": "F060"
+      },
+      {
+        "level": "INFO",
+        "rule": "OPTIONAL_FIELD_INFO",
+        "field_id": "F010",
+        "location": "value.restrictionList",
+        "detail": "使用者类别定义表"
+      },
+      {
+        "level": "INFO",
+        "rule": "OPTIONAL_FIELD_INFO",
+        "field_id": "F021",
+        "location": "I.refPoint.elevation",
+        "detail": "参考点高程未提供；应确认是否需要三维用途。这不能直接判定整份 MAP 非法或完全没有三维信息。"
+      },
+      {
+        "level": "INFO",
+        "rule": "OPTIONAL_FIELD_INFO",
+        "field_id": "F024",
+        "location": "I.speedLimits",
+        "detail": "限速列表未提供；确认本次交付是否需要法规限速，不推测或照搬另一处路口的数值。"
+      },
+      {
+        "level": "INFO",
+        "rule": "OPTIONAL_FIELD_INFO",
+        "field_id": "F061",
+        "location": "C.connectionID",
+        "detail": "连接索引为可选；未提供时记录缺省，并确认接收应用是否需要。"
+      },
+      {
+        "level": "INFO",
+        "rule": "OPTIONAL_FIELD_INFO",
+        "field_id": "F073",
+        "location": "N.attributes.data",
+        "detail": "节点附加数据容器；只检查已确认的局部限速分支"
+      },
+      {
+        "level": "INFO",
+        "rule": "OPTIONAL_FIELD_INFO",
+        "field_id": "F075",
+        "location": "N.attributes.dElevation",
+        "detail": "节点高程增量可选；未提供不等于所有节点缺少必填高程，平面道路可不发送高程变化。"
+      }
+    ]
+  }
+}
