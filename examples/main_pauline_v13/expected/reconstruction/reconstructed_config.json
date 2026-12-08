@@ -1,0 +1,12 @@
+{
+  "id": "reverse_1",
+  "name": "MAIN-PAULINE-TEST",
+  "origin": {
+    "lat": 42.2685889,
+    "lon": -83.7502572,
+    "elevation": 0.0,
+    "rotation": 0,
+    "x_offset": 0,
+    "y_offset": 0
+  }
+}

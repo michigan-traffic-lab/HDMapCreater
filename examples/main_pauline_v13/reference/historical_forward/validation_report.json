@@ -1,0 +1,178 @@
+{
+  "policy_validation": {
+    "valid": true,
+    "pedestrian_control_complete": true,
+    "errors": [],
+    "warnings": [
+      "Bicycle Lanelet 100301: segment-only conversion; cycling junction routes and signal groups are not inferred",
+      "Bicycle Lanelet 100302: segment-only conversion; cycling junction routes and signal groups are not inferred",
+      "Bicycle Lanelet 100304: segment-only conversion; cycling junction routes and signal groups are not inferred",
+      "Bicycle Lanelet 100305: segment-only conversion; cycling junction routes and signal groups are not inferred",
+      "Bicycle Lanelet 100306: segment-only conversion; cycling junction routes and signal groups are not inferred",
+      "Lanelet 100101: vehicle signal group unavailable; MAP uses 0 (unknown) unless a movement override is supplied",
+      "Lanelet 100102: vehicle signal group unavailable; MAP uses 0 (unknown) unless a movement override is supplied",
+      "Lanelet 100104: vehicle signal group unavailable; MAP uses 0 (unknown) unless a movement override is supplied",
+      "Lanelet 100105: vehicle signal group unavailable; MAP uses 0 (unknown) unless a movement override is supplied",
+      "Lanelet 100106: vehicle signal group unavailable; MAP uses 0 (unknown) unless a movement override is supplied",
+      "Lanelet 100107: vehicle signal group unavailable; MAP uses 0 (unknown) unless a movement override is supplied"
+    ],
+    "lane_assignment_count": 19,
+    "internal_assignment_count": 12,
+    "signal_group_count": 0
+  },
+  "structural_validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "Lane 1: signalGroup 0 means unknown",
+      "Lane 1: signalGroup 0 means unknown",
+      "Lane 2: signalGroup 0 means unknown",
+      "Lane 4: signalGroup 0 means unknown",
+      "Lane 5: signalGroup 0 means unknown",
+      "Lane 5: signalGroup 0 means unknown",
+      "Lane 6: signalGroup 0 means unknown",
+      "Lane 6: signalGroup 0 means unknown",
+      "Lane 7: signalGroup 0 means unknown"
+    ],
+    "lane_count": 19,
+    "node_count": 165,
+    "connection_count": 12
+  },
+  "codec_roundtrip": {
+    "equivalent": true,
+    "difference_count": 0,
+    "differences": []
+  },
+  "geometry_roundtrip": {
+    "equivalent": true,
+    "maximum_error_m": 0.006672581639775709,
+    "lanes_compared": 19,
+    "lane_errors": [
+      {
+        "lane_id": 1,
+        "lanelet_id": 100101,
+        "maximum_error_m": 0.005477590542323286,
+        "mean_error_m": 0.004084067015863719
+      },
+      {
+        "lane_id": 2,
+        "lanelet_id": 100102,
+        "maximum_error_m": 0.006068673299402294,
+        "mean_error_m": 0.004015868175594783
+      },
+      {
+        "lane_id": 3,
+        "lanelet_id": 100103,
+        "maximum_error_m": 0.006347502581883193,
+        "mean_error_m": 0.004274545745496709
+      },
+      {
+        "lane_id": 4,
+        "lanelet_id": 100104,
+        "maximum_error_m": 0.005512861500885367,
+        "mean_error_m": 0.003696398360027387
+      },
+      {
+        "lane_id": 5,
+        "lanelet_id": 100105,
+        "maximum_error_m": 0.006006255931281384,
+        "mean_error_m": 0.004498738537055408
+      },
+      {
+        "lane_id": 6,
+        "lanelet_id": 100106,
+        "maximum_error_m": 0.005552380569065815,
+        "mean_error_m": 0.0036251616100525137
+      },
+      {
+        "lane_id": 7,
+        "lanelet_id": 100107,
+        "maximum_error_m": 0.006672581639775709,
+        "mean_error_m": 0.004358135480497519
+      },
+      {
+        "lane_id": 8,
+        "lanelet_id": 100108,
+        "maximum_error_m": 0.00471702096299333,
+        "mean_error_m": 0.003279477622492088
+      },
+      {
+        "lane_id": 9,
+        "lanelet_id": 100109,
+        "maximum_error_m": 0.005939427782522083,
+        "mean_error_m": 0.004160431247697734
+      },
+      {
+        "lane_id": 10,
+        "lanelet_id": 100401,
+        "maximum_error_m": 0.004717852654830326,
+        "mean_error_m": 0.003914011816552254
+      },
+      {
+        "lane_id": 11,
+        "lanelet_id": 100402,
+        "maximum_error_m": 0.00591662134487576,
+        "mean_error_m": 0.004055164014459114
+      },
+      {
+        "lane_id": 12,
+        "lanelet_id": 100403,
+        "maximum_error_m": 0.005306566275188333,
+        "mean_error_m": 0.00352687222890544
+      },
+      {
+        "lane_id": 13,
+        "lanelet_id": 100301,
+        "maximum_error_m": 0.005032130778777513,
+        "mean_error_m": 0.003948605531004798
+      },
+      {
+        "lane_id": 14,
+        "lanelet_id": 100302,
+        "maximum_error_m": 0.004802671198191239,
+        "mean_error_m": 0.003377141216407315
+      },
+      {
+        "lane_id": 15,
+        "lanelet_id": 100304,
+        "maximum_error_m": 0.005932237242838412,
+        "mean_error_m": 0.003786196483092352
+      },
+      {
+        "lane_id": 16,
+        "lanelet_id": 100305,
+        "maximum_error_m": 0.00598620147786846,
+        "mean_error_m": 0.003967222162797212
+      },
+      {
+        "lane_id": 17,
+        "lanelet_id": 100110,
+        "maximum_error_m": 0.005318284243272723,
+        "mean_error_m": 0.003465411808244809
+      },
+      {
+        "lane_id": 18,
+        "lanelet_id": 100111,
+        "maximum_error_m": 0.006034251246423712,
+        "mean_error_m": 0.004005301438310003
+      },
+      {
+        "lane_id": 19,
+        "lanelet_id": 100306,
+        "maximum_error_m": 0.004157692276777211,
+        "mean_error_m": 0.003177744577666092
+      }
+    ]
+  },
+  "encoded_hex_characters": 1582,
+  "encoded_bytes": 791,
+  "outputs": {
+    "audit": "/mnt/d/Map/main_pauline_lanelet2/versions/20261105/22_v13_north_control_closed_loop/01_run/01_forward/lanelet_audit.json",
+    "policy": "/mnt/d/Map/main_pauline_lanelet2/versions/20261105/22_v13_north_control_closed_loop/01_run/01_forward/map_generation_policy.json",
+    "policy_validation": "/mnt/d/Map/main_pauline_lanelet2/versions/20261105/22_v13_north_control_closed_loop/01_run/01_forward/policy_validation_report.json",
+    "generated_dictionary": "/mnt/d/Map/main_pauline_lanelet2/versions/20261105/22_v13_north_control_closed_loop/01_run/01_forward/generated_map.json",
+    "encoded_message": "/mnt/d/Map/main_pauline_lanelet2/versions/20261105/22_v13_north_control_closed_loop/01_run/01_forward/generated_map.MAP",
+    "decoded_dictionary": "/mnt/d/Map/main_pauline_lanelet2/versions/20261105/22_v13_north_control_closed_loop/01_run/01_forward/decoded_map.json",
+    "validation_report": "/mnt/d/Map/main_pauline_lanelet2/versions/20261105/22_v13_north_control_closed_loop/01_run/01_forward/validation_report.md"
+  }
+}

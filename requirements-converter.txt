@@ -1,0 +1,4 @@
+# Tested Linux/WSL Python 3.10 dependency versions.
+# Install modules/codec and modules/map-tools separately with this constraints file.
+lanelet2==1.2.3
+pycrate==0.8.1

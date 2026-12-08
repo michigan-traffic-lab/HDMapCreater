@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "upstream_base": "172b227138cfdbccd9c87e41e609a3ea957bf8af",
+  "modules": [
+    {"name":"imagery","path":"modules/imagery","url":"https://github.com/StevenMarsGU/satellite_lanelet2.git","commit":"8392da60e62b7cc94ea4ae877ca393d52b2728bf","role":"Satellite inspection, RPC/DEM orthorectification, relative calibration and measured RGB/PAN display"},
+    {"name":"map-tools","path":"modules/map-tools","url":"https://github.com/StevenMarsGU/lanelet2-map-tools.git","commit":"7b147d72381a1bb34acc74d73e431e9dcdfa4b7a","role":"Lanelet2/MAP conversion, reconstruction and read-only MAP JSON audit"},
+    {"name":"codec","path":"modules/codec","url":"https://github.com/StevenMarsGU/PyV2XLib_ASN.git","commit":"82bbab89142bce54fa373a1e9febd9be48df834b","role":"Existing MAP dictionary/UPER codec and ASN.1 bindings; preserve upstream attribution","tested_code_base":"89a5d50e70f88745400d1fb12068ad45d0848a54","difference_from_code_base":"README.md and README.en.md only"}
+  ]
+}

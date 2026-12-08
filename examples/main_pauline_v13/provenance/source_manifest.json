@@ -1,0 +1,117 @@
+{
+  "case": "Main-Pauline V13",
+  "date": "2026-12-07",
+  "original_source_sha256": "c495dc1363f7be33cdd486e0aa60c64657731f0b0ffe5419b4bef72be865b311",
+  "historical_converter_commit": "89a5d50e70f88745400d1fb12068ad45d0848a54",
+  "files": [
+    {
+      "file": "input/source_lanelet2.osm",
+      "bytes": 106374,
+      "sha256": "c495dc1363f7be33cdd486e0aa60c64657731f0b0ffe5419b4bef72be865b311",
+      "source": "D:\\Map\\main_pauline_lanelet2\\versions\\20261105\\17_west_geometry_review_v13\\lanelet2_west_refined_v13.osm"
+    },
+    {
+      "file": "input/converter_input.osm",
+      "bytes": 106470,
+      "sha256": "e2dd2bec063fd800617fa0589260387d1d6ddf063174e387f02a8b438d7e589e",
+      "source": "D:\\Map\\main_pauline_lanelet2\\versions\\20261105\\23_v13_files_snapshot\\01_run\\converter_input.osm"
+    },
+    {
+      "file": "input/configs.json",
+      "bytes": 654,
+      "sha256": "640b3cf8e2c6d2b24f07004bfaf17c6b4b488f88700a76dd5ab623f015166a9e",
+      "source": "D:\\Map\\main_pauline_lanelet2\\versions\\20261105\\23_v13_files_snapshot\\01_run\\configs.json"
+    },
+    {
+      "file": "input/map_generation_policy.json",
+      "bytes": 7576,
+      "sha256": "307d37310fdafa2d1441a34f84e246051f3765371522460c218196e8fa7fc1aa",
+      "source": "D:\\Map\\main_pauline_lanelet2\\versions\\20261105\\23_v13_files_snapshot\\01_run\\test_policy.json"
+    },
+    {
+      "file": "reference/historical_forward/generated_map.json",
+      "bytes": 47762,
+      "sha256": "6ff8582ac3fd581a01127732ed359432f9f8b577a6570673e0b1c3649599bbbc",
+      "source": "D:\\Map\\main_pauline_lanelet2\\versions\\20261105\\23_v13_files_snapshot\\01_run\\01_forward\\generated_map.json"
+    },
+    {
+      "file": "reference/historical_forward/decoded_map.json",
+      "bytes": 47762,
+      "sha256": "6ff8582ac3fd581a01127732ed359432f9f8b577a6570673e0b1c3649599bbbc",
+      "source": "D:\\Map\\main_pauline_lanelet2\\versions\\20261105\\23_v13_files_snapshot\\01_run\\01_forward\\decoded_map.json"
+    },
+    {
+      "file": "reference/historical_forward/generated_map.hex",
+      "bytes": 1583,
+      "sha256": "0ed9f556e64f953979bf794c78fec34f3988d3b9a82d024b61af88ffa321e582",
+      "source": "D:\\Map\\main_pauline_lanelet2\\versions\\20261105\\23_v13_files_snapshot\\01_run\\01_forward\\generated_map.MAP"
+    },
+    {
+      "file": "reference/historical_forward/validation_report.json",
+      "bytes": 6578,
+      "sha256": "16516e3df64b93ff3c16098da065b412033cd10834c05a673efa1c4f8c4b7962",
+      "source": "D:\\Map\\main_pauline_lanelet2\\versions\\20261105\\23_v13_files_snapshot\\01_run\\01_forward\\validation_report.json"
+    },
+    {
+      "file": "reference/historical_forward/lanelet_audit.json",
+      "bytes": 119185,
+      "sha256": "34a666e2a5a0731844b6d3ee16f5f0223bfc42394f20ca9848413f75c9ff6fae",
+      "source": "D:\\Map\\main_pauline_lanelet2\\versions\\20261105\\23_v13_files_snapshot\\01_run\\01_forward\\lanelet_audit.json"
+    },
+    {
+      "file": "reference/historical_closed_loop_summary.json",
+      "bytes": 34671,
+      "sha256": "334d6e82ffdb6396c6d3fba234d1751be26dde90877d87bacf8df1b49a407bd2",
+      "source": "D:\\Map\\main_pauline_lanelet2\\versions\\20261105\\23_v13_files_snapshot\\01_run\\v13_closed_loop_summary.json"
+    },
+    {
+      "file": "expected/maneuvers_candidate/map.json",
+      "bytes": 48583,
+      "sha256": "557987ca7983a58371a700ece2a9e123237e65e21209613876388365c456b027",
+      "source": "D:\\Map\\main_pauline_lanelet2\\versions\\20261105\\24_v13_lane_maneuvers_candidate\\v13_lane_maneuvers.json"
+    },
+    {
+      "file": "expected/maneuvers_candidate/map.hex",
+      "bytes": 1615,
+      "sha256": "a3bdecacc7e79318db16515e19da542f21bfcc5d6f43bb4393b807a9eba30e02",
+      "source": "D:\\Map\\main_pauline_lanelet2\\versions\\20261105\\24_v13_lane_maneuvers_candidate\\v13_lane_maneuvers.MAP"
+    },
+    {
+      "file": "expected/maneuvers_candidate/native_decoded.json",
+      "bytes": 45188,
+      "sha256": "a135f79afc7ee79b8974a1293d5e1e5b00df21b67e9b118090f7b48e6baf6194",
+      "source": "D:\\Map\\main_pauline_lanelet2\\versions\\20261105\\24_v13_lane_maneuvers_candidate\\v13_lane_maneuvers_decoded_native.json"
+    },
+    {
+      "file": "expected/maneuvers_candidate/historical_validation.json",
+      "bytes": 2761,
+      "sha256": "0ac46d75e5c7127b5be418a7b2bfcf53307b9f2d12b1183e559bc0ff58dbf54b",
+      "source": "D:\\Map\\main_pauline_lanelet2\\versions\\20261105\\24_v13_lane_maneuvers_candidate\\validation.json"
+    },
+    {
+      "file": "expected/reconstruction/reconstructed_lanelet2.osm",
+      "bytes": 176630,
+      "sha256": "ecf3809c41ed9e6fe793fe1ad864980d55959653a7a7fd8b9e11a2e2686af945",
+      "source": "D:\\Map\\main_pauline_lanelet2\\versions\\20261105\\25_v13_lane_maneuvers_reverse_check\\reverse\\reconstructed_lanelet2.osm"
+    },
+    {
+      "file": "expected/reconstruction/reconstructed_lanelet2_shared.osm",
+      "bytes": 121198,
+      "sha256": "2c69f86f8ae7e613bac3b08a2f2ceca531b9783868901e0b2851c654c9d48949",
+      "source": "D:\\Map\\main_pauline_lanelet2\\versions\\20261105\\25_v13_lane_maneuvers_reverse_check\\reverse\\reconstructed_lanelet2_shared.osm"
+    },
+    {
+      "file": "expected/reconstruction/reconstructed_config.json",
+      "bytes": 199,
+      "sha256": "376f29293b40350f37f41234fc1528201dd0726b8d592cd0018d7b4a1b5e9f9c",
+      "source": "D:\\Map\\main_pauline_lanelet2\\versions\\20261105\\25_v13_lane_maneuvers_reverse_check\\reverse\\reconstructed_config.json"
+    },
+    {
+      "file": "expected/reconstruction/historical_validation.json",
+      "bytes": 30650,
+      "sha256": "f4ab9642f28667ae124e63d44a531e830f2899b889f6f3fb2d32ebc86800b77c",
+      "source": "D:\\Map\\main_pauline_lanelet2\\versions\\20261105\\25_v13_lane_maneuvers_reverse_check\\reverse\\reverse_validation.json"
+    }
+  ],
+  "notes": "Source copies are byte-identical; all original files retained. Main-Stadium is a separate presentation case. No imagery, DEM, installers or binary dependencies are included."
+}

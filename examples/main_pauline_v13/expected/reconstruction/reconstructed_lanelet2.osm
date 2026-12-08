@@ -1,0 +1,4603 @@
+<?xml version='1.0' encoding='utf-8'?>
+<osm version="0.6" generator="PyV2XLib_ASN" upload="never">
+  <node id="1000000" visible="true" version="1" lat="42.2690829177" lon="-83.7502422545">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000001" visible="true" version="1" lat="42.2690752511" lon="-83.7502427348">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000002" visible="true" version="1" lat="42.2690677220" lon="-83.7502431141">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000003" visible="true" version="1" lat="42.2689821689" lon="-83.7502497902">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000004" visible="true" version="1" lat="42.2688975670" lon="-83.7502576598">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000005" visible="true" version="1" lat="42.2688554467" lon="-83.7502594553">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000006" visible="true" version="1" lat="42.2687709810" lon="-83.7502634522">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000007" visible="true" version="1" lat="42.2687288701" lon="-83.7502645391">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000008" visible="true" version="1" lat="42.2687238741" lon="-83.7502649220">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000009" visible="true" version="1" lat="42.2687191870" lon="-83.7502651545">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000010" visible="true" version="1" lat="42.2690844527" lon="-83.7502866908">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000011" visible="true" version="1" lat="42.2690766348" lon="-83.7502871802">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000012" visible="true" version="1" lat="42.2690695795" lon="-83.7502875282">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000013" visible="true" version="1" lat="42.2689842625" lon="-83.7502941852">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000014" visible="true" version="1" lat="42.2688994347" lon="-83.7503020730">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000015" visible="true" version="1" lat="42.2688565700" lon="-83.7503039138">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000016" visible="true" version="1" lat="42.2687719661" lon="-83.7503079166">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000017" visible="true" version="1" lat="42.2687296323" lon="-83.7503090115">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000018" visible="true" version="1" lat="42.2687254456" lon="-83.7503093558">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000019" visible="true" version="1" lat="42.2687204098" lon="-83.7503096082">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000020" visible="true" version="1" lat="42.2690836852" lon="-83.7502644727">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000021" visible="true" version="1" lat="42.2690759429" lon="-83.7502649575">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000022" visible="true" version="1" lat="42.2690686508" lon="-83.7502653211">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000023" visible="true" version="1" lat="42.2689832157" lon="-83.7502719877">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000024" visible="true" version="1" lat="42.2688985009" lon="-83.7502798664">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000025" visible="true" version="1" lat="42.2688560084" lon="-83.7502816845">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000026" visible="true" version="1" lat="42.2687714736" lon="-83.7502856844">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000027" visible="true" version="1" lat="42.2687292512" lon="-83.7502867753">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000028" visible="true" version="1" lat="42.2687246598" lon="-83.7502871389">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000029" visible="true" version="1" lat="42.2687197984" lon="-83.7502873814">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000000" visible="true" version="1">
+    <nd ref="1000000" />
+    <nd ref="1000001" />
+    <nd ref="1000002" />
+    <nd ref="1000003" />
+    <nd ref="1000004" />
+    <nd ref="1000005" />
+    <nd ref="1000006" />
+    <nd ref="1000007" />
+    <nd ref="1000008" />
+    <nd ref="1000009" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000001" visible="true" version="1">
+    <nd ref="1000010" />
+    <nd ref="1000011" />
+    <nd ref="1000012" />
+    <nd ref="1000013" />
+    <nd ref="1000014" />
+    <nd ref="1000015" />
+    <nd ref="1000016" />
+    <nd ref="1000017" />
+    <nd ref="1000018" />
+    <nd ref="1000019" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000002" visible="true" version="1">
+    <nd ref="1000020" />
+    <nd ref="1000021" />
+    <nd ref="1000022" />
+    <nd ref="1000023" />
+    <nd ref="1000024" />
+    <nd ref="1000025" />
+    <nd ref="1000026" />
+    <nd ref="1000027" />
+    <nd ref="1000028" />
+    <nd ref="1000029" />
+    <tag k="type" v="virtual" />
+  </way>
+  <relation id="100101" visible="true" version="1">
+    <member type="way" ref="2000000" role="left" />
+    <member type="way" ref="2000001" role="right" />
+    <member type="way" ref="2000002" role="centerline" />
+    <tag k="type" v="lanelet" />
+    <tag k="subtype" v="road" />
+    <tag k="location" v="urban" />
+    <tag k="one_way" v="yes" />
+    <tag k="map_lane_id" v="1" />
+    <tag k="map_role" v="ingress" />
+    <tag k="ingress_approach" v="1" />
+    <tag k="signal_groups" v="0" />
+    <member type="relation" ref="3000000" role="regulatory_element" />
+  </relation>
+  <node id="1000030" visible="true" version="1" lat="42.2690842614" lon="-83.7502104381">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000031" visible="true" version="1" lat="42.2690762097" lon="-83.7502110405">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000032" visible="true" version="1" lat="42.2690685642" lon="-83.7502115249">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000033" visible="true" version="1" lat="42.2689841633" lon="-83.7502173464">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000034" visible="true" version="1" lat="42.2688990149" lon="-83.7502240007">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000035" visible="true" version="1" lat="42.2688144418" lon="-83.7502261762">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000036" visible="true" version="1" lat="42.2687298215" lon="-83.7502301797">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000037" visible="true" version="1" lat="42.2687245937" lon="-83.7502302975">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000038" visible="true" version="1" lat="42.2687198553" lon="-83.7502305465">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000039" visible="true" version="1" lat="42.2690856297" lon="-83.7502435988">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000040" visible="true" version="1" lat="42.2690774766" lon="-83.7502442085">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000041" visible="true" version="1" lat="42.2690698177" lon="-83.7502446938">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000042" visible="true" version="1" lat="42.2689855091" lon="-83.7502505087">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000043" visible="true" version="1" lat="42.2688999674" lon="-83.7502571876">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000044" visible="true" version="1" lat="42.2688151107" lon="-83.7502593757">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000045" visible="true" version="1" lat="42.2687306614" lon="-83.7502633721">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000046" visible="true" version="1" lat="42.2687252662" lon="-83.7502634968">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000047" visible="true" version="1" lat="42.2687208219" lon="-83.7502637326">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000048" visible="true" version="1" lat="42.2690849456" lon="-83.7502270185">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000049" visible="true" version="1" lat="42.2690768432" lon="-83.7502276245">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000050" visible="true" version="1" lat="42.2690691909" lon="-83.7502281094">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000051" visible="true" version="1" lat="42.2689848362" lon="-83.7502339275">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000052" visible="true" version="1" lat="42.2688994911" lon="-83.7502405941">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000053" visible="true" version="1" lat="42.2688147763" lon="-83.7502427760">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000054" visible="true" version="1" lat="42.2687302415" lon="-83.7502467759">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000055" visible="true" version="1" lat="42.2687249299" lon="-83.7502468971">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000056" visible="true" version="1" lat="42.2687203386" lon="-83.7502471395">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000003" visible="true" version="1">
+    <nd ref="1000030" />
+    <nd ref="1000031" />
+    <nd ref="1000032" />
+    <nd ref="1000033" />
+    <nd ref="1000034" />
+    <nd ref="1000035" />
+    <nd ref="1000036" />
+    <nd ref="1000037" />
+    <nd ref="1000038" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000004" visible="true" version="1">
+    <nd ref="1000039" />
+    <nd ref="1000040" />
+    <nd ref="1000041" />
+    <nd ref="1000042" />
+    <nd ref="1000043" />
+    <nd ref="1000044" />
+    <nd ref="1000045" />
+    <nd ref="1000046" />
+    <nd ref="1000047" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000005" visible="true" version="1">
+    <nd ref="1000048" />
+    <nd ref="1000049" />
+    <nd ref="1000050" />
+    <nd ref="1000051" />
+    <nd ref="1000052" />
+    <nd ref="1000053" />
+    <nd ref="1000054" />
+    <nd ref="1000055" />
+    <nd ref="1000056" />
+    <tag k="type" v="virtual" />
+  </way>
+  <relation id="100102" visible="true" version="1">
+    <member type="way" ref="2000003" role="left" />
+    <member type="way" ref="2000004" role="right" />
+    <member type="way" ref="2000005" role="centerline" />
+    <tag k="type" v="lanelet" />
+    <tag k="subtype" v="road" />
+    <tag k="location" v="urban" />
+    <tag k="one_way" v="yes" />
+    <tag k="map_lane_id" v="2" />
+    <tag k="map_role" v="ingress" />
+    <tag k="ingress_approach" v="1" />
+    <tag k="signal_groups" v="0" />
+    <member type="relation" ref="3000001" role="regulatory_element" />
+  </relation>
+  <node id="1000057" visible="true" version="1" lat="42.2684467258" lon="-83.7502968568">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000058" visible="true" version="1" lat="42.2684411780" lon="-83.7502972183">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000059" visible="true" version="1" lat="42.2684370863" lon="-83.7502974531">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000060" visible="true" version="1" lat="42.2683450004" lon="-83.7503018160">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000061" visible="true" version="1" lat="42.2682528152" lon="-83.7503060582">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000062" visible="true" version="1" lat="42.2682484700" lon="-83.7503063066">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000063" visible="true" version="1" lat="42.2682443224" lon="-83.7503065494">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000064" visible="true" version="1" lat="42.2684480311" lon="-83.7503331773">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000065" visible="true" version="1" lat="42.2684424156" lon="-83.7503335430">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000066" visible="true" version="1" lat="42.2684380448" lon="-83.7503337931">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000067" visible="true" version="1" lat="42.2683459366" lon="-83.7503381570">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000068" visible="true" version="1" lat="42.2682537477" lon="-83.7503423993">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000069" visible="true" version="1" lat="42.2682496305" lon="-83.7503426358">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000070" visible="true" version="1" lat="42.2682454956" lon="-83.7503428778">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000071" visible="true" version="1" lat="42.2684473784" lon="-83.7503150170">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000072" visible="true" version="1" lat="42.2684417968" lon="-83.7503153807">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000073" visible="true" version="1" lat="42.2684375656" lon="-83.7503156231">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000074" visible="true" version="1" lat="42.2683454685" lon="-83.7503199865">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000075" visible="true" version="1" lat="42.2682532815" lon="-83.7503242288">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000076" visible="true" version="1" lat="42.2682490502" lon="-83.7503244712">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000077" visible="true" version="1" lat="42.2682449090" lon="-83.7503247136">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000006" visible="true" version="1">
+    <nd ref="1000057" />
+    <nd ref="1000058" />
+    <nd ref="1000059" />
+    <nd ref="1000060" />
+    <nd ref="1000061" />
+    <nd ref="1000062" />
+    <nd ref="1000063" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000007" visible="true" version="1">
+    <nd ref="1000064" />
+    <nd ref="1000065" />
+    <nd ref="1000066" />
+    <nd ref="1000067" />
+    <nd ref="1000068" />
+    <nd ref="1000069" />
+    <nd ref="1000070" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000008" visible="true" version="1">
+    <nd ref="1000071" />
+    <nd ref="1000072" />
+    <nd ref="1000073" />
+    <nd ref="1000074" />
+    <nd ref="1000075" />
+    <nd ref="1000076" />
+    <nd ref="1000077" />
+    <tag k="type" v="virtual" />
+  </way>
+  <relation id="100103" visible="true" version="1">
+    <member type="way" ref="2000006" role="left" />
+    <member type="way" ref="2000007" role="right" />
+    <member type="way" ref="2000008" role="centerline" />
+    <tag k="type" v="lanelet" />
+    <tag k="subtype" v="road" />
+    <tag k="location" v="urban" />
+    <tag k="one_way" v="yes" />
+    <tag k="map_lane_id" v="3" />
+    <tag k="map_role" v="egress" />
+    <tag k="egress_approach" v="2" />
+  </relation>
+  <node id="1000078" visible="true" version="1" lat="42.2682462646" lon="-83.7503067564">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000079" visible="true" version="1" lat="42.2682511015" lon="-83.7503064627">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000080" visible="true" version="1" lat="42.2682549128" lon="-83.7503057864">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000081" visible="true" version="1" lat="42.2683007110" lon="-83.7503036108">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000082" visible="true" version="1" lat="42.2683928873" lon="-83.7502992478">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000083" visible="true" version="1" lat="42.2684391004" lon="-83.7502971858">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000084" visible="true" version="1" lat="42.2684448395" lon="-83.7502966975">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000085" visible="true" version="1" lat="42.2684497923" lon="-83.7502965903">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000086" visible="true" version="1" lat="42.2682449939" lon="-83.7502665513">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000087" visible="true" version="1" lat="42.2682486194" lon="-83.7502663602">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000088" visible="true" version="1" lat="42.2682536308" lon="-83.7502655820">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000089" visible="true" version="1" lat="42.2682996595" lon="-83.7502633941">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000090" visible="true" version="1" lat="42.2683918573" lon="-83.7502590301">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000091" visible="true" version="1" lat="42.2684380114" lon="-83.7502569709">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000092" visible="true" version="1" lat="42.2684436156" lon="-83.7502564896">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000093" visible="true" version="1" lat="42.2684492858" lon="-83.7502563544">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000094" visible="true" version="1" lat="42.2682456292" lon="-83.7502866539">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000095" visible="true" version="1" lat="42.2682498605" lon="-83.7502864115">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000096" visible="true" version="1" lat="42.2682542718" lon="-83.7502856842">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000097" visible="true" version="1" lat="42.2683001853" lon="-83.7502835025">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000098" visible="true" version="1" lat="42.2683923723" lon="-83.7502791389">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000099" visible="true" version="1" lat="42.2684385559" lon="-83.7502770784">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000100" visible="true" version="1" lat="42.2684442275" lon="-83.7502765936">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000101" visible="true" version="1" lat="42.2684495391" lon="-83.7502764723">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000009" visible="true" version="1">
+    <nd ref="1000078" />
+    <nd ref="1000079" />
+    <nd ref="1000080" />
+    <nd ref="1000081" />
+    <nd ref="1000082" />
+    <nd ref="1000083" />
+    <nd ref="1000084" />
+    <nd ref="1000085" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000010" visible="true" version="1">
+    <nd ref="1000086" />
+    <nd ref="1000087" />
+    <nd ref="1000088" />
+    <nd ref="1000089" />
+    <nd ref="1000090" />
+    <nd ref="1000091" />
+    <nd ref="1000092" />
+    <nd ref="1000093" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000011" visible="true" version="1">
+    <nd ref="1000094" />
+    <nd ref="1000095" />
+    <nd ref="1000096" />
+    <nd ref="1000097" />
+    <nd ref="1000098" />
+    <nd ref="1000099" />
+    <nd ref="1000100" />
+    <nd ref="1000101" />
+    <tag k="type" v="virtual" />
+  </way>
+  <relation id="100104" visible="true" version="1">
+    <member type="way" ref="2000009" role="left" />
+    <member type="way" ref="2000010" role="right" />
+    <member type="way" ref="2000011" role="centerline" />
+    <tag k="type" v="lanelet" />
+    <tag k="subtype" v="road" />
+    <tag k="location" v="urban" />
+    <tag k="one_way" v="yes" />
+    <tag k="map_lane_id" v="4" />
+    <tag k="map_role" v="ingress" />
+    <tag k="ingress_approach" v="2" />
+    <tag k="signal_groups" v="0" />
+    <member type="relation" ref="3000002" role="regulatory_element" />
+  </relation>
+  <node id="1000102" visible="true" version="1" lat="42.2682472163" lon="-83.7502658426">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000103" visible="true" version="1" lat="42.2682502569" lon="-83.7502652531">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000104" visible="true" version="1" lat="42.2682557601" lon="-83.7502656163">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000105" visible="true" version="1" lat="42.2683016874" lon="-83.7502633089">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000106" visible="true" version="1" lat="42.2683938633" lon="-83.7502590671">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000107" visible="true" version="1" lat="42.2684400935" lon="-83.7502568873">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000108" visible="true" version="1" lat="42.2684452336" lon="-83.7502568904">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000109" visible="true" version="1" lat="42.2684508303" lon="-83.7502565072">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000110" visible="true" version="1" lat="42.2682436821" lon="-83.7502269822">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000111" visible="true" version="1" lat="42.2682494641" lon="-83.7502261171">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000112" visible="true" version="1" lat="42.2682549441" lon="-83.7502264811">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000113" visible="true" version="1" lat="42.2683006637" lon="-83.7502241826">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000114" visible="true" version="1" lat="42.2683928619" lon="-83.7502199397">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000115" visible="true" version="1" lat="42.2684391789" lon="-83.7502177559">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000116" visible="true" version="1" lat="42.2684444818" lon="-83.7502177528">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000117" visible="true" version="1" lat="42.2684493282" lon="-83.7502174087">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000118" visible="true" version="1" lat="42.2682454492" lon="-83.7502464124">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000119" visible="true" version="1" lat="42.2682498605" lon="-83.7502456851">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000120" visible="true" version="1" lat="42.2682553521" lon="-83.7502460487">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000121" visible="true" version="1" lat="42.2683011755" lon="-83.7502437458">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000122" visible="true" version="1" lat="42.2683933626" lon="-83.7502395034">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000123" visible="true" version="1" lat="42.2684396362" lon="-83.7502373216">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000124" visible="true" version="1" lat="42.2684448577" lon="-83.7502373216">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000125" visible="true" version="1" lat="42.2684500793" lon="-83.7502369580">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000012" visible="true" version="1">
+    <nd ref="1000102" />
+    <nd ref="1000103" />
+    <nd ref="1000104" />
+    <nd ref="1000105" />
+    <nd ref="1000106" />
+    <nd ref="1000107" />
+    <nd ref="1000108" />
+    <nd ref="1000109" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000013" visible="true" version="1">
+    <nd ref="1000110" />
+    <nd ref="1000111" />
+    <nd ref="1000112" />
+    <nd ref="1000113" />
+    <nd ref="1000114" />
+    <nd ref="1000115" />
+    <nd ref="1000116" />
+    <nd ref="1000117" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000014" visible="true" version="1">
+    <nd ref="1000118" />
+    <nd ref="1000119" />
+    <nd ref="1000120" />
+    <nd ref="1000121" />
+    <nd ref="1000122" />
+    <nd ref="1000123" />
+    <nd ref="1000124" />
+    <nd ref="1000125" />
+    <tag k="type" v="virtual" />
+  </way>
+  <relation id="100105" visible="true" version="1">
+    <member type="way" ref="2000012" role="left" />
+    <member type="way" ref="2000013" role="right" />
+    <member type="way" ref="2000014" role="centerline" />
+    <tag k="type" v="lanelet" />
+    <tag k="subtype" v="road" />
+    <tag k="location" v="urban" />
+    <tag k="one_way" v="yes" />
+    <tag k="map_lane_id" v="5" />
+    <tag k="map_role" v="ingress" />
+    <tag k="ingress_approach" v="2" />
+    <tag k="signal_groups" v="0" />
+    <member type="relation" ref="3000003" role="regulatory_element" />
+  </relation>
+  <node id="1000126" visible="true" version="1" lat="42.2685799773" lon="-83.7507425678">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000127" visible="true" version="1" lat="42.2685801475" lon="-83.7507364320">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000128" visible="true" version="1" lat="42.2685805084" lon="-83.7507295023">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000129" visible="true" version="1" lat="42.2685815919" lon="-83.7506999673">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000130" visible="true" version="1" lat="42.2685836657" lon="-83.7506420652">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000131" visible="true" version="1" lat="42.2685844765" lon="-83.7506110196">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000132" visible="true" version="1" lat="42.2685854676" lon="-83.7505852995">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000133" visible="true" version="1" lat="42.2685860035" lon="-83.7505613066">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000134" visible="true" version="1" lat="42.2685884311" lon="-83.7505035749">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000135" visible="true" version="1" lat="42.2685905949" lon="-83.7504464048">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000136" visible="true" version="1" lat="42.2685909626" lon="-83.7504341626">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000137" visible="true" version="1" lat="42.2685912349" lon="-83.7504218294">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000138" visible="true" version="1" lat="42.2685544280" lon="-83.7507412695">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000139" visible="true" version="1" lat="42.2685546179" lon="-83.7507345570">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000140" visible="true" version="1" lat="42.2685549772" lon="-83.7507276688">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000141" visible="true" version="1" lat="42.2685560546" lon="-83.7506982957">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000142" visible="true" version="1" lat="42.2685581225" lon="-83.7506405636">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000143" visible="true" version="1" lat="42.2685589323" lon="-83.7506095497">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000144" visible="true" version="1" lat="42.2685599219" lon="-83.7505838768">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000145" visible="true" version="1" lat="42.2685604665" lon="-83.7505596281">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000146" visible="true" version="1" lat="42.2685629006" lon="-83.7505017255">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000147" visible="true" version="1" lat="42.2685650582" lon="-83.7504447158">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000148" visible="true" version="1" lat="42.2685654108" lon="-83.7504329584">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000149" visible="true" version="1" lat="42.2685656787" lon="-83.7504208073">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000150" visible="true" version="1" lat="42.2685672026" lon="-83.7507419186">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000151" visible="true" version="1" lat="42.2685673827" lon="-83.7507354945">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000152" visible="true" version="1" lat="42.2685677428" lon="-83.7507285855">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000153" visible="true" version="1" lat="42.2685688233" lon="-83.7506991315">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000154" visible="true" version="1" lat="42.2685708941" lon="-83.7506413144">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000155" visible="true" version="1" lat="42.2685717044" lon="-83.7506102846">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000156" visible="true" version="1" lat="42.2685726948" lon="-83.7505845881">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000157" visible="true" version="1" lat="42.2685732350" lon="-83.7505604674">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000158" visible="true" version="1" lat="42.2685756659" lon="-83.7505026502">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000159" visible="true" version="1" lat="42.2685778266" lon="-83.7504455603">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000160" visible="true" version="1" lat="42.2685781867" lon="-83.7504335605">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000161" visible="true" version="1" lat="42.2685784568" lon="-83.7504213183">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000015" visible="true" version="1">
+    <nd ref="1000126" />
+    <nd ref="1000127" />
+    <nd ref="1000128" />
+    <nd ref="1000129" />
+    <nd ref="1000130" />
+    <nd ref="1000131" />
+    <nd ref="1000132" />
+    <nd ref="1000133" />
+    <nd ref="1000134" />
+    <nd ref="1000135" />
+    <nd ref="1000136" />
+    <nd ref="1000137" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000016" visible="true" version="1">
+    <nd ref="1000138" />
+    <nd ref="1000139" />
+    <nd ref="1000140" />
+    <nd ref="1000141" />
+    <nd ref="1000142" />
+    <nd ref="1000143" />
+    <nd ref="1000144" />
+    <nd ref="1000145" />
+    <nd ref="1000146" />
+    <nd ref="1000147" />
+    <nd ref="1000148" />
+    <nd ref="1000149" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000017" visible="true" version="1">
+    <nd ref="1000150" />
+    <nd ref="1000151" />
+    <nd ref="1000152" />
+    <nd ref="1000153" />
+    <nd ref="1000154" />
+    <nd ref="1000155" />
+    <nd ref="1000156" />
+    <nd ref="1000157" />
+    <nd ref="1000158" />
+    <nd ref="1000159" />
+    <nd ref="1000160" />
+    <nd ref="1000161" />
+    <tag k="type" v="virtual" />
+  </way>
+  <relation id="100106" visible="true" version="1">
+    <member type="way" ref="2000015" role="left" />
+    <member type="way" ref="2000016" role="right" />
+    <member type="way" ref="2000017" role="centerline" />
+    <tag k="type" v="lanelet" />
+    <tag k="subtype" v="road" />
+    <tag k="location" v="urban" />
+    <tag k="one_way" v="yes" />
+    <tag k="map_lane_id" v="6" />
+    <tag k="map_role" v="ingress" />
+    <tag k="ingress_approach" v="3" />
+    <tag k="signal_groups" v="0" />
+    <member type="relation" ref="3000004" role="regulatory_element" />
+  </relation>
+  <node id="1000162" visible="true" version="1" lat="42.2685552213" lon="-83.7507417489">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000163" visible="true" version="1" lat="42.2685554014" lon="-83.7507353248">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000164" visible="true" version="1" lat="42.2685555854" lon="-83.7507287328">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000165" visible="true" version="1" lat="42.2685566620" lon="-83.7506709617">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000166" visible="true" version="1" lat="42.2685588209" lon="-83.7506132085">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000167" visible="true" version="1" lat="42.2685592731" lon="-83.7505873262">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000168" visible="true" version="1" lat="42.2685602601" lon="-83.7505617370">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000169" visible="true" version="1" lat="42.2685620591" lon="-83.7505038465">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000170" visible="true" version="1" lat="42.2685643969" lon="-83.7504461085">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000171" visible="true" version="1" lat="42.2685648494" lon="-83.7504336856">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000172" visible="true" version="1" lat="42.2685652993" lon="-83.7504215719">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000173" visible="true" version="1" lat="42.2685332705" lon="-83.7507406335">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000174" visible="true" version="1" lat="42.2685334505" lon="-83.7507342094">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000175" visible="true" version="1" lat="42.2685336266" lon="-83.7507279531">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000176" visible="true" version="1" lat="42.2685347111" lon="-83.7506698475">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000177" visible="true" version="1" lat="42.2685368739" lon="-83.7506119665">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000178" visible="true" version="1" lat="42.2685373222" lon="-83.7505862134">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000179" visible="true" version="1" lat="42.2685383158" lon="-83.7505604095">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000180" visible="true" version="1" lat="42.2685401181" lon="-83.7505024234">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000181" visible="true" version="1" lat="42.2685424619" lon="-83.7504445272">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000182" visible="true" version="1" lat="42.2685429098" lon="-83.7504322232">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000183" visible="true" version="1" lat="42.2685433602" lon="-83.7504200949">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000184" visible="true" version="1" lat="42.2685442459" lon="-83.7507411912">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000185" visible="true" version="1" lat="42.2685444260" lon="-83.7507347671">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000186" visible="true" version="1" lat="42.2685446060" lon="-83.7507283430">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000187" visible="true" version="1" lat="42.2685456866" lon="-83.7506704046">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000188" visible="true" version="1" lat="42.2685478474" lon="-83.7506125875">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000189" visible="true" version="1" lat="42.2685482976" lon="-83.7505867698">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000190" visible="true" version="1" lat="42.2685492880" lon="-83.7505610733">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000191" visible="true" version="1" lat="42.2685510886" lon="-83.7505031349">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000192" visible="true" version="1" lat="42.2685534294" lon="-83.7504453178">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000193" visible="true" version="1" lat="42.2685538796" lon="-83.7504329544">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000194" visible="true" version="1" lat="42.2685543297" lon="-83.7504208334">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000018" visible="true" version="1">
+    <nd ref="1000162" />
+    <nd ref="1000163" />
+    <nd ref="1000164" />
+    <nd ref="1000165" />
+    <nd ref="1000166" />
+    <nd ref="1000167" />
+    <nd ref="1000168" />
+    <nd ref="1000169" />
+    <nd ref="1000170" />
+    <nd ref="1000171" />
+    <nd ref="1000172" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000019" visible="true" version="1">
+    <nd ref="1000173" />
+    <nd ref="1000174" />
+    <nd ref="1000175" />
+    <nd ref="1000176" />
+    <nd ref="1000177" />
+    <nd ref="1000178" />
+    <nd ref="1000179" />
+    <nd ref="1000180" />
+    <nd ref="1000181" />
+    <nd ref="1000182" />
+    <nd ref="1000183" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000020" visible="true" version="1">
+    <nd ref="1000184" />
+    <nd ref="1000185" />
+    <nd ref="1000186" />
+    <nd ref="1000187" />
+    <nd ref="1000188" />
+    <nd ref="1000189" />
+    <nd ref="1000190" />
+    <nd ref="1000191" />
+    <nd ref="1000192" />
+    <nd ref="1000193" />
+    <nd ref="1000194" />
+    <tag k="type" v="virtual" />
+  </way>
+  <relation id="100107" visible="true" version="1">
+    <member type="way" ref="2000018" role="left" />
+    <member type="way" ref="2000019" role="right" />
+    <member type="way" ref="2000020" role="centerline" />
+    <tag k="type" v="lanelet" />
+    <tag k="subtype" v="road" />
+    <tag k="location" v="urban" />
+    <tag k="one_way" v="yes" />
+    <tag k="map_lane_id" v="7" />
+    <tag k="map_role" v="ingress" />
+    <tag k="ingress_approach" v="3" />
+    <tag k="signal_groups" v="0" />
+    <member type="relation" ref="3000005" role="regulatory_element" />
+  </relation>
+  <node id="1000195" visible="true" version="1" lat="42.2685910190" lon="-83.7504222242">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000196" visible="true" version="1" lat="42.2685908403" lon="-83.7504331753">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000197" visible="true" version="1" lat="42.2685905811" lon="-83.7504450162">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000198" visible="true" version="1" lat="42.2685884231" lon="-83.7505027574">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000199" visible="true" version="1" lat="42.2685862593" lon="-83.7505599305">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000200" visible="true" version="1" lat="42.2685856275" lon="-83.7505839774">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000201" visible="true" version="1" lat="42.2685846391" lon="-83.7506096153">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000202" visible="true" version="1" lat="42.2685841819" lon="-83.7506254797">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000203" visible="true" version="1" lat="42.2685838294" lon="-83.7506406254">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000204" visible="true" version="1" lat="42.2685815800" lon="-83.7506985238">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000205" visible="true" version="1" lat="42.2685805878" lon="-83.7507279058">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000206" visible="true" version="1" lat="42.2685803307" lon="-83.7507340167">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000207" visible="true" version="1" lat="42.2685799768" lon="-83.7507407993">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000208" visible="true" version="1" lat="42.2686199105" lon="-83.7504230792">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000209" visible="true" version="1" lat="42.2686197290" lon="-83.7504341883">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000210" visible="true" version="1" lat="42.2686194481" lon="-83.7504468318">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000211" visible="true" version="1" lat="42.2686172846" lon="-83.7505047250">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000212" visible="true" version="1" lat="42.2686151268" lon="-83.7505617317">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000213" visible="true" version="1" lat="42.2686144981" lon="-83.7505856840">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000214" visible="true" version="1" lat="42.2686135058" lon="-83.7506114391">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000215" visible="true" version="1" lat="42.2686130626" lon="-83.7506268469">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000216" visible="true" version="1" lat="42.2686126948" lon="-83.7506424885">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000217" visible="true" version="1" lat="42.2686104424" lon="-83.7507004670">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000218" visible="true" version="1" lat="42.2686094538" lon="-83.7507297505">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000219" visible="true" version="1" lat="42.2686091708" lon="-83.7507364879">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000220" visible="true" version="1" lat="42.2686088044" lon="-83.7507435232">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000221" visible="true" version="1" lat="42.2686054647" lon="-83.7504226517">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000222" visible="true" version="1" lat="42.2686052847" lon="-83.7504336818">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000223" visible="true" version="1" lat="42.2686050146" lon="-83.7504459240">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000224" visible="true" version="1" lat="42.2686028538" lon="-83.7505037412">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000225" visible="true" version="1" lat="42.2686006931" lon="-83.7505608311">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000226" visible="true" version="1" lat="42.2686000628" lon="-83.7505848307">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000227" visible="true" version="1" lat="42.2685990724" lon="-83.7506105272">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000228" visible="true" version="1" lat="42.2685986223" lon="-83.7506261633">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000229" visible="true" version="1" lat="42.2685982621" lon="-83.7506415570">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000230" visible="true" version="1" lat="42.2685960112" lon="-83.7506994954">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000231" visible="true" version="1" lat="42.2685950208" lon="-83.7507288282">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000232" visible="true" version="1" lat="42.2685947507" lon="-83.7507352523">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000233" visible="true" version="1" lat="42.2685943906" lon="-83.7507421613">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000021" visible="true" version="1">
+    <nd ref="1000195" />
+    <nd ref="1000196" />
+    <nd ref="1000197" />
+    <nd ref="1000198" />
+    <nd ref="1000199" />
+    <nd ref="1000200" />
+    <nd ref="1000201" />
+    <nd ref="1000202" />
+    <nd ref="1000203" />
+    <nd ref="1000204" />
+    <nd ref="1000205" />
+    <nd ref="1000206" />
+    <nd ref="1000207" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000022" visible="true" version="1">
+    <nd ref="1000208" />
+    <nd ref="1000209" />
+    <nd ref="1000210" />
+    <nd ref="1000211" />
+    <nd ref="1000212" />
+    <nd ref="1000213" />
+    <nd ref="1000214" />
+    <nd ref="1000215" />
+    <nd ref="1000216" />
+    <nd ref="1000217" />
+    <nd ref="1000218" />
+    <nd ref="1000219" />
+    <nd ref="1000220" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000023" visible="true" version="1">
+    <nd ref="1000221" />
+    <nd ref="1000222" />
+    <nd ref="1000223" />
+    <nd ref="1000224" />
+    <nd ref="1000225" />
+    <nd ref="1000226" />
+    <nd ref="1000227" />
+    <nd ref="1000228" />
+    <nd ref="1000229" />
+    <nd ref="1000230" />
+    <nd ref="1000231" />
+    <nd ref="1000232" />
+    <nd ref="1000233" />
+    <tag k="type" v="virtual" />
+  </way>
+  <relation id="100108" visible="true" version="1">
+    <member type="way" ref="2000021" role="left" />
+    <member type="way" ref="2000022" role="right" />
+    <member type="way" ref="2000023" role="centerline" />
+    <tag k="type" v="lanelet" />
+    <tag k="subtype" v="road" />
+    <tag k="location" v="urban" />
+    <tag k="one_way" v="yes" />
+    <tag k="map_lane_id" v="8" />
+    <tag k="map_role" v="egress" />
+    <tag k="egress_approach" v="3" />
+  </relation>
+  <node id="1000234" visible="true" version="1" lat="42.2687189812" lon="-83.7502301420">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000235" visible="true" version="1" lat="42.2687255652" lon="-83.7502296763">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000236" visible="true" version="1" lat="42.2687307157" lon="-83.7502296815">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000237" visible="true" version="1" lat="42.2688156632" lon="-83.7502273702">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000238" visible="true" version="1" lat="42.2689849775" lon="-83.7502180287">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000239" visible="true" version="1" lat="42.2690693453" lon="-83.7502123252">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000240" visible="true" version="1" lat="42.2690774368" lon="-83.7502117134">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000241" visible="true" version="1" lat="42.2690855344" lon="-83.7502111077">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000242" visible="true" version="1" lat="42.2687173746" lon="-83.7501885019">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000243" visible="true" version="1" lat="42.2687246547" lon="-83.7501879980">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000244" visible="true" version="1" lat="42.2687301274" lon="-83.7501879927">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000245" visible="true" version="1" lat="42.2688146095" lon="-83.7501856979">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000246" visible="true" version="1" lat="42.2689836146" lon="-83.7501763726">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000247" visible="true" version="1" lat="42.2690677762" lon="-83.7501706822">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000248" visible="true" version="1" lat="42.2690757094" lon="-83.7501700818">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000249" visible="true" version="1" lat="42.2690838165" lon="-83.7501694754">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000250" visible="true" version="1" lat="42.2687181779" lon="-83.7502093220">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000251" visible="true" version="1" lat="42.2687251100" lon="-83.7502088371">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000252" visible="true" version="1" lat="42.2687304215" lon="-83.7502088371">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000253" visible="true" version="1" lat="42.2688151364" lon="-83.7502065340">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000254" visible="true" version="1" lat="42.2689842960" lon="-83.7501972007">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000255" visible="true" version="1" lat="42.2690685607" lon="-83.7501915037">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000256" visible="true" version="1" lat="42.2690765731" lon="-83.7501908976">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000257" visible="true" version="1" lat="42.2690846755" lon="-83.7501902916">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000024" visible="true" version="1">
+    <nd ref="1000234" />
+    <nd ref="1000235" />
+    <nd ref="1000236" />
+    <nd ref="1000237" />
+    <nd ref="1000238" />
+    <nd ref="1000239" />
+    <nd ref="1000240" />
+    <nd ref="1000241" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000025" visible="true" version="1">
+    <nd ref="1000242" />
+    <nd ref="1000243" />
+    <nd ref="1000244" />
+    <nd ref="1000245" />
+    <nd ref="1000246" />
+    <nd ref="1000247" />
+    <nd ref="1000248" />
+    <nd ref="1000249" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000026" visible="true" version="1">
+    <nd ref="1000250" />
+    <nd ref="1000251" />
+    <nd ref="1000252" />
+    <nd ref="1000253" />
+    <nd ref="1000254" />
+    <nd ref="1000255" />
+    <nd ref="1000256" />
+    <nd ref="1000257" />
+    <tag k="type" v="virtual" />
+  </way>
+  <relation id="100109" visible="true" version="1">
+    <member type="way" ref="2000024" role="left" />
+    <member type="way" ref="2000025" role="right" />
+    <member type="way" ref="2000026" role="centerline" />
+    <tag k="type" v="lanelet" />
+    <tag k="subtype" v="road" />
+    <tag k="location" v="urban" />
+    <tag k="one_way" v="yes" />
+    <tag k="map_lane_id" v="9" />
+    <tag k="map_role" v="egress" />
+    <tag k="egress_approach" v="1" />
+  </relation>
+  <node id="1000258" visible="true" version="1" lat="42.2686912105" lon="-83.7503458913">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000259" visible="true" version="1" lat="42.2686914789" lon="-83.7503325119">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000260" visible="true" version="1" lat="42.2686918387" lon="-83.7503190736">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000261" visible="true" version="1" lat="42.2686930990" lon="-83.7502653815">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000262" visible="true" version="1" lat="42.2686944497" lon="-83.7502116721">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000263" visible="true" version="1" lat="42.2686948155" lon="-83.7501928812">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000264" visible="true" version="1" lat="42.2686947258" lon="-83.7501743031">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000265" visible="true" version="1" lat="42.2686664622" lon="-83.7503449907">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000266" visible="true" version="1" lat="42.2686667340" lon="-83.7503314614">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000267" visible="true" version="1" lat="42.2686670945" lon="-83.7503179911">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000268" visible="true" version="1" lat="42.2686683549" lon="-83.7502642910">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000269" visible="true" version="1" lat="42.2686697050" lon="-83.7502106082">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000270" visible="true" version="1" lat="42.2686700594" lon="-83.7501925512">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000271" visible="true" version="1" lat="42.2686699690" lon="-83.7501745238">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000272" visible="true" version="1" lat="42.2686788364" lon="-83.7503454410">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000273" visible="true" version="1" lat="42.2686791064" lon="-83.7503319867">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000274" visible="true" version="1" lat="42.2686794666" lon="-83.7503185323">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000275" visible="true" version="1" lat="42.2686807269" lon="-83.7502648362">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000276" visible="true" version="1" lat="42.2686820773" lon="-83.7502111401">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000277" visible="true" version="1" lat="42.2686824374" lon="-83.7501927162">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000278" visible="true" version="1" lat="42.2686823474" lon="-83.7501744134">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000027" visible="true" version="1">
+    <nd ref="1000258" />
+    <nd ref="1000259" />
+    <nd ref="1000260" />
+    <nd ref="1000261" />
+    <nd ref="1000262" />
+    <nd ref="1000263" />
+    <nd ref="1000264" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000028" visible="true" version="1">
+    <nd ref="1000265" />
+    <nd ref="1000266" />
+    <nd ref="1000267" />
+    <nd ref="1000268" />
+    <nd ref="1000269" />
+    <nd ref="1000270" />
+    <nd ref="1000271" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000029" visible="true" version="1">
+    <nd ref="1000272" />
+    <nd ref="1000273" />
+    <nd ref="1000274" />
+    <nd ref="1000275" />
+    <nd ref="1000276" />
+    <nd ref="1000277" />
+    <nd ref="1000278" />
+    <tag k="type" v="virtual" />
+  </way>
+  <relation id="100401" visible="true" version="1">
+    <member type="way" ref="2000027" role="left" />
+    <member type="way" ref="2000028" role="right" />
+    <member type="way" ref="2000029" role="centerline" />
+    <tag k="type" v="lanelet" />
+    <tag k="subtype" v="crosswalk" />
+    <tag k="location" v="urban" />
+    <tag k="one_way" v="no" />
+    <tag k="map_lane_id" v="10" />
+    <tag k="map_role" v="crosswalk" />
+    <tag k="map_lane_attributes" v="{&quot;directionalUse&quot;:[&quot;ingressPath&quot;,&quot;egressPath&quot;],&quot;sharedWith&quot;:&quot;pedestriansTraffic&quot;,&quot;laneType&quot;:[&quot;crosswalk&quot;,[0,16]]}" />
+    <member type="relation" ref="3000006" role="regulatory_element" />
+    <member type="relation" ref="3000007" role="regulatory_element" />
+  </relation>
+  <node id="1000279" visible="true" version="1" lat="42.2684994970" lon="-83.7503512178">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000280" visible="true" version="1" lat="42.2685015674" lon="-83.7502639594">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000281" visible="true" version="1" lat="42.2685037277" lon="-83.7501768222">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000282" visible="true" version="1" lat="42.2684732227" lon="-83.7503500877">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000283" visible="true" version="1" lat="42.2684752937" lon="-83.7502628040">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000284" visible="true" version="1" lat="42.2684774546" lon="-83.7501756415">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000285" visible="true" version="1" lat="42.2684863599" lon="-83.7503506528">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000286" visible="true" version="1" lat="42.2684884305" lon="-83.7502633817">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000287" visible="true" version="1" lat="42.2684905911" lon="-83.7501762318">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000030" visible="true" version="1">
+    <nd ref="1000279" />
+    <nd ref="1000280" />
+    <nd ref="1000281" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000031" visible="true" version="1">
+    <nd ref="1000282" />
+    <nd ref="1000283" />
+    <nd ref="1000284" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000032" visible="true" version="1">
+    <nd ref="1000285" />
+    <nd ref="1000286" />
+    <nd ref="1000287" />
+    <tag k="type" v="virtual" />
+  </way>
+  <relation id="100402" visible="true" version="1">
+    <member type="way" ref="2000030" role="left" />
+    <member type="way" ref="2000031" role="right" />
+    <member type="way" ref="2000032" role="centerline" />
+    <tag k="type" v="lanelet" />
+    <tag k="subtype" v="crosswalk" />
+    <tag k="location" v="urban" />
+    <tag k="one_way" v="no" />
+    <tag k="map_lane_id" v="11" />
+    <tag k="map_role" v="crosswalk" />
+    <tag k="map_lane_attributes" v="{&quot;directionalUse&quot;:[&quot;ingressPath&quot;,&quot;egressPath&quot;],&quot;sharedWith&quot;:&quot;pedestriansTraffic&quot;,&quot;laneType&quot;:[&quot;crosswalk&quot;,[0,16]]}" />
+    <member type="relation" ref="3000008" role="regulatory_element" />
+    <member type="relation" ref="3000009" role="regulatory_element" />
+  </relation>
+  <node id="1000288" visible="true" version="1" lat="42.2685315628" lon="-83.7504046366">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000289" visible="true" version="1" lat="42.2685839452" lon="-83.7504017329">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000290" visible="true" version="1" lat="42.2686363276" lon="-83.7503999189">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000291" visible="true" version="1" lat="42.2685304631" lon="-83.7503686677">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000292" visible="true" version="1" lat="42.2685830515" lon="-83.7503657536">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000293" visible="true" version="1" lat="42.2686356399" lon="-83.7503639314">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000294" visible="true" version="1" lat="42.2685310129" lon="-83.7503866522">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000295" visible="true" version="1" lat="42.2685834983" lon="-83.7503837432">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000296" visible="true" version="1" lat="42.2686359838" lon="-83.7503819252">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000033" visible="true" version="1">
+    <nd ref="1000288" />
+    <nd ref="1000289" />
+    <nd ref="1000290" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000034" visible="true" version="1">
+    <nd ref="1000291" />
+    <nd ref="1000292" />
+    <nd ref="1000293" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000035" visible="true" version="1">
+    <nd ref="1000294" />
+    <nd ref="1000295" />
+    <nd ref="1000296" />
+    <tag k="type" v="virtual" />
+  </way>
+  <relation id="100403" visible="true" version="1">
+    <member type="way" ref="2000033" role="left" />
+    <member type="way" ref="2000034" role="right" />
+    <member type="way" ref="2000035" role="centerline" />
+    <tag k="type" v="lanelet" />
+    <tag k="subtype" v="crosswalk" />
+    <tag k="location" v="urban" />
+    <tag k="one_way" v="no" />
+    <tag k="map_lane_id" v="12" />
+    <tag k="map_role" v="crosswalk" />
+    <tag k="map_lane_attributes" v="{&quot;directionalUse&quot;:[&quot;ingressPath&quot;,&quot;egressPath&quot;],&quot;sharedWith&quot;:&quot;pedestriansTraffic&quot;,&quot;laneType&quot;:[&quot;crosswalk&quot;,[0,16]]}" />
+    <member type="relation" ref="3000010" role="regulatory_element" />
+    <member type="relation" ref="3000011" role="regulatory_element" />
+  </relation>
+  <node id="1000297" visible="true" version="1" lat="42.2690823768" lon="-83.7502863007">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000298" visible="true" version="1" lat="42.2690749352" lon="-83.7502866674">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000299" visible="true" version="1" lat="42.2690670015" lon="-83.7502871730">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000300" visible="true" version="1" lat="42.2689824040" lon="-83.7502950418">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000301" visible="true" version="1" lat="42.2688131320" lon="-83.7503065462">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000302" visible="true" version="1" lat="42.2687284982" lon="-83.7503095684">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000303" visible="true" version="1" lat="42.2687233051" lon="-83.7503098369">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000304" visible="true" version="1" lat="42.2687167744" lon="-83.7503105874">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000305" visible="true" version="1" lat="42.2690831931" lon="-83.7503163409">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000306" visible="true" version="1" lat="42.2690758703" lon="-83.7503167014">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000307" visible="true" version="1" lat="42.2690684996" lon="-83.7503171655">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000308" visible="true" version="1" lat="42.2689836673" lon="-83.7503250539">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000309" visible="true" version="1" lat="42.2688140798" lon="-83.7503365793">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000310" visible="true" version="1" lat="42.2687291038" lon="-83.7503396175">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000311" visible="true" version="1" lat="42.2687247542" lon="-83.7503398337">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000312" visible="true" version="1" lat="42.2687186811" lon="-83.7503405377">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000313" visible="true" version="1" lat="42.2690827849" lon="-83.7503013208">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000314" visible="true" version="1" lat="42.2690754028" lon="-83.7503016844">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000315" visible="true" version="1" lat="42.2690677505" lon="-83.7503021693">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000316" visible="true" version="1" lat="42.2689830356" lon="-83.7503100479">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000317" visible="true" version="1" lat="42.2688136059" lon="-83.7503215627">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000318" visible="true" version="1" lat="42.2687288010" lon="-83.7503245929">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000319" visible="true" version="1" lat="42.2687240296" lon="-83.7503248353">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000320" visible="true" version="1" lat="42.2687177278" lon="-83.7503255626">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000036" visible="true" version="1">
+    <nd ref="1000297" />
+    <nd ref="1000298" />
+    <nd ref="1000299" />
+    <nd ref="1000300" />
+    <nd ref="1000301" />
+    <nd ref="1000302" />
+    <nd ref="1000303" />
+    <nd ref="1000304" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000037" visible="true" version="1">
+    <nd ref="1000305" />
+    <nd ref="1000306" />
+    <nd ref="1000307" />
+    <nd ref="1000308" />
+    <nd ref="1000309" />
+    <nd ref="1000310" />
+    <nd ref="1000311" />
+    <nd ref="1000312" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000038" visible="true" version="1">
+    <nd ref="1000313" />
+    <nd ref="1000314" />
+    <nd ref="1000315" />
+    <nd ref="1000316" />
+    <nd ref="1000317" />
+    <nd ref="1000318" />
+    <nd ref="1000319" />
+    <nd ref="1000320" />
+    <tag k="type" v="virtual" />
+  </way>
+  <relation id="100301" visible="true" version="1">
+    <member type="way" ref="2000036" role="left" />
+    <member type="way" ref="2000037" role="right" />
+    <member type="way" ref="2000038" role="centerline" />
+    <tag k="type" v="lanelet" />
+    <tag k="subtype" v="bicycle_lane" />
+    <tag k="location" v="urban" />
+    <tag k="one_way" v="yes" />
+    <tag k="map_lane_id" v="13" />
+    <tag k="map_role" v="ingress" />
+    <tag k="participant:bicycle" v="yes" />
+    <tag k="participant:vehicle" v="no" />
+    <tag k="participant:pedestrian" v="no" />
+    <tag k="map_lane_attributes" v="{&quot;directionalUse&quot;:&quot;ingressPath&quot;,&quot;sharedWith&quot;:&quot;cyclistVehicleTraffic&quot;,&quot;laneType&quot;:[&quot;bikeLane&quot;,[0,16]]}" />
+    <tag k="ingress_approach" v="1" />
+  </relation>
+  <node id="1000321" visible="true" version="1" lat="42.2687163776" lon="-83.7501907044">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000322" visible="true" version="1" lat="42.2687233880" lon="-83.7501903363">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000323" visible="true" version="1" lat="42.2687301802" lon="-83.7501898543">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000324" visible="true" version="1" lat="42.2688993894" lon="-83.7501805180">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000325" visible="true" version="1" lat="42.2690688824" lon="-83.7501689987">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000326" visible="true" version="1" lat="42.2690770530" lon="-83.7501682664">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000327" visible="true" version="1" lat="42.2690845891" lon="-83.7501677897">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000328" visible="true" version="1" lat="42.2687154769" lon="-83.7501595770">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000329" visible="true" version="1" lat="42.2687223306" lon="-83.7501592178">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000330" visible="true" version="1" lat="42.2687292224" lon="-83.7501587300">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000331" visible="true" version="1" lat="42.2688983324" lon="-83.7501493994">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000332" visible="true" version="1" lat="42.2690676989" lon="-83.7501378882">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000333" visible="true" version="1" lat="42.2690757330" lon="-83.7501371659">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000334" visible="true" version="1" lat="42.2690835014" lon="-83.7501366729">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000335" visible="true" version="1" lat="42.2687159272" lon="-83.7501751407">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000336" visible="true" version="1" lat="42.2687228593" lon="-83.7501747770">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000337" visible="true" version="1" lat="42.2687297013" lon="-83.7501742922">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000338" visible="true" version="1" lat="42.2688988609" lon="-83.7501649587">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000339" visible="true" version="1" lat="42.2690682906" lon="-83.7501534435">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000340" visible="true" version="1" lat="42.2690763930" lon="-83.7501527162">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000341" visible="true" version="1" lat="42.2690840452" lon="-83.7501522313">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000039" visible="true" version="1">
+    <nd ref="1000321" />
+    <nd ref="1000322" />
+    <nd ref="1000323" />
+    <nd ref="1000324" />
+    <nd ref="1000325" />
+    <nd ref="1000326" />
+    <nd ref="1000327" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000040" visible="true" version="1">
+    <nd ref="1000328" />
+    <nd ref="1000329" />
+    <nd ref="1000330" />
+    <nd ref="1000331" />
+    <nd ref="1000332" />
+    <nd ref="1000333" />
+    <nd ref="1000334" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000041" visible="true" version="1">
+    <nd ref="1000335" />
+    <nd ref="1000336" />
+    <nd ref="1000337" />
+    <nd ref="1000338" />
+    <nd ref="1000339" />
+    <nd ref="1000340" />
+    <nd ref="1000341" />
+    <tag k="type" v="virtual" />
+  </way>
+  <relation id="100302" visible="true" version="1">
+    <member type="way" ref="2000039" role="left" />
+    <member type="way" ref="2000040" role="right" />
+    <member type="way" ref="2000041" role="centerline" />
+    <tag k="type" v="lanelet" />
+    <tag k="subtype" v="bicycle_lane" />
+    <tag k="location" v="urban" />
+    <tag k="one_way" v="yes" />
+    <tag k="map_lane_id" v="14" />
+    <tag k="map_role" v="egress" />
+    <tag k="participant:bicycle" v="yes" />
+    <tag k="participant:vehicle" v="no" />
+    <tag k="participant:pedestrian" v="no" />
+    <tag k="map_lane_attributes" v="{&quot;directionalUse&quot;:&quot;egressPath&quot;,&quot;sharedWith&quot;:&quot;cyclistVehicleTraffic&quot;,&quot;laneType&quot;:[&quot;bikeLane&quot;,[0,16]]}" />
+    <tag k="egress_approach" v="1" />
+  </relation>
+  <node id="1000342" visible="true" version="1" lat="42.2682457244" lon="-83.7502263948">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000343" visible="true" version="1" lat="42.2682515609" lon="-83.7502267758">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000344" visible="true" version="1" lat="42.2682562725" lon="-83.7502265249">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000345" visible="true" version="1" lat="42.2683483606" lon="-83.7502221618">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000346" visible="true" version="1" lat="42.2684405524" lon="-83.7502179192">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000347" visible="true" version="1" lat="42.2684459173" lon="-83.7502175475">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000348" visible="true" version="1" lat="42.2684499247" lon="-83.7502173078">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000349" visible="true" version="1" lat="42.2682467944" lon="-83.7501975830">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000350" visible="true" version="1" lat="42.2682517611" lon="-83.7501979293">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000351" visible="true" version="1" lat="42.2682555120" lon="-83.7501976953">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000352" visible="true" version="1" lat="42.2683476179" lon="-83.7501933312">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000353" visible="true" version="1" lat="42.2684398003" lon="-83.7501890890">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000354" visible="true" version="1" lat="42.2684448784" lon="-83.7501887335">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000355" visible="true" version="1" lat="42.2684489734" lon="-83.7501884883">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000356" visible="true" version="1" lat="42.2682462594" lon="-83.7502119889">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000357" visible="true" version="1" lat="42.2682516610" lon="-83.7502123525">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000358" visible="true" version="1" lat="42.2682558922" lon="-83.7502121101">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000359" visible="true" version="1" lat="42.2683479893" lon="-83.7502077465">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000360" visible="true" version="1" lat="42.2684401763" lon="-83.7502035041">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000361" visible="true" version="1" lat="42.2684453979" lon="-83.7502031405">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000362" visible="true" version="1" lat="42.2684494491" lon="-83.7502028980">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000042" visible="true" version="1">
+    <nd ref="1000342" />
+    <nd ref="1000343" />
+    <nd ref="1000344" />
+    <nd ref="1000345" />
+    <nd ref="1000346" />
+    <nd ref="1000347" />
+    <nd ref="1000348" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000043" visible="true" version="1">
+    <nd ref="1000349" />
+    <nd ref="1000350" />
+    <nd ref="1000351" />
+    <nd ref="1000352" />
+    <nd ref="1000353" />
+    <nd ref="1000354" />
+    <nd ref="1000355" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000044" visible="true" version="1">
+    <nd ref="1000356" />
+    <nd ref="1000357" />
+    <nd ref="1000358" />
+    <nd ref="1000359" />
+    <nd ref="1000360" />
+    <nd ref="1000361" />
+    <nd ref="1000362" />
+    <tag k="type" v="virtual" />
+  </way>
+  <relation id="100304" visible="true" version="1">
+    <member type="way" ref="2000042" role="left" />
+    <member type="way" ref="2000043" role="right" />
+    <member type="way" ref="2000044" role="centerline" />
+    <tag k="type" v="lanelet" />
+    <tag k="subtype" v="bicycle_lane" />
+    <tag k="location" v="urban" />
+    <tag k="one_way" v="yes" />
+    <tag k="map_lane_id" v="15" />
+    <tag k="map_role" v="ingress" />
+    <tag k="participant:bicycle" v="yes" />
+    <tag k="participant:vehicle" v="no" />
+    <tag k="participant:pedestrian" v="no" />
+    <tag k="map_lane_attributes" v="{&quot;directionalUse&quot;:&quot;ingressPath&quot;,&quot;sharedWith&quot;:&quot;cyclistVehicleTraffic&quot;,&quot;laneType&quot;:[&quot;bikeLane&quot;,[0,16]]}" />
+    <tag k="ingress_approach" v="2" />
+  </relation>
+  <node id="1000363" visible="true" version="1" lat="42.2685345217" lon="-83.7507406559">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000364" visible="true" version="1" lat="42.2685346100" lon="-83.7507343278">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000365" visible="true" version="1" lat="42.2685347905" lon="-83.7507278840">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000366" visible="true" version="1" lat="42.2685358713" lon="-83.7506699328">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000367" visible="true" version="1" lat="42.2685369516" lon="-83.7506120041">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000368" visible="true" version="1" lat="42.2685374919" lon="-83.7505861841">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000369" visible="true" version="1" lat="42.2685379397" lon="-83.7505604722">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000370" visible="true" version="1" lat="42.2685397387" lon="-83.7505027121">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000371" visible="true" version="1" lat="42.2685415395" lon="-83.7504446476">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000372" visible="true" version="1" lat="42.2685417183" lon="-83.7504382621">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000373" visible="true" version="1" lat="42.2685421671" lon="-83.7504259379">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000374" visible="true" version="1" lat="42.2685193999" lon="-83.7507402717">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000375" visible="true" version="1" lat="42.2685194917" lon="-83.7507337516">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000376" visible="true" version="1" lat="42.2685196713" lon="-83.7507273472">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000377" visible="true" version="1" lat="42.2685207516" lon="-83.7506694217">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000378" visible="true" version="1" lat="42.2685218323" lon="-83.7506114738">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000379" visible="true" version="1" lat="42.2685223725" lon="-83.7505856584">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000380" visible="true" version="1" lat="42.2685228252" lon="-83.7505597348">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000381" visible="true" version="1" lat="42.2685246275" lon="-83.7505018607">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000382" visible="true" version="1" lat="42.2685264280" lon="-83.7504438062">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000383" visible="true" version="1" lat="42.2685266093" lon="-83.7504373434">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000384" visible="true" version="1" lat="42.2685270608" lon="-83.7504249408">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000385" visible="true" version="1" lat="42.2685269608" lon="-83.7507404638">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000386" visible="true" version="1" lat="42.2685270509" lon="-83.7507340397">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000387" visible="true" version="1" lat="42.2685272309" lon="-83.7507276156">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000388" visible="true" version="1" lat="42.2685283115" lon="-83.7506696772">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000389" visible="true" version="1" lat="42.2685293920" lon="-83.7506117389">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000390" visible="true" version="1" lat="42.2685299322" lon="-83.7505859212">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000391" visible="true" version="1" lat="42.2685303824" lon="-83.7505601035">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000392" visible="true" version="1" lat="42.2685321831" lon="-83.7505022864">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000393" visible="true" version="1" lat="42.2685339837" lon="-83.7504442269">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000394" visible="true" version="1" lat="42.2685341638" lon="-83.7504378027">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000395" visible="true" version="1" lat="42.2685346139" lon="-83.7504254393">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000045" visible="true" version="1">
+    <nd ref="1000363" />
+    <nd ref="1000364" />
+    <nd ref="1000365" />
+    <nd ref="1000366" />
+    <nd ref="1000367" />
+    <nd ref="1000368" />
+    <nd ref="1000369" />
+    <nd ref="1000370" />
+    <nd ref="1000371" />
+    <nd ref="1000372" />
+    <nd ref="1000373" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000046" visible="true" version="1">
+    <nd ref="1000374" />
+    <nd ref="1000375" />
+    <nd ref="1000376" />
+    <nd ref="1000377" />
+    <nd ref="1000378" />
+    <nd ref="1000379" />
+    <nd ref="1000380" />
+    <nd ref="1000381" />
+    <nd ref="1000382" />
+    <nd ref="1000383" />
+    <nd ref="1000384" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000047" visible="true" version="1">
+    <nd ref="1000385" />
+    <nd ref="1000386" />
+    <nd ref="1000387" />
+    <nd ref="1000388" />
+    <nd ref="1000389" />
+    <nd ref="1000390" />
+    <nd ref="1000391" />
+    <nd ref="1000392" />
+    <nd ref="1000393" />
+    <nd ref="1000394" />
+    <nd ref="1000395" />
+    <tag k="type" v="virtual" />
+  </way>
+  <relation id="100305" visible="true" version="1">
+    <member type="way" ref="2000045" role="left" />
+    <member type="way" ref="2000046" role="right" />
+    <member type="way" ref="2000047" role="centerline" />
+    <tag k="type" v="lanelet" />
+    <tag k="subtype" v="bicycle_lane" />
+    <tag k="location" v="urban" />
+    <tag k="one_way" v="yes" />
+    <tag k="map_lane_id" v="16" />
+    <tag k="map_role" v="ingress" />
+    <tag k="participant:bicycle" v="yes" />
+    <tag k="participant:vehicle" v="no" />
+    <tag k="participant:pedestrian" v="no" />
+    <tag k="map_lane_attributes" v="{&quot;directionalUse&quot;:&quot;ingressPath&quot;,&quot;sharedWith&quot;:&quot;cyclistVehicleTraffic&quot;,&quot;laneType&quot;:[&quot;bikeLane&quot;,[0,16]]}" />
+    <tag k="ingress_approach" v="3" />
+  </relation>
+  <node id="1000396" visible="true" version="1" lat="42.2685897954" lon="-83.7501585320">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000397" visible="true" version="1" lat="42.2685894342" lon="-83.7501404216">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000398" visible="true" version="1" lat="42.2685889891" lon="-83.7501223759">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000399" visible="true" version="1" lat="42.2685898822" lon="-83.7500875244">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000400" visible="true" version="1" lat="42.2685907887" lon="-83.7500519100">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000401" visible="true" version="1" lat="42.2685905185" lon="-83.7500319438">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000402" visible="true" version="1" lat="42.2685903328" lon="-83.7500130880">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000403" visible="true" version="1" lat="42.2685893367" lon="-83.7499837974">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000404" visible="true" version="1" lat="42.2685884282" lon="-83.7499549733">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000405" visible="true" version="1" lat="42.2685878229" lon="-83.7499493060">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000406" visible="true" version="1" lat="42.2685875455" lon="-83.7499470648">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000407" visible="true" version="1" lat="42.2685627972" lon="-83.7501595079">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000408" visible="true" version="1" lat="42.2685624381" lon="-83.7501414977">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000409" visible="true" version="1" lat="42.2685619829" lon="-83.7501219683">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000410" visible="true" version="1" lat="42.2685628902" lon="-83.7500862756">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000411" visible="true" version="1" lat="42.2685637841" lon="-83.7500513458">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000412" visible="true" version="1" lat="42.2685635141" lon="-83.7500325247">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000413" visible="true" version="1" lat="42.2685633396" lon="-83.7500142903">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000414" visible="true" version="1" lat="42.2685623550" lon="-83.7499854002">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000415" visible="true" version="1" lat="42.2685614628" lon="-83.7499570131">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000416" visible="true" version="1" lat="42.2685611679" lon="-83.7499551654">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000417" visible="true" version="1" lat="42.2685609051" lon="-83.7499530430">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000418" visible="true" version="1" lat="42.2685762963" lon="-83.7501590199">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000419" visible="true" version="1" lat="42.2685759361" lon="-83.7501409596">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000420" visible="true" version="1" lat="42.2685754860" lon="-83.7501221721">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000421" visible="true" version="1" lat="42.2685763862" lon="-83.7500869000">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000422" visible="true" version="1" lat="42.2685772864" lon="-83.7500516279">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000423" visible="true" version="1" lat="42.2685770163" lon="-83.7500322343">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000424" visible="true" version="1" lat="42.2685768362" lon="-83.7500136891">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000425" visible="true" version="1" lat="42.2685758458" lon="-83.7499845988">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000426" visible="true" version="1" lat="42.2685749455" lon="-83.7499559932">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000427" visible="true" version="1" lat="42.2685744954" lon="-83.7499522357">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000428" visible="true" version="1" lat="42.2685742253" lon="-83.7499500539">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000048" visible="true" version="1">
+    <nd ref="1000396" />
+    <nd ref="1000397" />
+    <nd ref="1000398" />
+    <nd ref="1000399" />
+    <nd ref="1000400" />
+    <nd ref="1000401" />
+    <nd ref="1000402" />
+    <nd ref="1000403" />
+    <nd ref="1000404" />
+    <nd ref="1000405" />
+    <nd ref="1000406" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000049" visible="true" version="1">
+    <nd ref="1000407" />
+    <nd ref="1000408" />
+    <nd ref="1000409" />
+    <nd ref="1000410" />
+    <nd ref="1000411" />
+    <nd ref="1000412" />
+    <nd ref="1000413" />
+    <nd ref="1000414" />
+    <nd ref="1000415" />
+    <nd ref="1000416" />
+    <nd ref="1000417" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000050" visible="true" version="1">
+    <nd ref="1000418" />
+    <nd ref="1000419" />
+    <nd ref="1000420" />
+    <nd ref="1000421" />
+    <nd ref="1000422" />
+    <nd ref="1000423" />
+    <nd ref="1000424" />
+    <nd ref="1000425" />
+    <nd ref="1000426" />
+    <nd ref="1000427" />
+    <nd ref="1000428" />
+    <tag k="type" v="virtual" />
+  </way>
+  <relation id="100110" visible="true" version="1">
+    <member type="way" ref="2000048" role="left" />
+    <member type="way" ref="2000049" role="right" />
+    <member type="way" ref="2000050" role="centerline" />
+    <tag k="type" v="lanelet" />
+    <tag k="subtype" v="road" />
+    <tag k="location" v="urban" />
+    <tag k="one_way" v="yes" />
+    <tag k="map_lane_id" v="17" />
+    <tag k="map_role" v="egress" />
+    <tag k="egress_approach" v="4" />
+  </relation>
+  <node id="1000429" visible="true" version="1" lat="42.2685876315" lon="-83.7499478581">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000430" visible="true" version="1" lat="42.2685880309" lon="-83.7499511554">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000431" visible="true" version="1" lat="42.2685883810" lon="-83.7499549589">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000432" visible="true" version="1" lat="42.2685893626" lon="-83.7499838127">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000433" visible="true" version="1" lat="42.2685902572" lon="-83.7500130632">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000434" visible="true" version="1" lat="42.2685905218" lon="-83.7500321477">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000435" visible="true" version="1" lat="42.2685907019" lon="-83.7500519560">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000436" visible="true" version="1" lat="42.2685898974" lon="-83.7500867895">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000437" visible="true" version="1" lat="42.2685889912" lon="-83.7501222872">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000438" visible="true" version="1" lat="42.2685893565" lon="-83.7501411561">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000439" visible="true" version="1" lat="42.2685898085" lon="-83.7501585643">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000440" visible="true" version="1" lat="42.2686142948" lon="-83.7499420678">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000441" visible="true" version="1" lat="42.2686147956" lon="-83.7499462856">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000442" visible="true" version="1" lat="42.2686153458" lon="-83.7499529062">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000443" visible="true" version="1" lat="42.2686163450" lon="-83.7499822331">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000444" visible="true" version="1" lat="42.2686172510" lon="-83.7500118907">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000445" visible="true" version="1" lat="42.2686175266" lon="-83.7500315934">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000446" visible="true" version="1" lat="42.2686177067" lon="-83.7500525116">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000447" visible="true" version="1" lat="42.2686168909" lon="-83.7500879800">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000448" visible="true" version="1" lat="42.2686159966" lon="-83.7501227841">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000449" visible="true" version="1" lat="42.2686163516" lon="-83.7501400358">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000450" visible="true" version="1" lat="42.2686167999" lon="-83.7501572936">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000451" visible="true" version="1" lat="42.2686009631" lon="-83.7499449630">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000452" visible="true" version="1" lat="42.2686014133" lon="-83.7499487205">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000453" visible="true" version="1" lat="42.2686018634" lon="-83.7499539325">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000454" visible="true" version="1" lat="42.2686028538" lon="-83.7499830229">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000455" visible="true" version="1" lat="42.2686037541" lon="-83.7500124769">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000456" visible="true" version="1" lat="42.2686040242" lon="-83.7500318705">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000457" visible="true" version="1" lat="42.2686042043" lon="-83.7500522338">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000458" visible="true" version="1" lat="42.2686033941" lon="-83.7500873847">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000459" visible="true" version="1" lat="42.2686024939" lon="-83.7501225357">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000460" visible="true" version="1" lat="42.2686028540" lon="-83.7501405960">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000461" visible="true" version="1" lat="42.2686033042" lon="-83.7501579290">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000051" visible="true" version="1">
+    <nd ref="1000429" />
+    <nd ref="1000430" />
+    <nd ref="1000431" />
+    <nd ref="1000432" />
+    <nd ref="1000433" />
+    <nd ref="1000434" />
+    <nd ref="1000435" />
+    <nd ref="1000436" />
+    <nd ref="1000437" />
+    <nd ref="1000438" />
+    <nd ref="1000439" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000052" visible="true" version="1">
+    <nd ref="1000440" />
+    <nd ref="1000441" />
+    <nd ref="1000442" />
+    <nd ref="1000443" />
+    <nd ref="1000444" />
+    <nd ref="1000445" />
+    <nd ref="1000446" />
+    <nd ref="1000447" />
+    <nd ref="1000448" />
+    <nd ref="1000449" />
+    <nd ref="1000450" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000053" visible="true" version="1">
+    <nd ref="1000451" />
+    <nd ref="1000452" />
+    <nd ref="1000453" />
+    <nd ref="1000454" />
+    <nd ref="1000455" />
+    <nd ref="1000456" />
+    <nd ref="1000457" />
+    <nd ref="1000458" />
+    <nd ref="1000459" />
+    <nd ref="1000460" />
+    <nd ref="1000461" />
+    <tag k="type" v="virtual" />
+  </way>
+  <relation id="100111" visible="true" version="1">
+    <member type="way" ref="2000051" role="left" />
+    <member type="way" ref="2000052" role="right" />
+    <member type="way" ref="2000053" role="centerline" />
+    <tag k="type" v="lanelet" />
+    <tag k="subtype" v="road" />
+    <tag k="location" v="urban" />
+    <tag k="one_way" v="yes" />
+    <tag k="map_lane_id" v="18" />
+    <tag k="map_role" v="ingress" />
+    <tag k="ingress_approach" v="4" />
+  </relation>
+  <node id="1000462" visible="true" version="1" lat="42.2686202308" lon="-83.7504236508">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000463" visible="true" version="1" lat="42.2686200507" lon="-83.7504346832">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000464" visible="true" version="1" lat="42.2686198764" lon="-83.7504457254">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000465" visible="true" version="1" lat="42.2686177177" lon="-83.7505036080">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000466" visible="true" version="1" lat="42.2686154672" lon="-83.7505614168">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000467" visible="true" version="1" lat="42.2686144767" lon="-83.7505872385">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000468" visible="true" version="1" lat="42.2686134865" lon="-83.7506129304">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000469" visible="true" version="1" lat="42.2686112357" lon="-83.7506707465">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000470" visible="true" version="1" lat="42.2686089849" lon="-83.7507286813">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000471" visible="true" version="1" lat="42.2686087163" lon="-83.7507350680">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000472" visible="true" version="1" lat="42.2686084462" lon="-83.7507414922">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000473" visible="true" version="1" lat="42.2686346316" lon="-83.7504240769">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000474" visible="true" version="1" lat="42.2686344515" lon="-83.7504351047">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000475" visible="true" version="1" lat="42.2686342657" lon="-83.7504466076">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000476" visible="true" version="1" lat="42.2686321030" lon="-83.7505046018">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000477" visible="true" version="1" lat="42.2686298518" lon="-83.7505624274">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000478" visible="true" version="1" lat="42.2686288616" lon="-83.7505882412">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000479" visible="true" version="1" lat="42.2686278711" lon="-83.7506139424">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000480" visible="true" version="1" lat="42.2686256202" lon="-83.7506717606">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000481" visible="true" version="1" lat="42.2686233692" lon="-83.7507297026">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000482" visible="true" version="1" lat="42.2686230975" lon="-83.7507361641">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000483" visible="true" version="1" lat="42.2686228274" lon="-83.7507425883">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000484" visible="true" version="1" lat="42.2686274312" lon="-83.7504238639">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000485" visible="true" version="1" lat="42.2686272511" lon="-83.7504348940">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000486" visible="true" version="1" lat="42.2686270710" lon="-83.7504461665">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000487" visible="true" version="1" lat="42.2686249103" lon="-83.7505041049">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000488" visible="true" version="1" lat="42.2686226595" lon="-83.7505619221">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000489" visible="true" version="1" lat="42.2686216691" lon="-83.7505877399">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000490" visible="true" version="1" lat="42.2686206788" lon="-83.7506134364">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000491" visible="true" version="1" lat="42.2686184279" lon="-83.7506712536">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000492" visible="true" version="1" lat="42.2686161770" lon="-83.7507291920">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000493" visible="true" version="1" lat="42.2686159069" lon="-83.7507356161">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000494" visible="true" version="1" lat="42.2686156368" lon="-83.7507420402">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000054" visible="true" version="1">
+    <nd ref="1000462" />
+    <nd ref="1000463" />
+    <nd ref="1000464" />
+    <nd ref="1000465" />
+    <nd ref="1000466" />
+    <nd ref="1000467" />
+    <nd ref="1000468" />
+    <nd ref="1000469" />
+    <nd ref="1000470" />
+    <nd ref="1000471" />
+    <nd ref="1000472" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000055" visible="true" version="1">
+    <nd ref="1000473" />
+    <nd ref="1000474" />
+    <nd ref="1000475" />
+    <nd ref="1000476" />
+    <nd ref="1000477" />
+    <nd ref="1000478" />
+    <nd ref="1000479" />
+    <nd ref="1000480" />
+    <nd ref="1000481" />
+    <nd ref="1000482" />
+    <nd ref="1000483" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000056" visible="true" version="1">
+    <nd ref="1000484" />
+    <nd ref="1000485" />
+    <nd ref="1000486" />
+    <nd ref="1000487" />
+    <nd ref="1000488" />
+    <nd ref="1000489" />
+    <nd ref="1000490" />
+    <nd ref="1000491" />
+    <nd ref="1000492" />
+    <nd ref="1000493" />
+    <nd ref="1000494" />
+    <tag k="type" v="virtual" />
+  </way>
+  <relation id="100306" visible="true" version="1">
+    <member type="way" ref="2000054" role="left" />
+    <member type="way" ref="2000055" role="right" />
+    <member type="way" ref="2000056" role="centerline" />
+    <tag k="type" v="lanelet" />
+    <tag k="subtype" v="bicycle_lane" />
+    <tag k="location" v="urban" />
+    <tag k="one_way" v="yes" />
+    <tag k="map_lane_id" v="19" />
+    <tag k="map_role" v="egress" />
+    <tag k="participant:bicycle" v="yes" />
+    <tag k="participant:vehicle" v="no" />
+    <tag k="participant:pedestrian" v="no" />
+    <tag k="map_lane_attributes" v="{&quot;directionalUse&quot;:&quot;egressPath&quot;,&quot;sharedWith&quot;:&quot;cyclistVehicleTraffic&quot;,&quot;laneType&quot;:[&quot;bikeLane&quot;,[0,16]]}" />
+    <tag k="egress_approach" v="3" />
+  </relation>
+  <way id="2000057" visible="true" version="1">
+    <nd ref="1000009" />
+    <nd ref="1000019" />
+    <tag k="type" v="traffic_light" />
+    <tag k="geometry_source" v="stop_line_proxy" />
+    <tag k="physical_position" v="unknown" />
+  </way>
+  <way id="2000058" visible="true" version="1">
+    <nd ref="1000038" />
+    <nd ref="1000047" />
+    <tag k="type" v="traffic_light" />
+    <tag k="geometry_source" v="stop_line_proxy" />
+    <tag k="physical_position" v="unknown" />
+  </way>
+  <way id="2000059" visible="true" version="1">
+    <nd ref="1000085" />
+    <nd ref="1000093" />
+    <tag k="type" v="traffic_light" />
+    <tag k="geometry_source" v="stop_line_proxy" />
+    <tag k="physical_position" v="unknown" />
+  </way>
+  <way id="2000060" visible="true" version="1">
+    <nd ref="1000109" />
+    <nd ref="1000117" />
+    <tag k="type" v="traffic_light" />
+    <tag k="geometry_source" v="stop_line_proxy" />
+    <tag k="physical_position" v="unknown" />
+  </way>
+  <way id="2000061" visible="true" version="1">
+    <nd ref="1000137" />
+    <nd ref="1000149" />
+    <tag k="type" v="traffic_light" />
+    <tag k="geometry_source" v="stop_line_proxy" />
+    <tag k="physical_position" v="unknown" />
+  </way>
+  <way id="2000062" visible="true" version="1">
+    <nd ref="1000172" />
+    <nd ref="1000183" />
+    <tag k="type" v="traffic_light" />
+    <tag k="geometry_source" v="stop_line_proxy" />
+    <tag k="physical_position" v="unknown" />
+  </way>
+  <way id="2000063" visible="true" version="1">
+    <nd ref="1000038" />
+    <nd ref="1000019" />
+    <tag k="type" v="stop_line" />
+    <tag k="geometry_source" v="map_nodes_and_width" />
+  </way>
+  <way id="2000064" visible="true" version="1">
+    <nd ref="1000085" />
+    <nd ref="1000117" />
+    <tag k="type" v="stop_line" />
+    <tag k="geometry_source" v="map_nodes_and_width" />
+  </way>
+  <way id="2000065" visible="true" version="1">
+    <nd ref="1000137" />
+    <nd ref="1000183" />
+    <tag k="type" v="stop_line" />
+    <tag k="geometry_source" v="map_nodes_and_width" />
+  </way>
+  <way id="2000066" visible="true" version="1">
+    <nd ref="1000439" />
+    <nd ref="1000450" />
+    <tag k="type" v="stop_line" />
+    <tag k="geometry_source" v="map_nodes_and_width" />
+  </way>
+  <relation id="3000000" visible="true" version="1">
+    <member type="way" ref="2000057" role="refers" />
+    <member type="way" ref="2000063" role="ref_line" />
+    <tag k="type" v="regulatory_element" />
+    <tag k="subtype" v="traffic_light" />
+    <tag k="signal_group" v="0" />
+    <tag k="map_control_end" v="stop" />
+    <tag k="signal_group_status" v="unknown" />
+    <tag k="geometry_source" v="map_control_proxy" />
+  </relation>
+  <relation id="3000001" visible="true" version="1">
+    <member type="way" ref="2000058" role="refers" />
+    <member type="way" ref="2000063" role="ref_line" />
+    <tag k="type" v="regulatory_element" />
+    <tag k="subtype" v="traffic_light" />
+    <tag k="signal_group" v="0" />
+    <tag k="map_control_end" v="stop" />
+    <tag k="signal_group_status" v="unknown" />
+    <tag k="geometry_source" v="map_control_proxy" />
+  </relation>
+  <relation id="3000002" visible="true" version="1">
+    <member type="way" ref="2000059" role="refers" />
+    <member type="way" ref="2000064" role="ref_line" />
+    <tag k="type" v="regulatory_element" />
+    <tag k="subtype" v="traffic_light" />
+    <tag k="signal_group" v="0" />
+    <tag k="map_control_end" v="stop" />
+    <tag k="signal_group_status" v="unknown" />
+    <tag k="geometry_source" v="map_control_proxy" />
+  </relation>
+  <relation id="3000003" visible="true" version="1">
+    <member type="way" ref="2000060" role="refers" />
+    <member type="way" ref="2000064" role="ref_line" />
+    <tag k="type" v="regulatory_element" />
+    <tag k="subtype" v="traffic_light" />
+    <tag k="signal_group" v="0" />
+    <tag k="map_control_end" v="stop" />
+    <tag k="signal_group_status" v="unknown" />
+    <tag k="geometry_source" v="map_control_proxy" />
+  </relation>
+  <relation id="3000004" visible="true" version="1">
+    <member type="way" ref="2000061" role="refers" />
+    <member type="way" ref="2000065" role="ref_line" />
+    <tag k="type" v="regulatory_element" />
+    <tag k="subtype" v="traffic_light" />
+    <tag k="signal_group" v="0" />
+    <tag k="map_control_end" v="stop" />
+    <tag k="signal_group_status" v="unknown" />
+    <tag k="geometry_source" v="map_control_proxy" />
+  </relation>
+  <relation id="3000005" visible="true" version="1">
+    <member type="way" ref="2000062" role="refers" />
+    <member type="way" ref="2000065" role="ref_line" />
+    <tag k="type" v="regulatory_element" />
+    <tag k="subtype" v="traffic_light" />
+    <tag k="signal_group" v="0" />
+    <tag k="map_control_end" v="stop" />
+    <tag k="signal_group_status" v="unknown" />
+    <tag k="geometry_source" v="map_control_proxy" />
+  </relation>
+  <way id="2000067" visible="true" version="1">
+    <nd ref="1000258" />
+    <nd ref="1000265" />
+    <tag k="type" v="stop_line" />
+    <tag k="geometry_source" v="map_nodes_and_width" />
+  </way>
+  <way id="2000068" visible="true" version="1">
+    <nd ref="1000258" />
+    <nd ref="1000265" />
+    <tag k="type" v="traffic_light" />
+    <tag k="geometry_source" v="stop_line_proxy" />
+    <tag k="physical_position" v="unknown" />
+  </way>
+  <relation id="3000006" visible="true" version="1">
+    <member type="way" ref="2000068" role="refers" />
+    <member type="way" ref="2000067" role="ref_line" />
+    <tag k="type" v="regulatory_element" />
+    <tag k="subtype" v="traffic_light" />
+    <tag k="signal_group" v="0" />
+    <tag k="map_control_end" v="start" />
+    <tag k="signal_group_status" v="unknown" />
+    <tag k="geometry_source" v="map_control_proxy" />
+    <tag k="map_travel_direction" v="egressPath" />
+    <tag k="control_source" v="map_crosswalk_semantics" />
+  </relation>
+  <way id="2000069" visible="true" version="1">
+    <nd ref="1000264" />
+    <nd ref="1000271" />
+    <tag k="type" v="stop_line" />
+    <tag k="geometry_source" v="map_nodes_and_width" />
+  </way>
+  <way id="2000070" visible="true" version="1">
+    <nd ref="1000264" />
+    <nd ref="1000271" />
+    <tag k="type" v="traffic_light" />
+    <tag k="geometry_source" v="stop_line_proxy" />
+    <tag k="physical_position" v="unknown" />
+  </way>
+  <relation id="3000007" visible="true" version="1">
+    <member type="way" ref="2000070" role="refers" />
+    <member type="way" ref="2000069" role="ref_line" />
+    <tag k="type" v="regulatory_element" />
+    <tag k="subtype" v="traffic_light" />
+    <tag k="signal_group" v="0" />
+    <tag k="map_control_end" v="end" />
+    <tag k="signal_group_status" v="unknown" />
+    <tag k="geometry_source" v="map_control_proxy" />
+    <tag k="map_travel_direction" v="ingressPath" />
+    <tag k="control_source" v="map_crosswalk_semantics" />
+  </relation>
+  <way id="2000071" visible="true" version="1">
+    <nd ref="1000279" />
+    <nd ref="1000282" />
+    <tag k="type" v="stop_line" />
+    <tag k="geometry_source" v="map_nodes_and_width" />
+  </way>
+  <way id="2000072" visible="true" version="1">
+    <nd ref="1000279" />
+    <nd ref="1000282" />
+    <tag k="type" v="traffic_light" />
+    <tag k="geometry_source" v="stop_line_proxy" />
+    <tag k="physical_position" v="unknown" />
+  </way>
+  <relation id="3000008" visible="true" version="1">
+    <member type="way" ref="2000072" role="refers" />
+    <member type="way" ref="2000071" role="ref_line" />
+    <tag k="type" v="regulatory_element" />
+    <tag k="subtype" v="traffic_light" />
+    <tag k="signal_group" v="0" />
+    <tag k="map_control_end" v="start" />
+    <tag k="signal_group_status" v="unknown" />
+    <tag k="geometry_source" v="map_control_proxy" />
+    <tag k="map_travel_direction" v="egressPath" />
+    <tag k="control_source" v="map_crosswalk_semantics" />
+  </relation>
+  <way id="2000073" visible="true" version="1">
+    <nd ref="1000281" />
+    <nd ref="1000284" />
+    <tag k="type" v="stop_line" />
+    <tag k="geometry_source" v="map_nodes_and_width" />
+  </way>
+  <way id="2000074" visible="true" version="1">
+    <nd ref="1000281" />
+    <nd ref="1000284" />
+    <tag k="type" v="traffic_light" />
+    <tag k="geometry_source" v="stop_line_proxy" />
+    <tag k="physical_position" v="unknown" />
+  </way>
+  <relation id="3000009" visible="true" version="1">
+    <member type="way" ref="2000074" role="refers" />
+    <member type="way" ref="2000073" role="ref_line" />
+    <tag k="type" v="regulatory_element" />
+    <tag k="subtype" v="traffic_light" />
+    <tag k="signal_group" v="0" />
+    <tag k="map_control_end" v="end" />
+    <tag k="signal_group_status" v="unknown" />
+    <tag k="geometry_source" v="map_control_proxy" />
+    <tag k="map_travel_direction" v="ingressPath" />
+    <tag k="control_source" v="map_crosswalk_semantics" />
+  </relation>
+  <way id="2000075" visible="true" version="1">
+    <nd ref="1000288" />
+    <nd ref="1000291" />
+    <tag k="type" v="stop_line" />
+    <tag k="geometry_source" v="map_nodes_and_width" />
+  </way>
+  <way id="2000076" visible="true" version="1">
+    <nd ref="1000288" />
+    <nd ref="1000291" />
+    <tag k="type" v="traffic_light" />
+    <tag k="geometry_source" v="stop_line_proxy" />
+    <tag k="physical_position" v="unknown" />
+  </way>
+  <relation id="3000010" visible="true" version="1">
+    <member type="way" ref="2000076" role="refers" />
+    <member type="way" ref="2000075" role="ref_line" />
+    <tag k="type" v="regulatory_element" />
+    <tag k="subtype" v="traffic_light" />
+    <tag k="signal_group" v="0" />
+    <tag k="map_control_end" v="start" />
+    <tag k="signal_group_status" v="unknown" />
+    <tag k="geometry_source" v="map_control_proxy" />
+    <tag k="map_travel_direction" v="egressPath" />
+    <tag k="control_source" v="map_crosswalk_semantics" />
+  </relation>
+  <way id="2000077" visible="true" version="1">
+    <nd ref="1000290" />
+    <nd ref="1000293" />
+    <tag k="type" v="stop_line" />
+    <tag k="geometry_source" v="map_nodes_and_width" />
+  </way>
+  <way id="2000078" visible="true" version="1">
+    <nd ref="1000290" />
+    <nd ref="1000293" />
+    <tag k="type" v="traffic_light" />
+    <tag k="geometry_source" v="stop_line_proxy" />
+    <tag k="physical_position" v="unknown" />
+  </way>
+  <relation id="3000011" visible="true" version="1">
+    <member type="way" ref="2000078" role="refers" />
+    <member type="way" ref="2000077" role="ref_line" />
+    <tag k="type" v="regulatory_element" />
+    <tag k="subtype" v="traffic_light" />
+    <tag k="signal_group" v="0" />
+    <tag k="map_control_end" v="end" />
+    <tag k="signal_group_status" v="unknown" />
+    <tag k="geometry_source" v="map_control_proxy" />
+    <tag k="map_travel_direction" v="ingressPath" />
+    <tag k="control_source" v="map_crosswalk_semantics" />
+  </relation>
+  <node id="1000495" visible="true" version="1" lat="42.2686906647" lon="-83.7502669611">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000496" visible="true" version="1" lat="42.2686643917" lon="-83.7502693303">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000497" visible="true" version="1" lat="42.2686398683" lon="-83.7502721463">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000498" visible="true" version="1" lat="42.2686165951" lon="-83.7502752931">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000499" visible="true" version="1" lat="42.2685940725" lon="-83.7502786551">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000500" visible="true" version="1" lat="42.2685718010" lon="-83.7502821163">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000501" visible="true" version="1" lat="42.2685492810" lon="-83.7502855610">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000502" visible="true" version="1" lat="42.2685260130" lon="-83.7502888732">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000503" visible="true" version="1" lat="42.2685014975" lon="-83.7502919371">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000504" visible="true" version="1" lat="42.2684752350" lon="-83.7502946369">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000505" visible="true" version="1" lat="42.2686919330" lon="-83.7503112232">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000506" visible="true" version="1" lat="42.2686656826" lon="-83.7503130724">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000507" visible="true" version="1" lat="42.2686411642" lon="-83.7503151127">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000508" visible="true" version="1" lat="42.2686178833" lon="-83.7503173013">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000509" visible="true" version="1" lat="42.2685953455" lon="-83.7503195955">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000510" visible="true" version="1" lat="42.2685730562" lon="-83.7503219524">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000511" visible="true" version="1" lat="42.2685505210" lon="-83.7503243291">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000512" visible="true" version="1" lat="42.2685272453" lon="-83.7503266828">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000513" visible="true" version="1" lat="42.2685027348" lon="-83.7503289706">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000514" visible="true" version="1" lat="42.2684764949" lon="-83.7503311497">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000079" visible="true" version="1">
+    <nd ref="1000009" />
+    <nd ref="1000495" />
+    <nd ref="1000496" />
+    <nd ref="1000497" />
+    <nd ref="1000498" />
+    <nd ref="1000499" />
+    <nd ref="1000500" />
+    <nd ref="1000501" />
+    <nd ref="1000502" />
+    <nd ref="1000503" />
+    <nd ref="1000504" />
+    <nd ref="1000057" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000080" visible="true" version="1">
+    <nd ref="1000019" />
+    <nd ref="1000505" />
+    <nd ref="1000506" />
+    <nd ref="1000507" />
+    <nd ref="1000508" />
+    <nd ref="1000509" />
+    <nd ref="1000510" />
+    <nd ref="1000511" />
+    <nd ref="1000512" />
+    <nd ref="1000513" />
+    <nd ref="1000514" />
+    <nd ref="1000064" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <node id="1000515" visible="true" version="1" lat="42.2687197984" lon="-83.7502873814">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000516" visible="true" version="1" lat="42.2686913002" lon="-83.7502890921">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000517" visible="true" version="1" lat="42.2686650390" lon="-83.7502912012">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000518" visible="true" version="1" lat="42.2686405180" lon="-83.7502936294">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000519" visible="true" version="1" lat="42.2686172405" lon="-83.7502962972">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000520" visible="true" version="1" lat="42.2685947094" lon="-83.7502991253">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000521" visible="true" version="1" lat="42.2685724281" lon="-83.7503020344">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000522" visible="true" version="1" lat="42.2685498997" lon="-83.7503049451">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000523" visible="true" version="1" lat="42.2685266274" lon="-83.7503077781">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000524" visible="true" version="1" lat="42.2685021143" lon="-83.7503104540">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000525" visible="true" version="1" lat="42.2684758636" lon="-83.7503128934">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000526" visible="true" version="1" lat="42.2684473784" lon="-83.7503150170">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000081" visible="true" version="1">
+    <nd ref="1000515" />
+    <nd ref="1000516" />
+    <nd ref="1000517" />
+    <nd ref="1000518" />
+    <nd ref="1000519" />
+    <nd ref="1000520" />
+    <nd ref="1000521" />
+    <nd ref="1000522" />
+    <nd ref="1000523" />
+    <nd ref="1000524" />
+    <nd ref="1000525" />
+    <nd ref="1000526" />
+    <tag k="type" v="virtual" />
+  </way>
+  <relation id="100201" visible="true" version="1">
+    <member type="way" ref="2000079" role="left" />
+    <member type="way" ref="2000080" role="right" />
+    <member type="way" ref="2000081" role="centerline" />
+    <tag k="type" v="lanelet" />
+    <tag k="subtype" v="intersection" />
+    <tag k="location" v="urban" />
+    <tag k="one_way" v="yes" />
+    <tag k="turn_direction" v="straight" />
+    <tag k="map_source_lane" v="1" />
+    <tag k="map_target_lane" v="3" />
+    <tag k="signal_group" v="0" />
+  </relation>
+  <node id="1000527" visible="true" version="1" lat="42.2687006216" lon="-83.7502674882">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000528" visible="true" version="1" lat="42.2686828447" lon="-83.7502725332">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000529" visible="true" version="1" lat="42.2686660546" lon="-83.7502801822">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000530" visible="true" version="1" lat="42.2686504491" lon="-83.7502903277">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000531" visible="true" version="1" lat="42.2686362264" lon="-83.7503028622">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000532" visible="true" version="1" lat="42.2686235844" lon="-83.7503176785">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000533" visible="true" version="1" lat="42.2686127214" lon="-83.7503346689">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000534" visible="true" version="1" lat="42.2686038353" lon="-83.7503537261">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000535" visible="true" version="1" lat="42.2685971241" lon="-83.7503747427">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000536" visible="true" version="1" lat="42.2685927860" lon="-83.7503976112">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000537" visible="true" version="1" lat="42.2687062781" lon="-83.7503112486">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000538" visible="true" version="1" lat="42.2686926011" lon="-83.7503147219">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000539" visible="true" version="1" lat="42.2686795602" lon="-83.7503199955">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000540" visible="true" version="1" lat="42.2686673369" lon="-83.7503270368">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000541" visible="true" version="1" lat="42.2686561127" lon="-83.7503358131">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000542" visible="true" version="1" lat="42.2686460691" lon="-83.7503462919">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000543" visible="true" version="1" lat="42.2686373874" lon="-83.7503584404">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000544" visible="true" version="1" lat="42.2686302493" lon="-83.7503722260">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000545" visible="true" version="1" lat="42.2686248361" lon="-83.7503876161">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000546" visible="true" version="1" lat="42.2686213294" lon="-83.7504045780">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000082" visible="true" version="1">
+    <nd ref="1000009" />
+    <nd ref="1000527" />
+    <nd ref="1000528" />
+    <nd ref="1000529" />
+    <nd ref="1000530" />
+    <nd ref="1000531" />
+    <nd ref="1000532" />
+    <nd ref="1000533" />
+    <nd ref="1000534" />
+    <nd ref="1000535" />
+    <nd ref="1000536" />
+    <nd ref="1000195" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000083" visible="true" version="1">
+    <nd ref="1000019" />
+    <nd ref="1000537" />
+    <nd ref="1000538" />
+    <nd ref="1000539" />
+    <nd ref="1000540" />
+    <nd ref="1000541" />
+    <nd ref="1000542" />
+    <nd ref="1000543" />
+    <nd ref="1000544" />
+    <nd ref="1000545" />
+    <nd ref="1000546" />
+    <nd ref="1000208" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <node id="1000547" visible="true" version="1" lat="42.2687197984" lon="-83.7502873814">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000548" visible="true" version="1" lat="42.2687034526" lon="-83.7502893686">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000549" visible="true" version="1" lat="42.2686877274" lon="-83.7502936287">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000550" visible="true" version="1" lat="42.2686728126" lon="-83.7503000913">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000551" visible="true" version="1" lat="42.2686588984" lon="-83.7503086861">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000552" visible="true" version="1" lat="42.2686461744" lon="-83.7503193430">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000553" visible="true" version="1" lat="42.2686348308" lon="-83.7503319917">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000554" visible="true" version="1" lat="42.2686250574" lon="-83.7503465618">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000555" visible="true" version="1" lat="42.2686170442" lon="-83.7503629831">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000556" visible="true" version="1" lat="42.2686109810" lon="-83.7503811854">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000557" visible="true" version="1" lat="42.2686070579" lon="-83.7504010983">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000558" visible="true" version="1" lat="42.2686054647" lon="-83.7504226517">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000084" visible="true" version="1">
+    <nd ref="1000547" />
+    <nd ref="1000548" />
+    <nd ref="1000549" />
+    <nd ref="1000550" />
+    <nd ref="1000551" />
+    <nd ref="1000552" />
+    <nd ref="1000553" />
+    <nd ref="1000554" />
+    <nd ref="1000555" />
+    <nd ref="1000556" />
+    <nd ref="1000557" />
+    <nd ref="1000558" />
+    <tag k="type" v="virtual" />
+  </way>
+  <relation id="100202" visible="true" version="1">
+    <member type="way" ref="2000082" role="left" />
+    <member type="way" ref="2000083" role="right" />
+    <member type="way" ref="2000084" role="centerline" />
+    <tag k="type" v="lanelet" />
+    <tag k="subtype" v="intersection" />
+    <tag k="location" v="urban" />
+    <tag k="one_way" v="yes" />
+    <tag k="turn_direction" v="right" />
+    <tag k="map_source_lane" v="1" />
+    <tag k="map_target_lane" v="8" />
+    <tag k="signal_group" v="0" />
+  </relation>
+  <node id="1000559" visible="true" version="1" lat="42.2687041911" lon="-83.7502312446">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000560" visible="true" version="1" lat="42.2686881189" lon="-83.7502314971">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000561" visible="true" version="1" lat="42.2686720307" lon="-83.7502309695">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000562" visible="true" version="1" lat="42.2686563187" lon="-83.7502293274">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000563" visible="true" version="1" lat="42.2686413747" lon="-83.7502262364">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000564" visible="true" version="1" lat="42.2686275909" lon="-83.7502213619">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000565" visible="true" version="1" lat="42.2686153593" lon="-83.7502143695">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000566" visible="true" version="1" lat="42.2686050719" lon="-83.7502049248">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000567" visible="true" version="1" lat="42.2685971208" lon="-83.7501926933">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000568" visible="true" version="1" lat="42.2685918979" lon="-83.7501773405">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000569" visible="true" version="1" lat="42.2687013314" lon="-83.7502642774">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000570" visible="true" version="1" lat="42.2686815217" lon="-83.7502636919">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000571" visible="true" version="1" lat="42.2686618410" lon="-83.7502616851">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000572" visible="true" version="1" lat="42.2686427372" lon="-83.7502579655">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000573" visible="true" version="1" lat="42.2686246583" lon="-83.7502522420">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000574" visible="true" version="1" lat="42.2686080523" lon="-83.7502442233">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000575" visible="true" version="1" lat="42.2685933673" lon="-83.7502336181">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000576" visible="true" version="1" lat="42.2685810513" lon="-83.7502201352">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000577" visible="true" version="1" lat="42.2685715522" lon="-83.7502034834">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000578" visible="true" version="1" lat="42.2685653182" lon="-83.7501833714">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000085" visible="true" version="1">
+    <nd ref="1000038" />
+    <nd ref="1000559" />
+    <nd ref="1000560" />
+    <nd ref="1000561" />
+    <nd ref="1000562" />
+    <nd ref="1000563" />
+    <nd ref="1000564" />
+    <nd ref="1000565" />
+    <nd ref="1000566" />
+    <nd ref="1000567" />
+    <nd ref="1000568" />
+    <nd ref="1000396" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000086" visible="true" version="1">
+    <nd ref="1000047" />
+    <nd ref="1000569" />
+    <nd ref="1000570" />
+    <nd ref="1000571" />
+    <nd ref="1000572" />
+    <nd ref="1000573" />
+    <nd ref="1000574" />
+    <nd ref="1000575" />
+    <nd ref="1000576" />
+    <nd ref="1000577" />
+    <nd ref="1000578" />
+    <nd ref="1000407" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <node id="1000579" visible="true" version="1" lat="42.2687203386" lon="-83.7502471395">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000580" visible="true" version="1" lat="42.2687027687" lon="-83.7502477596">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000581" visible="true" version="1" lat="42.2686848324" lon="-83.7502475902">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000582" visible="true" version="1" lat="42.2686669501" lon="-83.7502463192">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000583" visible="true" version="1" lat="42.2686495424" lon="-83.7502436343">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000584" visible="true" version="1" lat="42.2686330297" lon="-83.7502392233">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000585" visible="true" version="1" lat="42.2686178325" lon="-83.7502327738">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000586" visible="true" version="1" lat="42.2686043713" lon="-83.7502239735">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000587" visible="true" version="1" lat="42.2685930666" lon="-83.7502125103">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000588" visible="true" version="1" lat="42.2685843389" lon="-83.7501980718">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000589" visible="true" version="1" lat="42.2685786086" lon="-83.7501803458">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000590" visible="true" version="1" lat="42.2685762963" lon="-83.7501590199">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000087" visible="true" version="1">
+    <nd ref="1000579" />
+    <nd ref="1000580" />
+    <nd ref="1000581" />
+    <nd ref="1000582" />
+    <nd ref="1000583" />
+    <nd ref="1000584" />
+    <nd ref="1000585" />
+    <nd ref="1000586" />
+    <nd ref="1000587" />
+    <nd ref="1000588" />
+    <nd ref="1000589" />
+    <nd ref="1000590" />
+    <tag k="type" v="virtual" />
+  </way>
+  <relation id="100208" visible="true" version="1">
+    <member type="way" ref="2000085" role="left" />
+    <member type="way" ref="2000086" role="right" />
+    <member type="way" ref="2000087" role="centerline" />
+    <tag k="type" v="lanelet" />
+    <tag k="subtype" v="intersection" />
+    <tag k="location" v="urban" />
+    <tag k="one_way" v="yes" />
+    <tag k="turn_direction" v="left" />
+    <tag k="map_source_lane" v="2" />
+    <tag k="map_target_lane" v="17" />
+    <tag k="signal_group" v="0" />
+  </relation>
+  <node id="1000591" visible="true" version="1" lat="42.2684683739" lon="-83.7502971140">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000592" visible="true" version="1" lat="42.2684869405" lon="-83.7502995803">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000593" visible="true" version="1" lat="42.2685051143" lon="-83.7503040683">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000594" visible="true" version="1" lat="42.2685225174" lon="-83.7503106569">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000595" visible="true" version="1" lat="42.2685387719" lon="-83.7503194249">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000596" visible="true" version="1" lat="42.2685535000" lon="-83.7503304514">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000597" visible="true" version="1" lat="42.2685663238" lon="-83.7503438154">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000598" visible="true" version="1" lat="42.2685768655" lon="-83.7503595957">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000599" visible="true" version="1" lat="42.2685847472" lon="-83.7503778713">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000600" visible="true" version="1" lat="42.2685895909" lon="-83.7503987211">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000601" visible="true" version="1" lat="42.2684723063" lon="-83.7502572454">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000602" visible="true" version="1" lat="42.2684950943" lon="-83.7502609717">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000603" visible="true" version="1" lat="42.2685172266" lon="-83.7502675392">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000604" visible="true" version="1" lat="42.2685382801" lon="-83.7502769541">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000605" visible="true" version="1" lat="42.2685578318" lon="-83.7502892221">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000606" visible="true" version="1" lat="42.2685754586" lon="-83.7503043492">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000607" visible="true" version="1" lat="42.2685907373" lon="-83.7503223413">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000608" visible="true" version="1" lat="42.2686032450" lon="-83.7503432045">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000609" visible="true" version="1" lat="42.2686125585" lon="-83.7503669446">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000610" visible="true" version="1" lat="42.2686182547" lon="-83.7503935675">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000088" visible="true" version="1">
+    <nd ref="1000085" />
+    <nd ref="1000591" />
+    <nd ref="1000592" />
+    <nd ref="1000593" />
+    <nd ref="1000594" />
+    <nd ref="1000595" />
+    <nd ref="1000596" />
+    <nd ref="1000597" />
+    <nd ref="1000598" />
+    <nd ref="1000599" />
+    <nd ref="1000600" />
+    <nd ref="1000195" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000089" visible="true" version="1">
+    <nd ref="1000093" />
+    <nd ref="1000601" />
+    <nd ref="1000602" />
+    <nd ref="1000603" />
+    <nd ref="1000604" />
+    <nd ref="1000605" />
+    <nd ref="1000606" />
+    <nd ref="1000607" />
+    <nd ref="1000608" />
+    <nd ref="1000609" />
+    <nd ref="1000610" />
+    <nd ref="1000208" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <node id="1000611" visible="true" version="1" lat="42.2684495391" lon="-83.7502764723">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000612" visible="true" version="1" lat="42.2684703360" lon="-83.7502771803">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000613" visible="true" version="1" lat="42.2684910108" lon="-83.7502802781">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000614" visible="true" version="1" lat="42.2685111625" lon="-83.7502858079">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000615" visible="true" version="1" lat="42.2685303906" lon="-83.7502938118">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000616" visible="true" version="1" lat="42.2685482944" lon="-83.7503043319">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000617" visible="true" version="1" lat="42.2685644730" lon="-83.7503174103">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000618" visible="true" version="1" lat="42.2685785258" lon="-83.7503330892">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000619" visible="true" version="1" lat="42.2685900521" lon="-83.7503514107">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000620" visible="true" version="1" lat="42.2685986512" lon="-83.7503724169">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000621" visible="true" version="1" lat="42.2686039223" lon="-83.7503961498">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000622" visible="true" version="1" lat="42.2686054647" lon="-83.7504226517">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000090" visible="true" version="1">
+    <nd ref="1000611" />
+    <nd ref="1000612" />
+    <nd ref="1000613" />
+    <nd ref="1000614" />
+    <nd ref="1000615" />
+    <nd ref="1000616" />
+    <nd ref="1000617" />
+    <nd ref="1000618" />
+    <nd ref="1000619" />
+    <nd ref="1000620" />
+    <nd ref="1000621" />
+    <nd ref="1000622" />
+    <tag k="type" v="virtual" />
+  </way>
+  <relation id="100204" visible="true" version="1">
+    <member type="way" ref="2000088" role="left" />
+    <member type="way" ref="2000089" role="right" />
+    <member type="way" ref="2000090" role="centerline" />
+    <tag k="type" v="lanelet" />
+    <tag k="subtype" v="intersection" />
+    <tag k="location" v="urban" />
+    <tag k="one_way" v="yes" />
+    <tag k="turn_direction" v="left" />
+    <tag k="map_source_lane" v="4" />
+    <tag k="map_target_lane" v="8" />
+    <tag k="signal_group" v="0" />
+  </relation>
+  <node id="1000623" visible="true" version="1" lat="42.2684788629" lon="-83.7502543766">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000624" visible="true" version="1" lat="42.2685047024" lon="-83.7502520879">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000625" visible="true" version="1" lat="42.2685288362" lon="-83.7502496760">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000626" visible="true" version="1" lat="42.2685517516" lon="-83.7502471759">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000627" visible="true" version="1" lat="42.2685739359" lon="-83.7502446225">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000628" visible="true" version="1" lat="42.2685958766" lon="-83.7502420508">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000629" visible="true" version="1" lat="42.2686180608" lon="-83.7502394959">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000630" visible="true" version="1" lat="42.2686409761" lon="-83.7502369925">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000631" visible="true" version="1" lat="42.2686651097" lon="-83.7502345758">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000632" visible="true" version="1" lat="42.2686909490" lon="-83.7502322807">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000633" visible="true" version="1" lat="42.2684773616" lon="-83.7502152187">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000634" visible="true" version="1" lat="42.2685031957" lon="-83.7502127676">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000635" visible="true" version="1" lat="42.2685273193" lon="-83.7502101131">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000636" visible="true" version="1" lat="42.2685502211" lon="-83.7502073133">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000637" visible="true" version="1" lat="42.2685723897" lon="-83.7502044259">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000638" visible="true" version="1" lat="42.2685943140" lon="-83.7502015088">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000639" visible="true" version="1" lat="42.2686164826" lon="-83.7501986198">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000640" visible="true" version="1" lat="42.2686393843" lon="-83.7501958167">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000641" visible="true" version="1" lat="42.2686635077" lon="-83.7501931575">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000642" visible="true" version="1" lat="42.2686893415" lon="-83.7501906999">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000091" visible="true" version="1">
+    <nd ref="1000109" />
+    <nd ref="1000623" />
+    <nd ref="1000624" />
+    <nd ref="1000625" />
+    <nd ref="1000626" />
+    <nd ref="1000627" />
+    <nd ref="1000628" />
+    <nd ref="1000629" />
+    <nd ref="1000630" />
+    <nd ref="1000631" />
+    <nd ref="1000632" />
+    <nd ref="1000234" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000092" visible="true" version="1">
+    <nd ref="1000117" />
+    <nd ref="1000633" />
+    <nd ref="1000634" />
+    <nd ref="1000635" />
+    <nd ref="1000636" />
+    <nd ref="1000637" />
+    <nd ref="1000638" />
+    <nd ref="1000639" />
+    <nd ref="1000640" />
+    <nd ref="1000641" />
+    <nd ref="1000642" />
+    <nd ref="1000242" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <node id="1000643" visible="true" version="1" lat="42.2684500793" lon="-83.7502369580">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000644" visible="true" version="1" lat="42.2684781121" lon="-83.7502347977">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000645" visible="true" version="1" lat="42.2685039489" lon="-83.7502324277">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000646" visible="true" version="1" lat="42.2685280776" lon="-83.7502298946">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000647" visible="true" version="1" lat="42.2685509862" lon="-83.7502272446">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000648" visible="true" version="1" lat="42.2685731628" lon="-83.7502245242">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000649" visible="true" version="1" lat="42.2685950953" lon="-83.7502217798">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000650" visible="true" version="1" lat="42.2686172719" lon="-83.7502190578">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000651" visible="true" version="1" lat="42.2686401804" lon="-83.7502164046">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000652" visible="true" version="1" lat="42.2686643089" lon="-83.7502138666">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000653" visible="true" version="1" lat="42.2686901454" lon="-83.7502114903">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000654" visible="true" version="1" lat="42.2687181779" lon="-83.7502093220">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000093" visible="true" version="1">
+    <nd ref="1000643" />
+    <nd ref="1000644" />
+    <nd ref="1000645" />
+    <nd ref="1000646" />
+    <nd ref="1000647" />
+    <nd ref="1000648" />
+    <nd ref="1000649" />
+    <nd ref="1000650" />
+    <nd ref="1000651" />
+    <nd ref="1000652" />
+    <nd ref="1000653" />
+    <nd ref="1000654" />
+    <tag k="type" v="virtual" />
+  </way>
+  <relation id="100207" visible="true" version="1">
+    <member type="way" ref="2000091" role="left" />
+    <member type="way" ref="2000092" role="right" />
+    <member type="way" ref="2000093" role="centerline" />
+    <tag k="type" v="lanelet" />
+    <tag k="subtype" v="intersection" />
+    <tag k="location" v="urban" />
+    <tag k="one_way" v="yes" />
+    <tag k="turn_direction" v="straight" />
+    <tag k="map_source_lane" v="5" />
+    <tag k="map_target_lane" v="9" />
+    <tag k="signal_group" v="0" />
+  </relation>
+  <node id="1000655" visible="true" version="1" lat="42.2684682286" lon="-83.7502551452">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000656" visible="true" version="1" lat="42.2684859585" lon="-83.7502532274">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000657" visible="true" version="1" lat="42.2685035919" lon="-83.7502504363">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000658" visible="true" version="1" lat="42.2685207005" lon="-83.7502464539">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000659" visible="true" version="1" lat="42.2685368561" lon="-83.7502409626">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000660" visible="true" version="1" lat="42.2685516304" lon="-83.7502336446">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000661" visible="true" version="1" lat="42.2685645952" lon="-83.7502241821">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000662" visible="true" version="1" lat="42.2685753224" lon="-83.7502122573">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000663" visible="true" version="1" lat="42.2685833836" lon="-83.7501975526">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000664" visible="true" version="1" lat="42.2685883507" lon="-83.7501797500">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000665" visible="true" version="1" lat="42.2684629260" lon="-83.7502167717">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000666" visible="true" version="1" lat="42.2684770225" lon="-83.7502164307">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000667" visible="true" version="1" lat="42.2684912327" lon="-83.7502159785">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000668" visible="true" version="1" lat="42.2685051716" lon="-83.7502150080">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000669" visible="true" version="1" lat="42.2685184540" lon="-83.7502131122">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000670" visible="true" version="1" lat="42.2685306948" lon="-83.7502098840">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000671" visible="true" version="1" lat="42.2685415089" lon="-83.7502049162">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000672" visible="true" version="1" lat="42.2685505113" lon="-83.7501978018">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000673" visible="true" version="1" lat="42.2685573169" lon="-83.7501881336">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000674" visible="true" version="1" lat="42.2685615405" lon="-83.7501755047">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000094" visible="true" version="1">
+    <nd ref="1000109" />
+    <nd ref="1000655" />
+    <nd ref="1000656" />
+    <nd ref="1000657" />
+    <nd ref="1000658" />
+    <nd ref="1000659" />
+    <nd ref="1000660" />
+    <nd ref="1000661" />
+    <nd ref="1000662" />
+    <nd ref="1000663" />
+    <nd ref="1000664" />
+    <nd ref="1000396" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000095" visible="true" version="1">
+    <nd ref="1000117" />
+    <nd ref="1000665" />
+    <nd ref="1000666" />
+    <nd ref="1000667" />
+    <nd ref="1000668" />
+    <nd ref="1000669" />
+    <nd ref="1000670" />
+    <nd ref="1000671" />
+    <nd ref="1000672" />
+    <nd ref="1000673" />
+    <nd ref="1000674" />
+    <nd ref="1000407" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <node id="1000675" visible="true" version="1" lat="42.2684500793" lon="-83.7502369580">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000676" visible="true" version="1" lat="42.2684655550" lon="-83.7502359570">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000677" visible="true" version="1" lat="42.2684814543" lon="-83.7502348208">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000678" visible="true" version="1" lat="42.2684973692" lon="-83.7502331888">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000679" visible="true" version="1" lat="42.2685128918" lon="-83.7502307005">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000680" visible="true" version="1" lat="42.2685276141" lon="-83.7502269953">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000681" visible="true" version="1" lat="42.2685411282" lon="-83.7502217127">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000682" visible="true" version="1" lat="42.2685530260" lon="-83.7502144922">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000683" visible="true" version="1" lat="42.2685628997" lon="-83.7502049732">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000684" visible="true" version="1" lat="42.2685703413" lon="-83.7501927952">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000685" visible="true" version="1" lat="42.2685749428" lon="-83.7501775976">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000686" visible="true" version="1" lat="42.2685762963" lon="-83.7501590199">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000096" visible="true" version="1">
+    <nd ref="1000675" />
+    <nd ref="1000676" />
+    <nd ref="1000677" />
+    <nd ref="1000678" />
+    <nd ref="1000679" />
+    <nd ref="1000680" />
+    <nd ref="1000681" />
+    <nd ref="1000682" />
+    <nd ref="1000683" />
+    <nd ref="1000684" />
+    <nd ref="1000685" />
+    <nd ref="1000686" />
+    <tag k="type" v="virtual" />
+  </way>
+  <relation id="100211" visible="true" version="1">
+    <member type="way" ref="2000094" role="left" />
+    <member type="way" ref="2000095" role="right" />
+    <member type="way" ref="2000096" role="centerline" />
+    <tag k="type" v="lanelet" />
+    <tag k="subtype" v="intersection" />
+    <tag k="location" v="urban" />
+    <tag k="one_way" v="yes" />
+    <tag k="turn_direction" v="right" />
+    <tag k="map_source_lane" v="5" />
+    <tag k="map_target_lane" v="17" />
+    <tag k="signal_group" v="0" />
+  </relation>
+  <node id="1000687" visible="true" version="1" lat="42.2685930001" lon="-83.7503942764">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000688" visible="true" version="1" lat="42.2685969978" lon="-83.7503679586">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000689" visible="true" version="1" lat="42.2686031406" lon="-83.7503431393">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000690" visible="true" version="1" lat="42.2686113406" lon="-83.7503200820">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000691" visible="true" version="1" lat="42.2686215103" lon="-83.7502990501">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000692" visible="true" version="1" lat="42.2686335619" lon="-83.7502803070">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000693" visible="true" version="1" lat="42.2686474078" lon="-83.7502641161">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000694" visible="true" version="1" lat="42.2686629604" lon="-83.7502507407">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000695" visible="true" version="1" lat="42.2686801320" lon="-83.7502404443">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000696" visible="true" version="1" lat="42.2686988348" lon="-83.7502334903">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000697" visible="true" version="1" lat="42.2685677583" lon="-83.7503876659">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000698" visible="true" version="1" lat="42.2685724490" lon="-83.7503559239">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000699" visible="true" version="1" lat="42.2685796612" lon="-83.7503259162">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000700" visible="true" version="1" lat="42.2685893052" lon="-83.7502979780">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000701" visible="true" version="1" lat="42.2686012914" lon="-83.7502724443">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000702" visible="true" version="1" lat="42.2686155302" lon="-83.7502496503">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000703" visible="true" version="1" lat="42.2686319318" lon="-83.7502299309">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000704" visible="true" version="1" lat="42.2686504068" lon="-83.7502136213">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000705" visible="true" version="1" lat="42.2686708653" lon="-83.7502010565">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000706" visible="true" version="1" lat="42.2686932178" lon="-83.7501925717">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000097" visible="true" version="1">
+    <nd ref="1000137" />
+    <nd ref="1000687" />
+    <nd ref="1000688" />
+    <nd ref="1000689" />
+    <nd ref="1000690" />
+    <nd ref="1000691" />
+    <nd ref="1000692" />
+    <nd ref="1000693" />
+    <nd ref="1000694" />
+    <nd ref="1000695" />
+    <nd ref="1000696" />
+    <nd ref="1000234" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000098" visible="true" version="1">
+    <nd ref="1000149" />
+    <nd ref="1000697" />
+    <nd ref="1000698" />
+    <nd ref="1000699" />
+    <nd ref="1000700" />
+    <nd ref="1000701" />
+    <nd ref="1000702" />
+    <nd ref="1000703" />
+    <nd ref="1000704" />
+    <nd ref="1000705" />
+    <nd ref="1000706" />
+    <nd ref="1000242" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <node id="1000707" visible="true" version="1" lat="42.2685784568" lon="-83.7504213183">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000708" visible="true" version="1" lat="42.2685803792" lon="-83.7503909715">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000709" visible="true" version="1" lat="42.2685847235" lon="-83.7503619417">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000710" visible="true" version="1" lat="42.2685914010" lon="-83.7503345284">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000711" visible="true" version="1" lat="42.2686003232" lon="-83.7503090306">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000712" visible="true" version="1" lat="42.2686114012" lon="-83.7502857478">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000713" visible="true" version="1" lat="42.2686245465" lon="-83.7502649791">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000714" visible="true" version="1" lat="42.2686396703" lon="-83.7502470238">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000715" visible="true" version="1" lat="42.2686566840" lon="-83.7502321812">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000716" visible="true" version="1" lat="42.2686754990" lon="-83.7502207505">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000717" visible="true" version="1" lat="42.2686960265" lon="-83.7502130310">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000718" visible="true" version="1" lat="42.2687181779" lon="-83.7502093220">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000099" visible="true" version="1">
+    <nd ref="1000707" />
+    <nd ref="1000708" />
+    <nd ref="1000709" />
+    <nd ref="1000710" />
+    <nd ref="1000711" />
+    <nd ref="1000712" />
+    <nd ref="1000713" />
+    <nd ref="1000714" />
+    <nd ref="1000715" />
+    <nd ref="1000716" />
+    <nd ref="1000717" />
+    <nd ref="1000718" />
+    <tag k="type" v="virtual" />
+  </way>
+  <relation id="100209" visible="true" version="1">
+    <member type="way" ref="2000097" role="left" />
+    <member type="way" ref="2000098" role="right" />
+    <member type="way" ref="2000099" role="centerline" />
+    <tag k="type" v="lanelet" />
+    <tag k="subtype" v="intersection" />
+    <tag k="location" v="urban" />
+    <tag k="one_way" v="yes" />
+    <tag k="turn_direction" v="left" />
+    <tag k="map_source_lane" v="6" />
+    <tag k="map_target_lane" v="9" />
+    <tag k="signal_group" v="0" />
+  </relation>
+  <node id="1000719" visible="true" version="1" lat="42.2685917722" lon="-83.7503943415">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000720" visible="true" version="1" lat="42.2685921279" lon="-83.7503689851">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000721" visible="true" version="1" lat="42.2685923179" lon="-83.7503452865">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000722" visible="true" version="1" lat="42.2685923583" lon="-83.7503227719">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000723" visible="true" version="1" lat="42.2685922651" lon="-83.7503009676">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000724" visible="true" version="1" lat="42.2685920543" lon="-83.7502794000">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000725" visible="true" version="1" lat="42.2685917418" lon="-83.7502575953">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000726" visible="true" version="1" lat="42.2685913436" lon="-83.7502350799">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000727" visible="true" version="1" lat="42.2685908758" lon="-83.7502113800">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000728" visible="true" version="1" lat="42.2685903544" lon="-83.7501860219">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000729" visible="true" version="1" lat="42.2685661781" lon="-83.7503935263">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000730" visible="true" version="1" lat="42.2685664384" lon="-83.7503683616">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000731" visible="true" version="1" lat="42.2685664884" lon="-83.7503448429">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000732" visible="true" version="1" lat="42.2685663571" lon="-83.7503224998">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000733" visible="true" version="1" lat="42.2685660735" lon="-83.7503008621">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000734" visible="true" version="1" lat="42.2685656667" lon="-83.7502794593">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000735" visible="true" version="1" lat="42.2685651655" lon="-83.7502578211">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000736" visible="true" version="1" lat="42.2685645990" lon="-83.7502354773">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000737" visible="true" version="1" lat="42.2685639961" lon="-83.7502119573">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000738" visible="true" version="1" lat="42.2685633859" lon="-83.7501867910">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000100" visible="true" version="1">
+    <nd ref="1000137" />
+    <nd ref="1000719" />
+    <nd ref="1000720" />
+    <nd ref="1000721" />
+    <nd ref="1000722" />
+    <nd ref="1000723" />
+    <nd ref="1000724" />
+    <nd ref="1000725" />
+    <nd ref="1000726" />
+    <nd ref="1000727" />
+    <nd ref="1000728" />
+    <nd ref="1000396" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000101" visible="true" version="1">
+    <nd ref="1000149" />
+    <nd ref="1000729" />
+    <nd ref="1000730" />
+    <nd ref="1000731" />
+    <nd ref="1000732" />
+    <nd ref="1000733" />
+    <nd ref="1000734" />
+    <nd ref="1000735" />
+    <nd ref="1000736" />
+    <nd ref="1000737" />
+    <nd ref="1000738" />
+    <nd ref="1000407" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <node id="1000739" visible="true" version="1" lat="42.2685784568" lon="-83.7504213183">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000740" visible="true" version="1" lat="42.2685789752" lon="-83.7503939340">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000741" visible="true" version="1" lat="42.2685792831" lon="-83.7503686736">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000742" visible="true" version="1" lat="42.2685794031" lon="-83.7503450649">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000743" visible="true" version="1" lat="42.2685793577" lon="-83.7503226360">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000744" visible="true" version="1" lat="42.2685791693" lon="-83.7503009149">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000745" visible="true" version="1" lat="42.2685788605" lon="-83.7502794296">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000746" visible="true" version="1" lat="42.2685784536" lon="-83.7502577081">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000747" visible="true" version="1" lat="42.2685779713" lon="-83.7502352784">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000748" visible="true" version="1" lat="42.2685774360" lon="-83.7502116685">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000749" visible="true" version="1" lat="42.2685768701" lon="-83.7501864063">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000750" visible="true" version="1" lat="42.2685762963" lon="-83.7501590199">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000102" visible="true" version="1">
+    <nd ref="1000739" />
+    <nd ref="1000740" />
+    <nd ref="1000741" />
+    <nd ref="1000742" />
+    <nd ref="1000743" />
+    <nd ref="1000744" />
+    <nd ref="1000745" />
+    <nd ref="1000746" />
+    <nd ref="1000747" />
+    <nd ref="1000748" />
+    <nd ref="1000749" />
+    <nd ref="1000750" />
+    <tag k="type" v="virtual" />
+  </way>
+  <relation id="100210" visible="true" version="1">
+    <member type="way" ref="2000100" role="left" />
+    <member type="way" ref="2000101" role="right" />
+    <member type="way" ref="2000102" role="centerline" />
+    <tag k="type" v="lanelet" />
+    <tag k="subtype" v="intersection" />
+    <tag k="location" v="urban" />
+    <tag k="one_way" v="yes" />
+    <tag k="turn_direction" v="straight" />
+    <tag k="map_source_lane" v="6" />
+    <tag k="map_target_lane" v="17" />
+    <tag k="signal_group" v="0" />
+  </relation>
+  <node id="1000751" visible="true" version="1" lat="42.2685645700" lon="-83.7504003371">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000752" visible="true" version="1" lat="42.2685609407" lon="-83.7503808332">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000753" visible="true" version="1" lat="42.2685547080" lon="-83.7503631430">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000754" visible="true" version="1" lat="42.2685461685" lon="-83.7503473492">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000755" visible="true" version="1" lat="42.2685356190" lon="-83.7503335349">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000756" visible="true" version="1" lat="42.2685233561" lon="-83.7503217829">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000757" visible="true" version="1" lat="42.2685096766" lon="-83.7503121760">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000758" visible="true" version="1" lat="42.2684948771" lon="-83.7503047971">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000759" visible="true" version="1" lat="42.2684792544" lon="-83.7502997290">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000760" visible="true" version="1" lat="42.2684631050" lon="-83.7502970546">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000761" visible="true" version="1" lat="42.2685426951" lon="-83.7504040450">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000762" visible="true" version="1" lat="42.2685396242" lon="-83.7503896648">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000763" visible="true" version="1" lat="42.2685344161" lon="-83.7503769408">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000764" visible="true" version="1" lat="42.2685273393" lon="-83.7503658598">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000765" visible="true" version="1" lat="42.2685186623" lon="-83.7503564085">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000766" visible="true" version="1" lat="42.2685086535" lon="-83.7503485735">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000767" visible="true" version="1" lat="42.2684975815" lon="-83.7503423415">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000768" visible="true" version="1" lat="42.2684857148" lon="-83.7503376992">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000769" visible="true" version="1" lat="42.2684733218" lon="-83.7503346333">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000770" visible="true" version="1" lat="42.2684606711" lon="-83.7503331304">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000103" visible="true" version="1">
+    <nd ref="1000172" />
+    <nd ref="1000751" />
+    <nd ref="1000752" />
+    <nd ref="1000753" />
+    <nd ref="1000754" />
+    <nd ref="1000755" />
+    <nd ref="1000756" />
+    <nd ref="1000757" />
+    <nd ref="1000758" />
+    <nd ref="1000759" />
+    <nd ref="1000760" />
+    <nd ref="1000057" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000104" visible="true" version="1">
+    <nd ref="1000183" />
+    <nd ref="1000761" />
+    <nd ref="1000762" />
+    <nd ref="1000763" />
+    <nd ref="1000764" />
+    <nd ref="1000765" />
+    <nd ref="1000766" />
+    <nd ref="1000767" />
+    <nd ref="1000768" />
+    <nd ref="1000769" />
+    <nd ref="1000770" />
+    <nd ref="1000064" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <node id="1000771" visible="true" version="1" lat="42.2685543297" lon="-83.7504208334">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000772" visible="true" version="1" lat="42.2685536315" lon="-83.7504022003">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000773" visible="true" version="1" lat="42.2685502795" lon="-83.7503852639">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000774" visible="true" version="1" lat="42.2685445565" lon="-83.7503700597">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000775" visible="true" version="1" lat="42.2685367457" lon="-83.7503566229">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000776" visible="true" version="1" lat="42.2685271299" lon="-83.7503449888">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000777" visible="true" version="1" lat="42.2685159921" lon="-83.7503351927">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000778" visible="true" version="1" lat="42.2685036154" lon="-83.7503272698">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000779" visible="true" version="1" lat="42.2684902827" lon="-83.7503212556">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000780" visible="true" version="1" lat="42.2684762770" lon="-83.7503171851">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000781" visible="true" version="1" lat="42.2684618812" lon="-83.7503150939">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000782" visible="true" version="1" lat="42.2684473784" lon="-83.7503150170">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000105" visible="true" version="1">
+    <nd ref="1000771" />
+    <nd ref="1000772" />
+    <nd ref="1000773" />
+    <nd ref="1000774" />
+    <nd ref="1000775" />
+    <nd ref="1000776" />
+    <nd ref="1000777" />
+    <nd ref="1000778" />
+    <nd ref="1000779" />
+    <nd ref="1000780" />
+    <nd ref="1000781" />
+    <nd ref="1000782" />
+    <tag k="type" v="virtual" />
+  </way>
+  <relation id="100206" visible="true" version="1">
+    <member type="way" ref="2000103" role="left" />
+    <member type="way" ref="2000104" role="right" />
+    <member type="way" ref="2000105" role="centerline" />
+    <tag k="type" v="lanelet" />
+    <tag k="subtype" v="intersection" />
+    <tag k="location" v="urban" />
+    <tag k="one_way" v="yes" />
+    <tag k="turn_direction" v="right" />
+    <tag k="map_source_lane" v="7" />
+    <tag k="map_target_lane" v="3" />
+    <tag k="signal_group" v="0" />
+  </relation>
+  <node id="1000783" visible="true" version="1" lat="42.2685886170" lon="-83.7501830491">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000784" visible="true" version="1" lat="42.2685839475" lon="-83.7502048597">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000785" visible="true" version="1" lat="42.2685761714" lon="-83.7502240934">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000786" visible="true" version="1" lat="42.2685656606" lon="-83.7502408472">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000787" visible="true" version="1" lat="42.2685527866" lon="-83.7502552185">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000788" visible="true" version="1" lat="42.2685379209" lon="-83.7502673045">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000789" visible="true" version="1" lat="42.2685214353" lon="-83.7502772023">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000790" visible="true" version="1" lat="42.2685037014" lon="-83.7502850093">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000791" visible="true" version="1" lat="42.2684850907" lon="-83.7502908225">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000792" visible="true" version="1" lat="42.2684659750" lon="-83.7502947393">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000793" visible="true" version="1" lat="42.2686154634" lon="-83.7501871555">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000794" visible="true" version="1" lat="42.2686100994" lon="-83.7502141144">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000795" visible="true" version="1" lat="42.2686011165" lon="-83.7502382131">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000796" visible="true" version="1" lat="42.2685889237" lon="-83.7502594946">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000797" visible="true" version="1" lat="42.2685739296" lon="-83.7502780015">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000798" visible="true" version="1" lat="42.2685565430" lon="-83.7502937767">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000799" visible="true" version="1" lat="42.2685371728" lon="-83.7503068632">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000800" visible="true" version="1" lat="42.2685162278" lon="-83.7503173036">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000801" visible="true" version="1" lat="42.2684941166" lon="-83.7503251409">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000802" visible="true" version="1" lat="42.2684712481" lon="-83.7503304178">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000106" visible="true" version="1">
+    <nd ref="1000439" />
+    <nd ref="1000783" />
+    <nd ref="1000784" />
+    <nd ref="1000785" />
+    <nd ref="1000786" />
+    <nd ref="1000787" />
+    <nd ref="1000788" />
+    <nd ref="1000789" />
+    <nd ref="1000790" />
+    <nd ref="1000791" />
+    <nd ref="1000792" />
+    <nd ref="1000057" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000107" visible="true" version="1">
+    <nd ref="1000450" />
+    <nd ref="1000793" />
+    <nd ref="1000794" />
+    <nd ref="1000795" />
+    <nd ref="1000796" />
+    <nd ref="1000797" />
+    <nd ref="1000798" />
+    <nd ref="1000799" />
+    <nd ref="1000800" />
+    <nd ref="1000801" />
+    <nd ref="1000802" />
+    <nd ref="1000064" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <node id="1000803" visible="true" version="1" lat="42.2686033042" lon="-83.7501579290">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000804" visible="true" version="1" lat="42.2686020398" lon="-83.7501850985">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000805" visible="true" version="1" lat="42.2685970222" lon="-83.7502094810">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000806" visible="true" version="1" lat="42.2685886418" lon="-83.7502311461">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000807" visible="true" version="1" lat="42.2685772888" lon="-83.7502501636">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000808" visible="true" version="1" lat="42.2685633536" lon="-83.7502666034">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000809" visible="true" version="1" lat="42.2685472267" lon="-83.7502805352">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000810" visible="true" version="1" lat="42.2685292984" lon="-83.7502920288">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000811" visible="true" version="1" lat="42.2685099591" lon="-83.7503011540">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000812" visible="true" version="1" lat="42.2684895990" lon="-83.7503079806">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000813" visible="true" version="1" lat="42.2684686087" lon="-83.7503125784">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000814" visible="true" version="1" lat="42.2684473784" lon="-83.7503150170">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000108" visible="true" version="1">
+    <nd ref="1000803" />
+    <nd ref="1000804" />
+    <nd ref="1000805" />
+    <nd ref="1000806" />
+    <nd ref="1000807" />
+    <nd ref="1000808" />
+    <nd ref="1000809" />
+    <nd ref="1000810" />
+    <nd ref="1000811" />
+    <nd ref="1000812" />
+    <nd ref="1000813" />
+    <nd ref="1000814" />
+    <tag k="type" v="virtual" />
+  </way>
+  <relation id="100214" visible="true" version="1">
+    <member type="way" ref="2000106" role="left" />
+    <member type="way" ref="2000107" role="right" />
+    <member type="way" ref="2000108" role="centerline" />
+    <tag k="type" v="lanelet" />
+    <tag k="subtype" v="intersection" />
+    <tag k="location" v="urban" />
+    <tag k="one_way" v="yes" />
+    <tag k="turn_direction" v="left" />
+    <tag k="map_source_lane" v="18" />
+    <tag k="map_target_lane" v="3" />
+  </relation>
+  <node id="1000815" visible="true" version="1" lat="42.2685904924" lon="-83.7501860855">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000816" visible="true" version="1" lat="42.2685910531" lon="-83.7502114735">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000817" visible="true" version="1" lat="42.2685914934" lon="-83.7502352026">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000818" visible="true" version="1" lat="42.2685918161" lon="-83.7502577469">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000819" visible="true" version="1" lat="42.2685920239" lon="-83.7502795809">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000820" visible="true" version="1" lat="42.2685921199" lon="-83.7503011787">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000821" visible="true" version="1" lat="42.2685921066" lon="-83.7503230146">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000822" visible="true" version="1" lat="42.2685919871" lon="-83.7503455628">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000823" visible="true" version="1" lat="42.2685917641" lon="-83.7503692976">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000824" visible="true" version="1" lat="42.2685914405" lon="-83.7503946934">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000825" visible="true" version="1" lat="42.2686175335" lon="-83.7501850390">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000826" visible="true" version="1" lat="42.2686182195" lon="-83.7502106326">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000827" visible="true" version="1" lat="42.2686188437" lon="-83.7502345528">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000828" visible="true" version="1" lat="42.2686193919" lon="-83.7502572780">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000829" visible="true" version="1" lat="42.2686198500" lon="-83.7502792866">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000830" visible="true" version="1" lat="42.2686202038" lon="-83.7503010570">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000831" visible="true" version="1" lat="42.2686204390" lon="-83.7503230676">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000832" visible="true" version="1" lat="42.2686205414" lon="-83.7503457967">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000833" visible="true" version="1" lat="42.2686204970" lon="-83.7503697228">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000834" visible="true" version="1" lat="42.2686202914" lon="-83.7503953241">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000109" visible="true" version="1">
+    <nd ref="1000439" />
+    <nd ref="1000815" />
+    <nd ref="1000816" />
+    <nd ref="1000817" />
+    <nd ref="1000818" />
+    <nd ref="1000819" />
+    <nd ref="1000820" />
+    <nd ref="1000821" />
+    <nd ref="1000822" />
+    <nd ref="1000823" />
+    <nd ref="1000824" />
+    <nd ref="1000195" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000110" visible="true" version="1">
+    <nd ref="1000450" />
+    <nd ref="1000825" />
+    <nd ref="1000826" />
+    <nd ref="1000827" />
+    <nd ref="1000828" />
+    <nd ref="1000829" />
+    <nd ref="1000830" />
+    <nd ref="1000831" />
+    <nd ref="1000832" />
+    <nd ref="1000833" />
+    <nd ref="1000834" />
+    <nd ref="1000208" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <node id="1000835" visible="true" version="1" lat="42.2686033042" lon="-83.7501579290">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000836" visible="true" version="1" lat="42.2686040130" lon="-83.7501855620">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000837" visible="true" version="1" lat="42.2686046363" lon="-83.7502110527">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000838" visible="true" version="1" lat="42.2686051685" lon="-83.7502348773">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000839" visible="true" version="1" lat="42.2686056040" lon="-83.7502575122">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000840" visible="true" version="1" lat="42.2686059370" lon="-83.7502794337">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000841" visible="true" version="1" lat="42.2686061618" lon="-83.7503011179">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000842" visible="true" version="1" lat="42.2686062728" lon="-83.7503230413">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000843" visible="true" version="1" lat="42.2686062643" lon="-83.7503456801">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000844" visible="true" version="1" lat="42.2686061305" lon="-83.7503695105">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000845" visible="true" version="1" lat="42.2686058659" lon="-83.7503950090">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000846" visible="true" version="1" lat="42.2686054647" lon="-83.7504226517">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000111" visible="true" version="1">
+    <nd ref="1000835" />
+    <nd ref="1000836" />
+    <nd ref="1000837" />
+    <nd ref="1000838" />
+    <nd ref="1000839" />
+    <nd ref="1000840" />
+    <nd ref="1000841" />
+    <nd ref="1000842" />
+    <nd ref="1000843" />
+    <nd ref="1000844" />
+    <nd ref="1000845" />
+    <nd ref="1000846" />
+    <tag k="type" v="virtual" />
+  </way>
+  <relation id="100213" visible="true" version="1">
+    <member type="way" ref="2000109" role="left" />
+    <member type="way" ref="2000110" role="right" />
+    <member type="way" ref="2000111" role="centerline" />
+    <tag k="type" v="lanelet" />
+    <tag k="subtype" v="intersection" />
+    <tag k="location" v="urban" />
+    <tag k="one_way" v="yes" />
+    <tag k="turn_direction" v="straight" />
+    <tag k="map_source_lane" v="18" />
+    <tag k="map_target_lane" v="8" />
+  </relation>
+  <node id="1000847" visible="true" version="1" lat="42.2685919994" lon="-83.7501772650">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000848" visible="true" version="1" lat="42.2685972515" lon="-83.7501925710">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000849" visible="true" version="1" lat="42.2686051812" lon="-83.7502048011">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000850" visible="true" version="1" lat="42.2686154049" lon="-83.7502142738">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000851" visible="true" version="1" lat="42.2686275389" lon="-83.7502213078">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000852" visible="true" version="1" lat="42.2686411998" lon="-83.7502262218">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000853" visible="true" version="1" lat="42.2686560040" lon="-83.7502293342">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000854" visible="true" version="1" lat="42.2686715678" lon="-83.7502309639">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000855" visible="true" version="1" lat="42.2686875076" lon="-83.7502314293">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000856" visible="true" version="1" lat="42.2687034400" lon="-83.7502310491">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000857" visible="true" version="1" lat="42.2686185383" lon="-83.7501706063">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000858" visible="true" version="1" lat="42.2686227466" lon="-83.7501805313">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000859" visible="true" version="1" lat="42.2686290953" lon="-83.7501874993">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000860" visible="true" version="1" lat="42.2686372546" lon="-83.7501919413">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000861" visible="true" version="1" lat="42.2686468949" lon="-83.7501942882">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000862" visible="true" version="1" lat="42.2686576865" lon="-83.7501949709">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000863" visible="true" version="1" lat="42.2686692997" lon="-83.7501944203">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000864" visible="true" version="1" lat="42.2686814048" lon="-83.7501930671">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000865" visible="true" version="1" lat="42.2686936721" lon="-83.7501913424">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000866" visible="true" version="1" lat="42.2687057719" lon="-83.7501896770">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000112" visible="true" version="1">
+    <nd ref="1000439" />
+    <nd ref="1000847" />
+    <nd ref="1000848" />
+    <nd ref="1000849" />
+    <nd ref="1000850" />
+    <nd ref="1000851" />
+    <nd ref="1000852" />
+    <nd ref="1000853" />
+    <nd ref="1000854" />
+    <nd ref="1000855" />
+    <nd ref="1000856" />
+    <nd ref="1000234" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <way id="2000113" visible="true" version="1">
+    <nd ref="1000450" />
+    <nd ref="1000857" />
+    <nd ref="1000858" />
+    <nd ref="1000859" />
+    <nd ref="1000860" />
+    <nd ref="1000861" />
+    <nd ref="1000862" />
+    <nd ref="1000863" />
+    <nd ref="1000864" />
+    <nd ref="1000865" />
+    <nd ref="1000866" />
+    <nd ref="1000242" />
+    <tag k="type" v="line_thin" />
+    <tag k="subtype" v="solid" />
+  </way>
+  <node id="1000867" visible="true" version="1" lat="42.2686033042" lon="-83.7501579290">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000868" visible="true" version="1" lat="42.2686052712" lon="-83.7501738871">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000869" visible="true" version="1" lat="42.2686100099" lon="-83.7501864719">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000870" visible="true" version="1" lat="42.2686171617" lon="-83.7501960556">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000871" visible="true" version="1" lat="42.2686263675" lon="-83.7502030100">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000872" visible="true" version="1" lat="42.2686372685" lon="-83.7502077073">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000873" visible="true" version="1" lat="42.2686495059" lon="-83.7502105193">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000874" visible="true" version="1" lat="42.2686627207" lon="-83.7502118182">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000875" visible="true" version="1" lat="42.2686765542" lon="-83.7502119759">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000876" visible="true" version="1" lat="42.2686906475" lon="-83.7502113644">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000877" visible="true" version="1" lat="42.2687046417" lon="-83.7502103558">
+    <tag k="ele" v="0.00" />
+  </node>
+  <node id="1000878" visible="true" version="1" lat="42.2687181779" lon="-83.7502093220">
+    <tag k="ele" v="0.00" />
+  </node>
+  <way id="2000114" visible="true" version="1">
+    <nd ref="1000867" />
+    <nd ref="1000868" />
+    <nd ref="1000869" />
+    <nd ref="1000870" />
+    <nd ref="1000871" />
+    <nd ref="1000872" />
+    <nd ref="1000873" />
+    <nd ref="1000874" />
+    <nd ref="1000875" />
+    <nd ref="1000876" />
+    <nd ref="1000877" />
+    <nd ref="1000878" />
+    <tag k="type" v="virtual" />
+  </way>
+  <relation id="100212" visible="true" version="1">
+    <member type="way" ref="2000112" role="left" />
+    <member type="way" ref="2000113" role="right" />
+    <member type="way" ref="2000114" role="centerline" />
+    <tag k="type" v="lanelet" />
+    <tag k="subtype" v="intersection" />
+    <tag k="location" v="urban" />
+    <tag k="one_way" v="yes" />
+    <tag k="turn_direction" v="right" />
+    <tag k="map_source_lane" v="18" />
+    <tag k="map_target_lane" v="9" />
+  </relation>
+</osm>

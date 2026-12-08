@@ -1,0 +1,9 @@
+# Use LF for new code and documentation.
+tools/*.py text eol=lf
+tests/*.py text eol=lf
+*.md text eol=lf
+workflow/*.json text eol=lf
+*.txt text eol=lf
+*.yml text eol=lf
+# This rule must come last: example READMEs are hashed too.
+examples/** -text -eol

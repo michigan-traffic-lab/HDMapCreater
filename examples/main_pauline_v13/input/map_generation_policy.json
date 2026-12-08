@@ -1,0 +1,381 @@
+{
+  "schema_version": 1,
+  "source": "V13 local test IDs; drawn parking routes included; actual control and signal groups unknown",
+  "top_level": {
+    "msgIssueRevision": 0,
+    "layerType": "intersectionData",
+    "layerID": 1
+  },
+  "intersection": {
+    "name": "MAIN-PAULINE-TEST",
+    "id": {
+      "id": 1
+    },
+    "revision": 0
+  },
+  "lane_assignments": [
+    {
+      "lanelet_id": 100101,
+      "lane_id": 1,
+      "lane_attributes": {
+        "sharedWith": "individualMotorizedVehicleTraffic",
+        "laneType": [
+          "vehicle",
+          [
+            0,
+            8
+          ]
+        ]
+      },
+      "ingressApproach": 1
+    },
+    {
+      "lanelet_id": 100102,
+      "lane_id": 2,
+      "lane_attributes": {
+        "sharedWith": "individualMotorizedVehicleTraffic",
+        "laneType": [
+          "vehicle",
+          [
+            0,
+            8
+          ]
+        ]
+      },
+      "ingressApproach": 1
+    },
+    {
+      "lanelet_id": 100103,
+      "lane_id": 3,
+      "lane_attributes": {
+        "sharedWith": "individualMotorizedVehicleTraffic",
+        "laneType": [
+          "vehicle",
+          [
+            0,
+            8
+          ]
+        ]
+      },
+      "egressApproach": 2
+    },
+    {
+      "lanelet_id": 100104,
+      "lane_id": 4,
+      "lane_attributes": {
+        "sharedWith": "individualMotorizedVehicleTraffic",
+        "laneType": [
+          "vehicle",
+          [
+            0,
+            8
+          ]
+        ]
+      },
+      "ingressApproach": 2
+    },
+    {
+      "lanelet_id": 100105,
+      "lane_id": 5,
+      "lane_attributes": {
+        "sharedWith": "individualMotorizedVehicleTraffic",
+        "laneType": [
+          "vehicle",
+          [
+            0,
+            8
+          ]
+        ]
+      },
+      "ingressApproach": 2
+    },
+    {
+      "lanelet_id": 100106,
+      "lane_id": 6,
+      "lane_attributes": {
+        "sharedWith": "individualMotorizedVehicleTraffic",
+        "laneType": [
+          "vehicle",
+          [
+            0,
+            8
+          ]
+        ]
+      },
+      "ingressApproach": 3
+    },
+    {
+      "lanelet_id": 100107,
+      "lane_id": 7,
+      "lane_attributes": {
+        "sharedWith": "individualMotorizedVehicleTraffic",
+        "laneType": [
+          "vehicle",
+          [
+            0,
+            8
+          ]
+        ]
+      },
+      "ingressApproach": 3
+    },
+    {
+      "lanelet_id": 100108,
+      "lane_id": 8,
+      "lane_attributes": {
+        "sharedWith": "individualMotorizedVehicleTraffic",
+        "laneType": [
+          "vehicle",
+          [
+            0,
+            8
+          ]
+        ]
+      },
+      "egressApproach": 3
+    },
+    {
+      "lanelet_id": 100109,
+      "lane_id": 9,
+      "lane_attributes": {
+        "sharedWith": "individualMotorizedVehicleTraffic",
+        "laneType": [
+          "vehicle",
+          [
+            0,
+            8
+          ]
+        ]
+      },
+      "egressApproach": 1
+    },
+    {
+      "lanelet_id": 100401,
+      "lane_id": 10,
+      "lane_attributes": {
+        "sharedWith": "pedestriansTraffic",
+        "laneType": [
+          "crosswalk",
+          [
+            0,
+            16
+          ]
+        ]
+      }
+    },
+    {
+      "lanelet_id": 100402,
+      "lane_id": 11,
+      "lane_attributes": {
+        "sharedWith": "pedestriansTraffic",
+        "laneType": [
+          "crosswalk",
+          [
+            0,
+            16
+          ]
+        ]
+      }
+    },
+    {
+      "lanelet_id": 100403,
+      "lane_id": 12,
+      "lane_attributes": {
+        "sharedWith": "pedestriansTraffic",
+        "laneType": [
+          "crosswalk",
+          [
+            0,
+            16
+          ]
+        ]
+      }
+    },
+    {
+      "lanelet_id": 100301,
+      "lane_id": 13,
+      "lane_attributes": {
+        "sharedWith": "cyclistVehicleTraffic",
+        "laneType": [
+          "bikeLane",
+          [
+            0,
+            16
+          ]
+        ]
+      },
+      "ingressApproach": 1
+    },
+    {
+      "lanelet_id": 100302,
+      "lane_id": 14,
+      "lane_attributes": {
+        "sharedWith": "cyclistVehicleTraffic",
+        "laneType": [
+          "bikeLane",
+          [
+            0,
+            16
+          ]
+        ]
+      },
+      "egressApproach": 1
+    },
+    {
+      "lanelet_id": 100304,
+      "lane_id": 15,
+      "lane_attributes": {
+        "sharedWith": "cyclistVehicleTraffic",
+        "laneType": [
+          "bikeLane",
+          [
+            0,
+            16
+          ]
+        ]
+      },
+      "ingressApproach": 2
+    },
+    {
+      "lanelet_id": 100305,
+      "lane_id": 16,
+      "lane_attributes": {
+        "sharedWith": "cyclistVehicleTraffic",
+        "laneType": [
+          "bikeLane",
+          [
+            0,
+            16
+          ]
+        ]
+      },
+      "ingressApproach": 3
+    },
+    {
+      "lanelet_id": 100306,
+      "lane_id": 19,
+      "lane_attributes": {
+        "sharedWith": "cyclistVehicleTraffic",
+        "laneType": [
+          "bikeLane",
+          [
+            0,
+            16
+          ]
+        ]
+      },
+      "egressApproach": 3
+    },
+    {
+      "lanelet_id": 100110,
+      "lane_id": 17,
+      "lane_attributes": {
+        "sharedWith": "individualMotorizedVehicleTraffic",
+        "laneType": [
+          "vehicle",
+          [
+            0,
+            8
+          ]
+        ]
+      },
+      "egressApproach": 4
+    },
+    {
+      "lanelet_id": 100111,
+      "lane_id": 18,
+      "lane_attributes": {
+        "sharedWith": "individualMotorizedVehicleTraffic",
+        "laneType": [
+          "vehicle",
+          [
+            0,
+            8
+          ]
+        ]
+      },
+      "ingressApproach": 4
+    }
+  ],
+  "internal_lane_assignments": [
+    {
+      "internal_lanelet_id": 100201,
+      "source_lane_id": 1,
+      "target_lane_id": 3,
+      "turn_direction": "straight",
+      "signal_group": 0
+    },
+    {
+      "internal_lanelet_id": 100202,
+      "source_lane_id": 1,
+      "target_lane_id": 8,
+      "turn_direction": "right",
+      "signal_group": 0
+    },
+    {
+      "internal_lanelet_id": 100204,
+      "source_lane_id": 4,
+      "target_lane_id": 8,
+      "turn_direction": "left",
+      "signal_group": 0
+    },
+    {
+      "internal_lanelet_id": 100206,
+      "source_lane_id": 7,
+      "target_lane_id": 3,
+      "turn_direction": "right",
+      "signal_group": 0
+    },
+    {
+      "internal_lanelet_id": 100207,
+      "source_lane_id": 5,
+      "target_lane_id": 9,
+      "turn_direction": "straight",
+      "signal_group": 0
+    },
+    {
+      "internal_lanelet_id": 100208,
+      "source_lane_id": 2,
+      "target_lane_id": 17,
+      "turn_direction": "left"
+    },
+    {
+      "internal_lanelet_id": 100209,
+      "source_lane_id": 6,
+      "target_lane_id": 9,
+      "turn_direction": "left",
+      "signal_group": 0
+    },
+    {
+      "internal_lanelet_id": 100210,
+      "source_lane_id": 6,
+      "target_lane_id": 17,
+      "turn_direction": "straight"
+    },
+    {
+      "internal_lanelet_id": 100211,
+      "source_lane_id": 5,
+      "target_lane_id": 17,
+      "turn_direction": "right"
+    },
+    {
+      "internal_lanelet_id": 100212,
+      "source_lane_id": 18,
+      "target_lane_id": 9,
+      "turn_direction": "right"
+    },
+    {
+      "internal_lanelet_id": 100213,
+      "source_lane_id": 18,
+      "target_lane_id": 8,
+      "turn_direction": "straight"
+    },
+    {
+      "internal_lanelet_id": 100214,
+      "source_lane_id": 18,
+      "target_lane_id": 3,
+      "turn_direction": "left"
+    }
+  ],
+  "signal_groups_by_regulatory_element": {}
+}

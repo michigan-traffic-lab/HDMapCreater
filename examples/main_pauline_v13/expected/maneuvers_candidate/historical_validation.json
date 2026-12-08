@@ -1,0 +1,109 @@
+{
+  "source": "23_v13_files_snapshot/01_run/01_forward",
+  "input_json_sha256": "6ff8582ac3fd581a01127732ed359432f9f8b577a6570673e0b1c3649599bbbc",
+  "intersection_id": {
+    "id": 1
+  },
+  "revision": 0,
+  "original_uper_bytes": 791,
+  "candidate_uper_bytes": 807,
+  "lane_count": 19,
+  "motor_connections": 12,
+  "changes": [
+    {
+      "map_lane_id": 1,
+      "lanelet_id": 100101,
+      "role": "ingress",
+      "project_value": [
+        "maneuverStraightAllowed",
+        "maneuverRightAllowed"
+      ],
+      "native_value": "a000"
+    },
+    {
+      "map_lane_id": 2,
+      "lanelet_id": 100102,
+      "role": "ingress",
+      "project_value": "maneuverLeftAllowed",
+      "native_value": "4000"
+    },
+    {
+      "map_lane_id": 4,
+      "lanelet_id": 100104,
+      "role": "ingress",
+      "project_value": "maneuverLeftAllowed",
+      "native_value": "4000"
+    },
+    {
+      "map_lane_id": 5,
+      "lanelet_id": 100105,
+      "role": "ingress",
+      "project_value": [
+        "maneuverStraightAllowed",
+        "maneuverRightAllowed"
+      ],
+      "native_value": "a000"
+    },
+    {
+      "map_lane_id": 6,
+      "lanelet_id": 100106,
+      "role": "ingress",
+      "project_value": [
+        "maneuverStraightAllowed",
+        "maneuverLeftAllowed"
+      ],
+      "native_value": "c000"
+    },
+    {
+      "map_lane_id": 7,
+      "lanelet_id": 100107,
+      "role": "ingress",
+      "project_value": "maneuverRightAllowed",
+      "native_value": "2000"
+    },
+    {
+      "map_lane_id": 18,
+      "lanelet_id": 100111,
+      "role": "ingress",
+      "project_value": [
+        "maneuverStraightAllowed",
+        "maneuverLeftAllowed",
+        "maneuverRightAllowed"
+      ],
+      "native_value": "e000"
+    },
+    {
+      "map_lane_id": 3,
+      "lanelet_id": 100103,
+      "role": "egress",
+      "project_value": "maneuverStraightAllowed",
+      "native_value": "8000"
+    },
+    {
+      "map_lane_id": 8,
+      "lanelet_id": 100108,
+      "role": "egress",
+      "project_value": "maneuverStraightAllowed",
+      "native_value": "8000"
+    },
+    {
+      "map_lane_id": 9,
+      "lanelet_id": 100109,
+      "role": "egress",
+      "project_value": "maneuverStraightAllowed",
+      "native_value": "8000"
+    },
+    {
+      "map_lane_id": 17,
+      "lanelet_id": 100110,
+      "role": "egress",
+      "project_value": "maneuverStraightAllowed",
+      "native_value": "8000"
+    }
+  ],
+  "structural_validation_passed": true,
+  "codec_roundtrip_passed": true,
+  "native_decoded_only_expected_fields_added": true,
+  "egress_basis": "All four egress lanes marked straight by agreed convention; this does not assert field traffic rules.",
+  "scope": "MAP data only; no code or OSM edits. VSIM/SRMAuth and field traffic rules not verified."
+}

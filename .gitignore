@@ -224,3 +224,8 @@ output
 logs
 files
 data
+# Integrated workflow run outputs and isolated environments
+work/
+.venv-converter/
+.venv-audit/
+local-imagery/

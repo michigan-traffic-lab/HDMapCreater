@@ -1,0 +1,19 @@
+{
+  "id": "MAIN_PAULINE_PILOT",
+  "name": "South Main Street & Pauline Boulevard",
+  "origin": {
+    "lat": 42.2685889,
+    "lon": -83.7502572,
+    "rotation": 0,
+    "x_offset": 0,
+    "y_offset": 0
+  },
+  "storage_crs": "EPSG:4326",
+  "geometry_crs": "EPSG:32617",
+  "height_policy": "2D ground-plane pilot; no surveyed node elevations",
+  "status": "research pilot; occluded geometry provisional; signal groups unknown",
+  "boundary_marking_policy": "virtual until field/marking evidence verified",
+  "primary_map": "lanelet2.osm",
+  "converter_compatibility_map": "lanelet2_converter_compat.osm",
+  "control_demo_map": "lanelet2_control_review.osm"
+}

@@ -1,0 +1,12 @@
+[submodule "modules/imagery"]
+	path = modules/imagery
+	url = https://github.com/StevenMarsGU/satellite_lanelet2.git
+	branch = docs/hdmap-workflow-handoff
+[submodule "modules/map-tools"]
+	path = modules/map-tools
+	url = https://github.com/StevenMarsGU/lanelet2-map-tools.git
+	branch = docs/hdmap-workflow-handoff
+[submodule "modules/codec"]
+	path = modules/codec
+	url = https://github.com/StevenMarsGU/PyV2XLib_ASN.git
+	branch = docs/hdmap-codec-handoff

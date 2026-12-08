@@ -1,0 +1,2095 @@
+{
+  "msgIssueRevision": 0,
+  "layerType": "intersectionData",
+  "layerID": 1,
+  "intersections": [
+    {
+      "name": "MAIN-PAULINE-TEST",
+      "id": {
+        "id": 1
+      },
+      "revision": 0,
+      "refPoint": {
+        "lat": 42.2685889,
+        "long": -83.7502572
+      },
+      "laneWidth": 3.0,
+      "laneSet": [
+        {
+          "laneID": 1,
+          "ingressApproach": 1,
+          "laneAttributes": {
+            "directionalUse": "ingressPath",
+            "sharedWith": "individualMotorizedVehicleTraffic",
+            "laneType": [
+              "vehicle",
+              [
+                0,
+                8
+              ]
+            ]
+          },
+          "nodeList": [
+            "nodes",
+            [
+              {
+                "delta": [
+                  "node-XY3",
+                  {
+                    "x": -2.49,
+                    "y": 14.54
+                  }
+                ],
+                "attributes": {
+                  "dWidth": 0.67
+                }
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 0.02,
+                    "y": 0.54
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 0.03,
+                    "y": 0.51
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 0.09,
+                    "y": 4.69
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY2",
+                  {
+                    "x": 0.33,
+                    "y": 9.39
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 0.15,
+                    "y": 4.72
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY2",
+                  {
+                    "x": 0.65,
+                    "y": 9.41
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY2",
+                  {
+                    "x": 0.55,
+                    "y": 9.49
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 0.03,
+                    "y": 0.81
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 0.04,
+                    "y": 0.86
+                  }
+                ]
+              }
+            ]
+          ],
+          "connectsTo": [
+            {
+              "connectingLane": {
+                "lane": 3,
+                "maneuver": [
+                  2048,
+                  12
+                ]
+              },
+              "signalGroup": 0
+            },
+            {
+              "connectingLane": {
+                "lane": 8,
+                "maneuver": [
+                  512,
+                  12
+                ]
+              },
+              "signalGroup": 0
+            }
+          ],
+          "maneuvers": [
+            "maneuverStraightAllowed",
+            "maneuverRightAllowed"
+          ]
+        },
+        {
+          "laneID": 2,
+          "ingressApproach": 1,
+          "laneAttributes": {
+            "directionalUse": "ingressPath",
+            "sharedWith": "individualMotorizedVehicleTraffic",
+            "laneType": [
+              "vehicle",
+              [
+                0,
+                8
+              ]
+            ]
+          },
+          "nodeList": [
+            "nodes",
+            [
+              {
+                "delta": [
+                  "node-XY3",
+                  {
+                    "x": 0.83,
+                    "y": 14.6
+                  }
+                ],
+                "attributes": {
+                  "dWidth": -0.26
+                }
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 0.02,
+                    "y": 0.51
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 0.01,
+                    "y": 0.59
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY2",
+                  {
+                    "x": 0.33,
+                    "y": 9.39
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY2",
+                  {
+                    "x": 0.18,
+                    "y": 9.41
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY2",
+                  {
+                    "x": 0.55,
+                    "y": 9.48
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY2",
+                  {
+                    "x": 0.48,
+                    "y": 9.37
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 0.04,
+                    "y": 0.85
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 0.05,
+                    "y": 0.9
+                  }
+                ]
+              }
+            ]
+          ],
+          "connectsTo": [
+            {
+              "connectingLane": {
+                "lane": 17,
+                "maneuver": [
+                  1024,
+                  12
+                ]
+              },
+              "signalGroup": 0
+            }
+          ],
+          "maneuvers": "maneuverLeftAllowed"
+        },
+        {
+          "laneID": 3,
+          "egressApproach": 2,
+          "laneAttributes": {
+            "directionalUse": "egressPath",
+            "sharedWith": "individualMotorizedVehicleTraffic",
+            "laneType": [
+              "vehicle",
+              [
+                0,
+                8
+              ]
+            ]
+          },
+          "nodeList": [
+            "nodes",
+            [
+              {
+                "delta": [
+                  "node-XY3",
+                  {
+                    "x": -4.77,
+                    "y": -15.72
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -0.03,
+                    "y": -0.62
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -0.02,
+                    "y": -0.47
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY2",
+                  {
+                    "x": -0.36,
+                    "y": -10.23
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY2",
+                  {
+                    "x": -0.35,
+                    "y": -10.24
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -0.02,
+                    "y": -0.47
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -0.02,
+                    "y": -0.46
+                  }
+                ]
+              }
+            ]
+          ],
+          "maneuvers": "maneuverStraightAllowed"
+        },
+        {
+          "laneID": 4,
+          "ingressApproach": 2,
+          "laneAttributes": {
+            "directionalUse": "ingressPath",
+            "sharedWith": "individualMotorizedVehicleTraffic",
+            "laneType": [
+              "vehicle",
+              [
+                0,
+                8
+              ]
+            ]
+          },
+          "nodeList": [
+            "nodes",
+            [
+              {
+                "delta": [
+                  "node-XY3",
+                  {
+                    "x": -1.59,
+                    "y": -15.48
+                  }
+                ],
+                "attributes": {
+                  "dWidth": 0.32
+                }
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -0.01,
+                    "y": -0.59
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -0.04,
+                    "y": -0.63
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY2",
+                  {
+                    "x": -0.17,
+                    "y": -5.13
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY2",
+                  {
+                    "x": -0.36,
+                    "y": -10.24
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -0.18,
+                    "y": -5.1
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -0.06,
+                    "y": -0.49
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -0.02,
+                    "y": -0.47
+                  }
+                ]
+              }
+            ]
+          ],
+          "connectsTo": [
+            {
+              "connectingLane": {
+                "lane": 8,
+                "maneuver": [
+                  1024,
+                  12
+                ]
+              },
+              "signalGroup": 0
+            }
+          ],
+          "maneuvers": "maneuverLeftAllowed"
+        },
+        {
+          "laneID": 5,
+          "ingressApproach": 2,
+          "laneAttributes": {
+            "directionalUse": "ingressPath",
+            "sharedWith": "individualMotorizedVehicleTraffic",
+            "laneType": [
+              "vehicle",
+              [
+                0,
+                8
+              ]
+            ]
+          },
+          "nodeList": [
+            "nodes",
+            [
+              {
+                "delta": [
+                  "node-XY3",
+                  {
+                    "x": 1.67,
+                    "y": -15.42
+                  }
+                ],
+                "attributes": {
+                  "dWidth": 0.23
+                }
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -0.03,
+                    "y": -0.58
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 0.0,
+                    "y": -0.58
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY2",
+                  {
+                    "x": -0.18,
+                    "y": -5.14
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY2",
+                  {
+                    "x": -0.35,
+                    "y": -10.24
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -0.19,
+                    "y": -5.09
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 0.03,
+                    "y": -0.61
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -0.06,
+                    "y": -0.49
+                  }
+                ]
+              }
+            ]
+          ],
+          "connectsTo": [
+            {
+              "connectingLane": {
+                "lane": 9,
+                "maneuver": [
+                  2048,
+                  12
+                ]
+              },
+              "signalGroup": 0
+            },
+            {
+              "connectingLane": {
+                "lane": 17,
+                "maneuver": [
+                  512,
+                  12
+                ]
+              },
+              "signalGroup": 0
+            }
+          ],
+          "maneuvers": [
+            "maneuverStraightAllowed",
+            "maneuverRightAllowed"
+          ]
+        },
+        {
+          "laneID": 6,
+          "ingressApproach": 3,
+          "laneAttributes": {
+            "directionalUse": "ingressPath",
+            "sharedWith": "individualMotorizedVehicleTraffic",
+            "laneType": [
+              "vehicle",
+              [
+                0,
+                8
+              ]
+            ]
+          },
+          "nodeList": [
+            "nodes",
+            [
+              {
+                "delta": [
+                  "node-XY3",
+                  {
+                    "x": -13.54,
+                    "y": -1.16
+                  }
+                ],
+                "attributes": {
+                  "dWidth": -0.16
+                }
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -1.01,
+                    "y": -0.03
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -0.99,
+                    "y": -0.04
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -4.71,
+                    "y": -0.24
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -4.77,
+                    "y": -0.27
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -1.99,
+                    "y": -0.06
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -2.12,
+                    "y": -0.11
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -2.56,
+                    "y": -0.09
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -4.77,
+                    "y": -0.23
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -2.43,
+                    "y": -0.12
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -0.57,
+                    "y": -0.04
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -0.53,
+                    "y": -0.02
+                  }
+                ]
+              }
+            ]
+          ],
+          "connectsTo": [
+            {
+              "connectingLane": {
+                "lane": 9,
+                "maneuver": [
+                  1024,
+                  12
+                ]
+              },
+              "signalGroup": 0
+            },
+            {
+              "connectingLane": {
+                "lane": 17,
+                "maneuver": [
+                  2048,
+                  12
+                ]
+              },
+              "signalGroup": 0
+            }
+          ],
+          "maneuvers": [
+            "maneuverStraightAllowed",
+            "maneuverLeftAllowed"
+          ]
+        },
+        {
+          "laneID": 7,
+          "ingressApproach": 3,
+          "laneAttributes": {
+            "directionalUse": "ingressPath",
+            "sharedWith": "individualMotorizedVehicleTraffic",
+            "laneType": [
+              "vehicle",
+              [
+                0,
+                8
+              ]
+            ]
+          },
+          "nodeList": [
+            "nodes",
+            [
+              {
+                "delta": [
+                  "node-XY3",
+                  {
+                    "x": -13.5,
+                    "y": -3.84
+                  }
+                ],
+                "attributes": {
+                  "dWidth": -0.56
+                }
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -1.0,
+                    "y": -0.05
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -1.02,
+                    "y": -0.05
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -4.77,
+                    "y": -0.26
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -4.78,
+                    "y": -0.2
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -2.12,
+                    "y": -0.11
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -2.13,
+                    "y": -0.05
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -4.77,
+                    "y": -0.24
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -4.78,
+                    "y": -0.12
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -0.53,
+                    "y": -0.02
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -0.53,
+                    "y": -0.02
+                  }
+                ]
+              }
+            ]
+          ],
+          "connectsTo": [
+            {
+              "connectingLane": {
+                "lane": 3,
+                "maneuver": [
+                  512,
+                  12
+                ]
+              },
+              "signalGroup": 0
+            }
+          ],
+          "maneuvers": "maneuverRightAllowed"
+        },
+        {
+          "laneID": 8,
+          "egressApproach": 3,
+          "laneAttributes": {
+            "directionalUse": "egressPath",
+            "sharedWith": "individualMotorizedVehicleTraffic",
+            "laneType": [
+              "vehicle",
+              [
+                0,
+                8
+              ]
+            ]
+          },
+          "nodeList": [
+            "nodes",
+            [
+              {
+                "delta": [
+                  "node-XY3",
+                  {
+                    "x": -13.65,
+                    "y": 1.84
+                  }
+                ],
+                "attributes": {
+                  "dWidth": 0.21
+                }
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -0.91,
+                    "y": -0.02
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -1.01,
+                    "y": -0.03
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -4.77,
+                    "y": -0.24
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -4.71,
+                    "y": -0.24
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -1.98,
+                    "y": -0.07
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -2.12,
+                    "y": -0.11
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -1.29,
+                    "y": -0.05
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -1.27,
+                    "y": -0.04
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -4.78,
+                    "y": -0.25
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -2.42,
+                    "y": -0.11
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -0.53,
+                    "y": -0.03
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -0.57,
+                    "y": -0.04
+                  }
+                ]
+              }
+            ]
+          ],
+          "maneuvers": "maneuverStraightAllowed"
+        },
+        {
+          "laneID": 9,
+          "egressApproach": 1,
+          "laneAttributes": {
+            "directionalUse": "egressPath",
+            "sharedWith": "individualMotorizedVehicleTraffic",
+            "laneType": [
+              "vehicle",
+              [
+                0,
+                8
+              ]
+            ]
+          },
+          "nodeList": [
+            "nodes",
+            [
+              {
+                "delta": [
+                  "node-XY3",
+                  {
+                    "x": 3.95,
+                    "y": 14.36
+                  }
+                ],
+                "attributes": {
+                  "dWidth": 0.44
+                }
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 0.04,
+                    "y": 0.77
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 0.0,
+                    "y": 0.59
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY2",
+                  {
+                    "x": 0.19,
+                    "y": 9.41
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY3",
+                  {
+                    "x": 0.77,
+                    "y": 18.79
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY2",
+                  {
+                    "x": 0.47,
+                    "y": 9.36
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 0.05,
+                    "y": 0.89
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 0.05,
+                    "y": 0.9
+                  }
+                ]
+              }
+            ]
+          ],
+          "maneuvers": "maneuverStraightAllowed"
+        },
+        {
+          "laneID": 10,
+          "laneAttributes": {
+            "directionalUse": [
+              "ingressPath",
+              "egressPath"
+            ],
+            "sharedWith": "pedestriansTraffic",
+            "laneType": [
+              "crosswalk",
+              [
+                0,
+                16
+              ]
+            ]
+          },
+          "nodeList": [
+            "nodes",
+            [
+              {
+                "delta": [
+                  "node-XY2",
+                  {
+                    "x": -7.28,
+                    "y": 9.99
+                  }
+                ],
+                "attributes": {
+                  "dWidth": -0.25
+                }
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 1.11,
+                    "y": 0.03
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 1.11,
+                    "y": 0.04
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 4.43,
+                    "y": 0.14
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 4.43,
+                    "y": 0.15
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 1.52,
+                    "y": 0.04
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 1.51,
+                    "y": -0.01
+                  }
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "laneID": 11,
+          "laneAttributes": {
+            "directionalUse": [
+              "ingressPath",
+              "egressPath"
+            ],
+            "sharedWith": "pedestriansTraffic",
+            "laneType": [
+              "crosswalk",
+              [
+                0,
+                16
+              ]
+            ]
+          },
+          "nodeList": [
+            "nodes",
+            [
+              {
+                "delta": [
+                  "node-XY3",
+                  {
+                    "x": -7.71,
+                    "y": -11.39
+                  }
+                ],
+                "attributes": {
+                  "dWidth": -0.08
+                }
+              },
+              {
+                "delta": [
+                  "node-XY2",
+                  {
+                    "x": 7.2,
+                    "y": 0.23
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY2",
+                  {
+                    "x": 7.19,
+                    "y": 0.24
+                  }
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "laneID": 12,
+          "laneAttributes": {
+            "directionalUse": [
+              "ingressPath",
+              "egressPath"
+            ],
+            "sharedWith": "pedestriansTraffic",
+            "laneType": [
+              "crosswalk",
+              [
+                0,
+                16
+              ]
+            ]
+          },
+          "nodeList": [
+            "nodes",
+            [
+              {
+                "delta": [
+                  "node-XY3",
+                  {
+                    "x": -10.68,
+                    "y": -6.43
+                  }
+                ],
+                "attributes": {
+                  "dWidth": -0.03
+                }
+              },
+              {
+                "delta": [
+                  "node-XY2",
+                  {
+                    "x": 0.24,
+                    "y": 5.83
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY2",
+                  {
+                    "x": 0.15,
+                    "y": 5.83
+                  }
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "laneID": 13,
+          "ingressApproach": 1,
+          "laneAttributes": {
+            "directionalUse": "ingressPath",
+            "sharedWith": "cyclistVehicleTraffic",
+            "laneType": [
+              "bikeLane",
+              [
+                0,
+                16
+              ]
+            ]
+          },
+          "nodeList": [
+            "nodes",
+            [
+              {
+                "delta": [
+                  "node-XY3",
+                  {
+                    "x": -5.64,
+                    "y": 14.31
+                  }
+                ],
+                "attributes": {
+                  "dWidth": -0.52
+                }
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 0.06,
+                    "y": 0.7
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 0.02,
+                    "y": 0.53
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY2",
+                  {
+                    "x": 0.25,
+                    "y": 9.42
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY3",
+                  {
+                    "x": 0.95,
+                    "y": 18.82
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY2",
+                  {
+                    "x": 0.65,
+                    "y": 9.41
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 0.04,
+                    "y": 0.85
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 0.03,
+                    "y": 0.82
+                  }
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "laneID": 14,
+          "egressApproach": 1,
+          "laneAttributes": {
+            "directionalUse": "egressPath",
+            "sharedWith": "cyclistVehicleTraffic",
+            "laneType": [
+              "bikeLane",
+              [
+                0,
+                16
+              ]
+            ]
+          },
+          "nodeList": [
+            "nodes",
+            [
+              {
+                "delta": [
+                  "node-XY3",
+                  {
+                    "x": 6.77,
+                    "y": 14.11
+                  }
+                ],
+                "attributes": {
+                  "dWidth": -0.43
+                }
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 0.03,
+                    "y": 0.77
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 0.04,
+                    "y": 0.76
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY3",
+                  {
+                    "x": 0.77,
+                    "y": 18.79
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY3",
+                  {
+                    "x": 0.95,
+                    "y": 18.82
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 0.06,
+                    "y": 0.9
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 0.04,
+                    "y": 0.85
+                  }
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "laneID": 15,
+          "ingressApproach": 2,
+          "laneAttributes": {
+            "directionalUse": "ingressPath",
+            "sharedWith": "cyclistVehicleTraffic",
+            "laneType": [
+              "bikeLane",
+              [
+                0,
+                16
+              ]
+            ]
+          },
+          "nodeList": [
+            "nodes",
+            [
+              {
+                "delta": [
+                  "node-XY3",
+                  {
+                    "x": 4.48,
+                    "y": -15.49
+                  }
+                ],
+                "attributes": {
+                  "dWidth": -0.62
+                }
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -0.02,
+                    "y": -0.45
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -0.03,
+                    "y": -0.58
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY2",
+                  {
+                    "x": -0.35,
+                    "y": -10.24
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY2",
+                  {
+                    "x": -0.36,
+                    "y": -10.23
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -0.02,
+                    "y": -0.47
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 0.03,
+                    "y": -0.6
+                  }
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "laneID": 16,
+          "ingressApproach": 3,
+          "laneAttributes": {
+            "directionalUse": "ingressPath",
+            "sharedWith": "cyclistVehicleTraffic",
+            "laneType": [
+              "bikeLane",
+              [
+                0,
+                16
+              ]
+            ]
+          },
+          "nodeList": [
+            "nodes",
+            [
+              {
+                "delta": [
+                  "node-XY3",
+                  {
+                    "x": -13.88,
+                    "y": -6.03
+                  }
+                ],
+                "attributes": {
+                  "dWidth": -1.32
+                }
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -1.02,
+                    "y": -0.05
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -0.53,
+                    "y": -0.02
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -4.79,
+                    "y": -0.2
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -4.77,
+                    "y": -0.2
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -2.13,
+                    "y": -0.05
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -2.13,
+                    "y": -0.06
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -4.78,
+                    "y": -0.12
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -4.78,
+                    "y": -0.12
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -0.53,
+                    "y": -0.02
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -0.53,
+                    "y": -0.01
+                  }
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "laneID": 17,
+          "egressApproach": 4,
+          "laneAttributes": {
+            "directionalUse": "egressPath",
+            "sharedWith": "individualMotorizedVehicleTraffic",
+            "laneType": [
+              "vehicle",
+              [
+                0,
+                8
+              ]
+            ]
+          },
+          "nodeList": [
+            "nodes",
+            [
+              {
+                "delta": [
+                  "node-XY2",
+                  {
+                    "x": 8.1,
+                    "y": -1.4
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 1.49,
+                    "y": -0.04
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 1.55,
+                    "y": -0.05
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 2.91,
+                    "y": 0.1
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 2.91,
+                    "y": 0.1
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 1.6,
+                    "y": -0.03
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 1.53,
+                    "y": -0.02
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 2.4,
+                    "y": -0.11
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 2.36,
+                    "y": -0.1
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 0.31,
+                    "y": -0.05
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 0.18,
+                    "y": -0.03
+                  }
+                ]
+              }
+            ]
+          ],
+          "maneuvers": "maneuverStraightAllowed"
+        },
+        {
+          "laneID": 18,
+          "ingressApproach": 4,
+          "laneAttributes": {
+            "directionalUse": "ingressPath",
+            "sharedWith": "individualMotorizedVehicleTraffic",
+            "laneType": [
+              "vehicle",
+              [
+                0,
+                8
+              ]
+            ]
+          },
+          "nodeList": [
+            "nodes",
+            [
+              {
+                "delta": [
+                  "node-XY2",
+                  {
+                    "x": 8.19,
+                    "y": 1.6
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 1.43,
+                    "y": -0.05
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 1.49,
+                    "y": -0.04
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 2.9,
+                    "y": 0.1
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 2.9,
+                    "y": 0.09
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 1.68,
+                    "y": -0.02
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 1.6,
+                    "y": -0.03
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 2.43,
+                    "y": -0.1
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 2.4,
+                    "y": -0.11
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 0.43,
+                    "y": -0.05
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": 0.31,
+                    "y": -0.05
+                  }
+                ]
+              }
+            ]
+          ],
+          "connectsTo": [
+            {
+              "connectingLane": {
+                "lane": 3,
+                "maneuver": [
+                  1024,
+                  12
+                ]
+              }
+            },
+            {
+              "connectingLane": {
+                "lane": 8,
+                "maneuver": [
+                  2048,
+                  12
+                ]
+              }
+            },
+            {
+              "connectingLane": {
+                "lane": 9,
+                "maneuver": [
+                  512,
+                  12
+                ]
+              }
+            }
+          ],
+          "maneuvers": [
+            "maneuverStraightAllowed",
+            "maneuverLeftAllowed",
+            "maneuverRightAllowed"
+          ]
+        },
+        {
+          "laneID": 19,
+          "egressApproach": 3,
+          "laneAttributes": {
+            "directionalUse": "egressPath",
+            "sharedWith": "cyclistVehicleTraffic",
+            "laneType": [
+              "bikeLane",
+              [
+                0,
+                16
+              ]
+            ]
+          },
+          "nodeList": [
+            "nodes",
+            [
+              {
+                "delta": [
+                  "node-XY3",
+                  {
+                    "x": -13.75,
+                    "y": 4.28
+                  }
+                ],
+                "attributes": {
+                  "dWidth": -1.4
+                }
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -0.91,
+                    "y": -0.02
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -0.93,
+                    "y": -0.02
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -4.78,
+                    "y": -0.24
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -4.77,
+                    "y": -0.25
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -2.13,
+                    "y": -0.11
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -2.12,
+                    "y": -0.11
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -4.77,
+                    "y": -0.25
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -4.78,
+                    "y": -0.25
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -0.53,
+                    "y": -0.03
+                  }
+                ]
+              },
+              {
+                "delta": [
+                  "node-XY1",
+                  {
+                    "x": -0.53,
+                    "y": -0.03
+                  }
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

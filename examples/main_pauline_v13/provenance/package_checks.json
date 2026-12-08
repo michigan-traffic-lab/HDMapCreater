@@ -1,0 +1,102 @@
+{
+  "source_and_compatibility_node_coordinates_equal": true,
+  "source_relation_count": 37,
+  "normalized_relation_ids": [
+    "100201",
+    "100202",
+    "100204",
+    "100206",
+    "100207",
+    "100208",
+    "100209",
+    "100210",
+    "100211",
+    "100212",
+    "100213",
+    "100214"
+  ],
+  "candidate_delta_from_historical_forward": [
+    {
+      "path": "intersections[0].laneSet[0].maneuvers",
+      "kind": "added",
+      "value": [
+        "maneuverStraightAllowed",
+        "maneuverRightAllowed"
+      ]
+    },
+    {
+      "path": "intersections[0].laneSet[1].maneuvers",
+      "kind": "added",
+      "value": "maneuverLeftAllowed"
+    },
+    {
+      "path": "intersections[0].laneSet[2].maneuvers",
+      "kind": "added",
+      "value": "maneuverStraightAllowed"
+    },
+    {
+      "path": "intersections[0].laneSet[3].maneuvers",
+      "kind": "added",
+      "value": "maneuverLeftAllowed"
+    },
+    {
+      "path": "intersections[0].laneSet[4].maneuvers",
+      "kind": "added",
+      "value": [
+        "maneuverStraightAllowed",
+        "maneuverRightAllowed"
+      ]
+    },
+    {
+      "path": "intersections[0].laneSet[5].maneuvers",
+      "kind": "added",
+      "value": [
+        "maneuverStraightAllowed",
+        "maneuverLeftAllowed"
+      ]
+    },
+    {
+      "path": "intersections[0].laneSet[6].maneuvers",
+      "kind": "added",
+      "value": "maneuverRightAllowed"
+    },
+    {
+      "path": "intersections[0].laneSet[7].maneuvers",
+      "kind": "added",
+      "value": "maneuverStraightAllowed"
+    },
+    {
+      "path": "intersections[0].laneSet[8].maneuvers",
+      "kind": "added",
+      "value": "maneuverStraightAllowed"
+    },
+    {
+      "path": "intersections[0].laneSet[16].maneuvers",
+      "kind": "added",
+      "value": "maneuverStraightAllowed"
+    },
+    {
+      "path": "intersections[0].laneSet[17].maneuvers",
+      "kind": "added",
+      "value": [
+        "maneuverStraightAllowed",
+        "maneuverLeftAllowed",
+        "maneuverRightAllowed"
+      ]
+    }
+  ],
+  "candidate_hex_bytes": 807,
+  "map_lane_count": 19,
+  "lane_types": {
+    "vehicle": 11,
+    "bikeLane": 5,
+    "crosswalk": 3
+  },
+  "connection_count": 12,
+  "all_local_connection_targets_exist": true,
+  "historical_all_checks_passed": false,
+  "historical_failed_checks": [
+    "shared_stop_nodes"
+  ],
+  "scope": "File identity, source coordinate comparison, data differences, and local references checked now. Full Lanelet2/codec round trip was not rerun; historical reports are retained as historical evidence."
+}
